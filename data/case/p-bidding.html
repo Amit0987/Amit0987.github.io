@@ -1,0 +1,434 @@
+<main id="top">
+<section class="hero"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="herologo"><img src="./uploads/images/mwda6fbq-Group-1564-1.png"></div>
+      <p class="tag">UX Case Study · Logistics Procurement</p>
+      <h1>Bidding Module</h1>
+      <p class="lead">Redesigning high-stakes logistics bidding so decisions are fast, fair and defensible at scale.</p>
+      <div class="bid-card" aria-label="Live bid example">
+        <div class="bid-head"><span>Current best bid</span><strong>$1,200</strong></div>
+        <div class="bid-row best"><span>TransLogistics</span><b>$1,200</b></div>
+        <div class="bid-row"><span>Global Transport</span><b>$1,350</b></div>
+        <div class="bid-row"><span>SpeedHaul</span><b>$1,400</b></div>
+        <div class="bid-foot">Closes in <b id="timer">33:25</b></div>
+      </div>
+    </div>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>UI/UX and Product Designer and leader</dd></div>
+      <div><dt>Product</dt><dd>B2B Logistics &amp; Procurement Platform</dd></div>
+      <div><dt>Platforms</dt><dd>Web &amp; Mobile</dd></div>
+      <div><dt>Timeline</dt><dd>4 Month</dd></div>
+      <div><dt>Markets</dt><dd>India, UAE, Malaysia</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="overview" class="sec">
+  <div class="wrap two">
+    <div>
+      <h2>My Responsibility</h2>
+      <ul class="ticks">
+        <li>Owned end-to-end UX strategy for the bidding module</li>
+        <li>Defined bidding logic, pricing visibility rules, and trust mechanisms</li>
+        <li>Led cross-functional alignment with procurement, operations, engineering, and compliance</li>
+        <li>Made final UX decisions on transparency, automation, and override controls</li>
+        <li>Mentored designers and reviewed system-level UX decisions</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Project Overview</h2>
+      <p>In large-scale logistics procurement, bidding is not just a price comparison—it’s a risk decision. Procurement teams are accountable for cost, vendors for fairness, and transporters for margins. The existing system failed to support this reality. Users relied on spreadsheets, emails, and gut instinct, undermining trust in the platform.</p>
+      <p>This case study documents how we redesigned the bidding experience to support confident decision-making at scale, without compromising transparency or control.</p>
+    </div>
+  </div>
+</section>
+
+<section id="context" class="sec alt">
+  <div class="wrap">
+    <h2>Business Context</h2>
+    <p class="narrow">The organization managed high-volume logistics procurement across multiple regions. Although a bidding system existed, critical decisions still relied on spreadsheets, emails, and manual overrides. As scale increased, this led to:</p>
+    <ul class="chips"><li>Inconsistent pricing decisions</li><li>Low trust from vendors and transport partners</li><li>Growing operational overhead for procurement teams</li></ul>
+    <p class="callout">The core issue was not a lack of tools, but the absence of a scalable decision framework.</p>
+    <div class="grid g3">
+      <article class="card reveal"><h3>The Structural Problem</h3><p>Pricing decisions depended heavily on individual judgment rather than systemized logic. Processes lacked consistency, auditability, and explainability — creating risk as volume increased.</p><p class="note"><b>Trade-off:</b> Standardizing decisions improved consistency but risked reducing flexibility needed for real-world logistics.</p></article>
+      <article class="card reveal"><h3>User Reality</h3><p>Two groups operated under conflicting incentives.</p><ul><li><b>Procurement teams</b> needed speed, control, and defensible judgment.</li><li><b>Transport partners</b> needed fairness, clarity, and confidence in outcomes.</li></ul><p class="note">Optimizing purely for efficiency would increase throughput but erode trust and participation.</p></article>
+      <article class="card reveal"><h3>Business Objective</h3><p>The goal was not to digitize bidding, but to design a decision system that scales responsibly.</p><ul><li>Reducing manual effort while preserving human judgment</li><li>Making bid evaluations transparent and explainable</li><li>Improving price discovery without damaging partner relationships</li></ul></article>
+      <article class="card reveal"><h3>Design Opportunity</h3><p>This project reframed bidding as a decision experience, not a transactional flow. The system needed to:</p><ul><li>Support high-velocity decisions</li><li>Provide context before commitment and after outcomes</li><li>Balance automation with user agency</li><li>Make decisions defensible, not just fast</li></ul></article>
+      <article class="card reveal"><h3>Outcome Significance</h3><p>The bidding module became a core operational primitive:</p><ul><li>Standardized pricing decisions across teams</li><li>Reduced dependency on individual expertise</li><li>Increased partner participation and bid quality</li></ul></article>
+      <article class="card reveal"><h3>Emotional Reality</h3><ul><li>Feels guilty when something is missed</li><li>Anxious about past health but unsure where to check</li><li>Trusts products that feel friendly and dependable</li><li>Avoids apps that feel cold or overly clinical</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="problem" class="sec">
+  <div class="wrap">
+    <h2>Problem Statement</h2>
+    <p class="narrow">As the platform scaled, the existing bidding process became a systemic constraint on growth, efficiency, and partner trust. The issue was not a lack of tooling, but a lack of consistent, explainable, decision-driven processes across procurement operations.</p>
+    <div class="grid g3">
+      <article class="card prob reveal"><div class="ico">⚖️</div><h3>Decision Inconsistency at Scale</h3><p>Bidding outcomes varied significantly depending on:</p><ul><li>Which procurement manager handled the request</li><li>Their personal experience and negotiation style</li><li>Existing informal relationships</li></ul><p class="note">This led to inconsistent pricing, unpredictable outcomes, and internal dependency on individuals rather than systems.</p></article>
+      <article class="card prob reveal"><div class="ico">🚚</div><h3>Low Confidence for Transport Partners</h3><p>Transporters participated in bidding with limited information:</p><ul><li>No visibility into competitiveness of their bids</li><li>No feedback after bid closure</li><li>No understanding of evaluation criteria</li></ul><p class="note">As a result, transporters hesitated to participate, under- or over-priced bids defensively, and questioned the fairness of outcomes. Trust erosion directly reduced bid quality and participation.</p></article>
+      <article class="card prob reveal"><div class="ico">⚙️</div><h3>Operational Inefficiency</h3><div class="flow"><span>Manual Processes</span><span>Slow Cycle Time</span><span>Knowledge Silos</span></div></article>
+    </div>
+    <div class="hmw reveal"><p class="tag light">Core Problem Definition</p><h3>How might we design a bidding system for Fast, Scalable and Fair Decision?</h3>
+      <ul class="pills"><li>Consistent Decisions</li><li>Transparent Process</li><li>Partner Trust</li><li>Auditability</li></ul></div>
+  </div>
+</section>
+
+<section id="challenge" class="sec alt">
+  <div class="wrap">
+    <h2>UX Challenge</h2>
+    <p class="narrow">Designing the bidding module was not a matter of simplifying an interface. It was a challenge of designing decision-making at scale—under conditions of uncertainty, competition, and conflicting incentives. The UX challenge was to translate informal, negotiation-driven bidding into a structured digital system without losing trust, participation, or control.</p>
+    <h3>Core UX Tension</h3>
+    <div class="grid g3 tension">
+      <div class="card reveal"><h4>Procurement teams</h4><p>need speed, standardization, and defensibility</p></div>
+      <div class="card reveal"><h4>Transport partners</h4><p>need fairness, clarity, and confidence</p></div>
+      <div class="card reveal"><h4>The business</h4><p>needs cost efficiency and scalability</p></div>
+    </div>
+    <h3>Key UX Trade-offs that shaped the design</h3>
+    <div class="grid g4">
+      <div class="card tr reveal"><h4>Transparency vs Fairness</h4><p>How much to reveal without encouraging undercutting</p></div>
+      <div class="card tr reveal"><h4>Automation vs Accountability</h4><p>How to speed up decisions without removing human oversight</p></div>
+      <div class="card tr reveal"><h4>Speed vs Confidence</h4><p>How to reduce cycle time without risking costly errors</p></div>
+      <div class="card tr reveal"><h4>Flexibility vs Compliance</h4><p>How to allow logical exceptions without undermining rules</p></div>
+    </div>
+    <h3>Key UX Challenges to Solve</h3>
+    <div class="grid g4 acc" id="challenges">
+      <article class="card ch"><button class="ch-h" aria-expanded="false">Designing for Trust in a Competitive System<span>+</span></button><div class="ch-b"><p>Bidding is inherently adversarial. Users expect to lose sometimes. The challenge was to ensure that:</p><ul><li>Losing a bid still felt fair</li><li>Outcomes felt explainable, not arbitrary</li><li>Users trusted the system even when results were unfavorable</li></ul><p>Trust had to be designed into the interaction model, not added through messaging.</p></div></article>
+      <article class="card ch"><button class="ch-h" aria-expanded="false">Enabling Transparency Without Exposing Sensitive Data<span>+</span></button><div class="ch-b"><p>Complete transparency would create price wars, strategic manipulation and long-term partner disengagement. However, insufficient transparency would reduce confidence, trigger disputes and push users back to offline negotiation.</p><p>The UX challenge was to communicate meaningful signals (competitiveness, ranking, rationale) without revealing raw pricing.</p></div></article>
+      <article class="card ch"><button class="ch-h" aria-expanded="false">Reducing Cognitive Load Under Time Pressure<span>+</span></button><div class="ch-b"><p>Procurement managers handle high bid volumes under tight timelines. Transport partners make pricing decisions with incomplete information, financial risk and limited digital literacy. The system needed to support fast decisions, minimize mental math and avoid overwhelming users with data.</p><p>This required careful information hierarchy and progressive disclosure.</p></div></article>
+      <article class="card ch"><button class="ch-h" aria-expanded="false">Preserving Human Judgment While Introducing Automation<span>+</span></button><div class="ch-b"><p>Full automation risked loss of accountability, reduced user confidence and escalations when outcomes felt wrong. Manual control, however, did not scale. The UX challenge was to automate repeatable decisions, allow human override when needed, and make both states feel intentional and controlled.</p></div></article>
+    </div>
+    <p class="callout">Every UX decision was shaped by the need to protect sensitive pricing, support users with varied digital maturity, perform reliably at high scale, remain auditable and defensible, and enable gradual, non-disruptive adoption.<br><b>How might we design a bidding experience that supports fast, scalable decisions while preserving trust, fairness, and human judgment in a competitive environment?</b></p>
+    <h3>Users of the application</h3>
+    <div class="grid g3 users">
+      <div class="user reveal"><div class="av">RP</div><b>Rakesh Pandey</b><span>Admin</span></div>
+      <div class="user reveal"><div class="av">SR</div><b>Shivam Rana</b><span>Vendor/Logistic</span></div>
+      <div class="user reveal"><div class="av">RK</div><b>Raushan Kumar</b><span>Transporter</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="role" class="sec">
+  <div class="wrap">
+    <h2>My Role &amp; Ownership</h2>
+    <p class="narrow">I led the end-to-end UX for the bidding module, with ownership spanning problem definition, experience strategy, execution quality, and outcome validation. My role was not limited to design delivery. I was accountable for ensuring the solution scaled operationally, aligned with business goals, and earned partner trust.</p>
+    <div class="grid g2">
+      <article class="card reveal"><h3>Scope of Ownership</h3><p>I led the experience end-to-end: from problem framing and UX strategy to research, system design, and post-launch validation. My focus was on high-quality decisions, system integrity and long-term scalability rather than individual screens.</p></article>
+      <article class="card reveal"><h3>Strategic Leadership</h3><p>I collaborated closely with Product, Engineering, Operations, and Design leadership, serving as the design voice in decision-making and translating user and operational risks into clear product direction.</p></article>
+      <article class="card reveal"><h3>Problem Framing &amp; Alignment</h3><p>I reframed the initiative from building a bidding feature to creating a scalable, trusted decision system, shaping investments, success metrics, constraints, and long-term roadmap alignment.</p></article>
+      <article class="card reveal"><h3>Experience Strategy Ownership</h3><p>I defined the experience strategy by resolving key UX tensions, setting clear non-negotiable design principles, and designing adaptable, fair, and explainable bidding models that influenced the broader product direction.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="sec alt">
+  <div class="wrap">
+    <h2>Research &amp; Discovery</h2>
+    <p class="narrow">Designing a bidding module for logistics is a complex systems problem. The research aimed to understand operational and behavioral challenges of logistics teams and transporters.</p>
+    <h3>Research Objectives</h3>
+    <div class="grid g3"><div class="card reveal"><div class="ico">⚖️</div><h4>Balance Cost and Risk</h4></div><div class="card reveal"><div class="ico">🚛</div><h4>Understand Transport Decisions</h4></div><div class="card reveal"><div class="ico">🔍</div><h4>Identify pain points of failure</h4></div></div>
+    <h3>Research Method</h3>
+    <div class="grid g3">
+      <article class="card reveal"><h4>Stakeholder Interview</h4><ul><li>Logistics managers</li><li>Plant operations teams</li><li>Procurement leaders</li><li>Transporter owners and fleet managers</li></ul></article>
+      <article class="card reveal"><h4>Contextual Observation</h4><ul><li>Bid creation → bid participation</li><li>Order allocation → slot booking</li><li>Order fulfillment</li><li>Hand-offs between logistics, plant, and transporter teams</li></ul></article>
+      <article class="card reveal"><h4>Artifact Review</h4><ul><li>Existing bidding tools</li><li>Spreadsheets used for allocation and slot planning</li><li>Performance reports and transporter scorecards</li></ul><p class="note">This helped identify what users trusted versus what they ignored.</p></article>
+    </div>
+    <h3>Key Insights</h3>
+    <p class="narrow">Bidding is not a single decision—it’s a chain of commitments. A bid is only the starting point. Real risk emerges later during vehicle alignment, slot booking, and fulfillment. Existing tools treated bidding as an isolated event.</p>
+    <div class="eq reveal">
+      <div><span>Chain of Commitments</span></div><i>+</i><div><span>Workarounds Signal Risk</span></div><i>=</i><div class="res"><span>Adaptive Platform</span></div>
+    </div>
+    <div class="eq reveal">
+      <div><span>Cost + Quality</span></div><i>+</i><div><span>Trust is Key</span></div><i>=</i><div class="res"><span>Fair, explainable bidding</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="personas" class="sec">
+  <div class="wrap">
+    <h2>Personas</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-p="p1" role="tab">Shivam Rana</button>
+      <button class="tab" data-p="p2" role="tab">Raushan Kumar</button>
+    </div>
+    <article class="persona show" id="p1">
+      <aside><div class="av lg">SR</div><h3>Shivam Rana</h3><p class="role">Senior Manager of the Logistic Enterprise – Bid Creator</p>
+        <dl><dt>Age</dt><dd>30</dd><dt>Education</dt><dd>Mass Communication</dd><dt>Status</dt><dd>Single</dd><dt>Occupation</dt><dd>Senior Manager</dd><dt>Location</dt><dd>Gurugram, Haryana</dd><dt>Organization</dt><dd>Logistics Enterprise</dd></dl>
+        <blockquote>“I don’t just need the lowest price—I need a decision I can defend.”</blockquote>
+        <div class="pills"><span>Introvert</span><span>Thinker</span><span>Spender</span><span>Tech-savvy</span></div></aside>
+      <div class="pbody">
+        <div class="box"><h4>Bio</h4><p>Shivam manages procurement operations for a fast-growing organization with hundreds of daily logistics requirements. He sits at the intersection of cost optimization, SLA adherence, and internal accountability. Amit doesn’t have time to negotiate every load manually, but he also doesn’t trust fully automated systems that remove human judgment.</p></div>
+        <div class="box"><h4>Core needs</h4><ul class="ok"><li>Create and manage bid events</li><li>Ensure cost efficiency without SLA compromise</li><li>Defend allocation decisions internally</li><li>Maintain long-term transporter relationships</li><li>Reduce disputes and escalations</li></ul></div>
+        <div class="box"><h4>Frustrations</h4><ul class="no"><li>Manual bid collection via calls and WhatsApp</li><li>Difficulty comparing bids across multiple factors</li><li>Transporters questioning allocation decisions</li><li>Escalations due to lack of transparency</li><li>Knowledge locked in individual team members</li></ul></div>
+        <div class="box"><h4>Goals</h4><ul><li>Close bids efficiently – reduce cycle time without compromising quality</li><li>Balance cost &amp; SLA – optimize pricing while meeting delivery commitments</li><li>Maintain transparency – ensure all decisions are traceable and defensible</li><li>Enable data-driven decisions – rely on structured insights rather than gut feeling</li></ul></div>
+        <div class="box"><h4>Behavioral Traits</h4><ul><li><b>Decisive &amp; analytical:</b> makes quick decisions backed by data and experience</li><li><b>Pressure-driven:</b> manages high bid volumes under constant pressure</li><li><b>Risk-aware:</b> avoids systems that remove accountability or clarity</li><li><b>Control-oriented:</b> prefers oversight even when automation is present</li></ul></div>
+        <div class="box"><h4>UX Expectations</h4><ul><li>Clear comparison views</li><li>Transparent allocation logic</li><li>Ability to intervene when needed</li><li>Confidence that decisions are fair and defensible</li></ul></div>
+        <div class="box key"><h4>Key UX Implications</h4><ul><li>Needs decision-benefits, not just speed</li><li>Requires transparent comparison, not raw data dumps</li><li>Must feel in control despite automation</li></ul></div>
+      </div>
+    </article>
+    <article class="persona" id="p2">
+      <aside><div class="av lg">RK</div><h3>Raushan Kumar</h3><p class="role">Owner of Transporter Org – Bidder</p>
+        <dl><dt>Age</dt><dd>24</dd><dt>Education</dt><dd>Diploma in Logistic Mgmt.</dd><dt>Status</dt><dd>Single</dd><dt>Occupation</dt><dd>Owner of Transporter Org.</dd><dt>Location</dt><dd>Gurugram, Haryana</dd><dt>Organization</dt><dd>Small – Mid Logistic Operation</dd></dl>
+        <blockquote>“I don’t want to guess—I want to know if I’m bidding right.”</blockquote>
+        <div class="pills"><span>Introvert</span><span>Thinker</span><span>Spender</span><span>Tech-savvy</span></div></aside>
+      <div class="pbody">
+        <div class="box"><h4>Bio</h4><p>Raushan owns a small fleet and relies on consistent contracts to maintain cash flow. He is comfortable using WhatsApp and basic mobile apps, but remains cautious of complex platforms—especially when money is involved. He fears underbidding or over-pricing and values systems that don’t take away control.</p></div>
+        <div class="box"><h4>Core needs</h4><ul class="ok"><li>Discover job &amp; bid opportunities quickly</li><li>Manage multiple bids simultaneously</li><li>Avoid loss-making contracts</li><li>Maintain long-term relationships</li></ul></div>
+        <div class="box"><h4>Frustrations</h4><ul class="no"><li>Bid bidding with no feedback</li><li>Fear of being undercut unfairly</li><li>No clarity on why bids are lost</li><li>Anxiety around committing capacity digitally</li><li>Lack of learning from past bids</li></ul></div>
+        <div class="box"><h4>Goals</h4><ul><li>Competitive bid check – bid confidently, see how your bid compares to market standards</li><li>Avoid underpricing – protect margins and prevent loss</li><li>Clear bid feedback – understand why bids were accepted or rejected</li><li>Confident decisions – commit to bids with complete clarity</li></ul></div>
+        <div class="box"><h4>Behavioral Traits</h4><ul><li><b>Price-sensitive &amp; risk-averse:</b> prefers safe pricing and avoids losing bids</li><li><b>Intuition-driven:</b> relies on personal judgment over data</li><li><b>Needs reassurance:</b> hesitates without clarity or confirmation</li></ul></div>
+        <div class="box"><h4>UX Expectations</h4><ul><li>Clear load details</li><li>Simple and editable bid entry</li><li>Visual cues for bid competitiveness</li><li>Transparency after bid closure</li></ul></div>
+        <div class="box key"><h4>Key UX Implications</h4><ul><li>Needs confidence cues, not complex analytics</li><li>Benefits from learning loops after each bid</li></ul></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="strategy" class="sec alt">
+  <div class="wrap">
+    <h2>Experience Strategy</h2>
+    <p class="narrow">Instead of forcing one rigid bidding model, I proposed adaptive bidding modes.</p>
+    <div class="grid g3">
+      <article class="card strat reveal"><h3>Open Competitive Bidding</h3><ul><li>Encourages discovery</li><li>Suitable for spot demand</li><li>High participation</li></ul></article>
+      <article class="card strat reveal"><h3>Rank-Based Blind Bidding</h3><ul><li>Shows competitiveness without exposing prices</li><li>Reduces fear of manipulation</li><li>Balances transparency and protection</li></ul></article>
+      <article class="card strat reveal"><h3>Negotiated Counter Bidding</h3><ul><li>Preserves human judgment</li><li>Reduces off-platform negotiation</li><li>Prevents escalation calls</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section id="ia" class="sec">
+  <div class="wrap">
+    <h2>Information Architecture</h2>
+    <div class="ia">
+      <div><h4>Bid Setup</h4><p>Define Job &amp; Rules · Set Timeline · Select Eligible Vendors · Publish Bid</p><small>Initiate Bid</small></div>
+      <div><h4>Live Bidding</h4><p>Real-Time Offers · Countdown Timer · Anonymized Bids · Status Updates</p><small>Close Bidding</small></div>
+      <div><h4>Bid Evaluation</h4><p>Compare Bids · System Recommendations · Risk Flags · Shortlist Options</p><small>Make Decision</small></div>
+      <div><h4>Decision &amp; Allocation</h4><p>Define Job &amp; Rules · Set Timeline · Select Eligible Vendors · Publish Bid</p><small>Handle Issues</small></div>
+      <div><h4>History &amp; Audits</h4><p>Bid Records · Performance Metrics · Audit Reports</p><small>Audit Trails</small></div>
+    </div>
+    <div class="exc"><h4>Exceptions &amp; Overrides</h4><p>Manual Adjustments · Delay Handling · Escalation Paths</p></div>
+
+    <h2 id="flow">User Flow</h2>
+    <div class="flowtree">
+      <div class="root">Bidding Module</div>
+      <div class="branches">
+        <div class="br vendor"><h4>Vendor <small>(Bid Creator)</small></h4>
+          <details open><summary>Logistic Dashboard</summary><p>All My Bids · Active, Not Started, Closed</p></details>
+          <details><summary>Create Bids</summary><p>Bid Form · Bid Offering requests</p></details>
+          <details><summary>Slot Management</summary><p>Plant Slot Booking · Slot Calendar</p></details>
+          <details><summary>Performance Dashboard</summary><p>Transporter Benchmarks · Time In Transit</p></details>
+          <details><summary>Logistic &amp; Rewbement</summary><p>Order Assignment · Clubbing/Splitting</p></details>
+        </div>
+        <div class="br trans"><h4>Transporter <small>(Bid Participant)</small></h4>
+          <details open><summary>Transporter Dashboard</summary><p>Fleet Efficiency · Plant Slot Commitments</p></details>
+          <details><summary>My Bids</summary><p>Bid Enrollment · Active Bids · Decision Logs</p></details>
+          <details><summary>Order Management</summary><p>Orders Overview · Vehicle Alignment</p></details>
+          <details><summary>Slot Management</summary><p>Plant Slot Fulfillment · Slot Commitments in Plant</p></details>
+        </div>
+      </div>
+      <ul class="legend"><li>Notifications &amp; Alerts</li><li>Draft</li><li>Active</li><li>Closing Soon</li><li>Closed</li><li>Access Controls &amp; Audit Trails</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="design" class="sec alt">
+  <div class="wrap">
+    <h2>Edge Case Design</h2>
+    <p class="narrow">At scale, the quality of a product is defined less by its happy path and more by how it behaves under stress. As UX Lead, I deliberately designed for failure scenarios, ensuring users always understood what happened, why it happened, and what to do next.</p>
+    <div class="grid g4">
+      <article class="card edge reveal"><h4>Network Drops</h4><p>Graceful Recovery, No Data Loss: auto-save bid drafts, clear retry feedback, explicit submission confirmation.</p><small>UI Signal: Reliability without noise</small></article>
+      <article class="card edge reveal"><h4>Duplicate Bids</h4><p>Prevent errors without blocking users: real-time duplicate detection, contextual warnings, user-controlled resolution.</p><small>UI Signal: Error prevention over correction</small></article>
+      <article class="card edge reveal"><h4>Last-Minute Bid Spikes</h4><p>Clarity during high-pressure moments: countdown-based locking, submission state visibility, no ambiguous states.</p><small>UI Signal: Predictability under pressure</small></article>
+      <article class="card edge reveal"><h4>Over-Commitment</h4><p>Guided decision-making: capacity validation, soft warnings before hard stops, impact shown upfront.</p><small>UI Signal: Design as decision support</small></article>
+    </div>
+    <p class="callout"><b>Bias Perception:</b> Making fairness visible — neutral system language, outcome transparency, consistent logic across users. UI Signal: Trust as a UX outcome.</p>
+
+    <h2>Visual Design Indicators</h2>
+    <div class="grid g2 vis">
+      <article class="card reveal"><h3>Bid Confidence Indicator</h3><p class="note">Behavioral nudge at the moment of decision</p>
+        <div class="gauge" id="gauge" role="group" aria-label="Bid confidence states"><button class="g1 on" data-s="Competitive">Competitive</button><button class="g2" data-s="Aggressive">Aggressive</button><button class="g3" data-s="High Risk">High Risk</button></div>
+        <p class="gout" id="gout">Competitive — you’re likely to be shortlisted at $1,450.</p>
+        <p>Designed to answer one question: <b>Am I making a mistake?</b> Result: increased confident participation, improved bid quality.</p></article>
+      <article class="card reveal"><h3>Progressive Disclosure</h3><p class="note">Information revealed in layers</p>
+        <details class="pd"><summary>Default view: Route · Volume · Deadline</summary><p>Route Plant A → Plant B · Volume 1,690 min · Deadline shown upfront.</p></details>
+        <details class="pd"><summary>Expand: Risk signals</summary><p>On-demand: median SLA 90 min · historical 51 min.</p></details>
+        <p>Why it works: prevents cognitive overload and supports fast decisions under pressure.</p></article>
+      <article class="card reveal"><h3>Editable Bids Until Closure</h3><p class="note">Designed for psychological safety</p>
+        <div class="editbid"><label for="bid">Your bid — editable until T-30</label><div><span>$</span><input id="bid" type="number" value="1360" min="0" step="10"><button id="save">Save</button></div><small id="bmsg">Bid at $1,360 · closes in 36 min</small></div>
+        <p>Users can adjust bids before deadline, respond to new information and correct mistakes safely.</p></article>
+      <article class="card reveal"><h3>Post-Allocation Explanation</h3><p class="note">Outcome transparency without revealing prices</p>
+        <div class="split"><div><b>Lost</b><span>Other award bids $1,200</span></div><div><b>Price weight 50%</b><span>SLA score 2.6/4h · Reliability 3.4/4</span></div></div>
+        <p>Win / loss explained by price, SLA and reliability. Result: decisions feel fair, fewer disputes, no follow-up calls.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="screens" class="sec">
+  <div class="wrap">
+    <h2>Screens</h2>
+    <div class="tabs" id="stabs" role="tablist">
+      <button class="tab on" data-s="vendor">Logistic / Vendor</button>
+      <button class="tab" data-s="trans">Transporters</button>
+    </div>
+    <div class="screens show" id="vendor">
+      <article class="scr reveal"><div class="mock"> <b>Bid Dashboard</b> <img src="./uploads/images/mwdbbxvw-Dashboard.jpg"/></div><p>Live running bid display, bid details and status.</p></article>
+      <article class="scr reveal"><div class="mock"><b>All Bid</b><img src="./uploads/images/mx1fzofz-All-Bid.jpg"/></div><p>This flow supports bulk vehicle requirements, enabling the logistics team to book slots and invite transporters to commit within a given time window.</p></article>
+      <article class="scr reveal"><div class="mock"><b>Order Management</b><img src="./uploads/images/mx1frbhi-Order-Management.jpg"/></div><p>View order details and assign to transporter.</p></article>
+      <article class="scr reveal"><div class="mock"><b>Bid Creation</b><img src="./uploads/images/mx1fsc3q-Bid-Creation.jpg"/></div><p>A guided bid creation flow helps vendors quickly enter bid details, material specifications, and transport requirements—without friction.</p></article>
+      <article class="scr reveal"><div class="mock"><b>Slot Management</b><img src="./uploads/images/mx1ftajt-Slot-Management.jpg"/></div><p>This flow supports bulk vehicle requirements, enabling the logistics team to book slots and invite transporters to commit within a given time window.</p></article>
+    </div>
+    <div class="screens" id="trans">
+      <article class="scr reveal"><div class="mock"><b>Dashboard</b><img src="./uploads/images/mx1g1x71-Dashboard_Treansporter.jpg"/></div><p>Transporters view and assess their fleet details before committing capacity, see live running bids and take the “Bid Now” action based on available capacity and constraints.</p></article>
+      <article class="scr reveal"><div class="mock"><b>Order Management</b><img src="./uploads/images/mx1g38dk-Order-Management_Transporter.jpg"/></div><p>Shows ongoing and completed bids, with the ability to control the order from here and allocate the vehicle for transportation of material.</p></article>
+      <article class="scr reveal"><div class="mock"><b>Slot Master</b><img src="./uploads/images/mx1g2low-Slot-Management_Transporter.jpg"/></div><p>Transporters can view slot details and commitments for the how many vehicle he can provide and also allocate vehicle from there.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="video_screen">
+<div class="wrap">
+<h2> Logistic Portfolio</h2>
+<video width="320" height="240" controls autoplay>
+  <source src="./uploads/videos/mx1i0afk-Biding_Video_-Logistic.mp4" type="video/mp4">
+  <source src="./uploads/videos/mx1i0afk-Biding_Video_-Logistic.mp4" type="video/ogg">
+  Your browser does not support the video tag.
+</video>
+</div>
+
+<div class="wrap">
+<h2> Transporter Portfolio</h2>
+<video width="320" height="240" controls autoplay>
+  <source src="./uploads/videos/mx1i0afk-Biding_Video_-Logistic.mp4" type="video/mp4">
+  <source src="./uploads/videos/mx1i0afk-Biding_Video_-Logistic.mp4" type="video/ogg">
+  Your browser does not support the video tag.
+</video>
+</div>
+</section>
+
+
+<section class="sec alt">
+  <div class="wrap">
+    <h2>Testing &amp; Validation</h2>
+    <p class="narrow">Reducing risk before scaling: for a system that directly impacts cost, capacity, and partner trust, validation could not rely on usability testing alone. The goal was to de-risk decisions before full-scale rollout, while protecting live operations.</p>
+    <div class="grid g2">
+      <article class="card reveal"><h4>Usability Testing with Real Users</h4><ul><li>Conducted scenario-based testing with logistics managers and transporters</li><li>Focused on decision clarity, error recovery and confidence at critical moments</li><li>Validated that users could understand outcomes, not just complete tasks</li></ul><p class="note">Outcome: Key decision points were simplified and failure handling improved.</p></article>
+      <article class="card reveal"><h4>Pilot Rollouts with Shadow Monitoring</h4><ul><li>Rolled out the bidding module in controlled pilots</li><li>Ran the new system in parallel with existing workflows</li><li>Closely monitored mismatches between system outcomes and human decisions</li></ul><p class="note">Outcome: Identified gaps between intended logic and real-world behavior.</p></article>
+      <article class="card reveal"><h4>Feedback Loops with Procurement Teams</h4><ul><li>Established regular review sessions with procurement and operations</li><li>Used qualitative feedback to validate perceived fairness and transparency</li><li>Adjusted explanations and signals based on stakeholder feedback</li></ul><p class="note">Outcome: Stronger internal alignment and faster adoption.</p></article>
+      <article class="card reveal"><h4>Iterative Refinement Based on Behavior</h4><ul><li>Used behavioral data (drop-offs, edits, bid timing) to guide iterations</li><li>Refined confidence indicators, warnings, and messaging</li><li>Prioritized changes that reduced hesitation and workflow complexity</li></ul><p class="note">Outcome: Improved decision quality and reduced workflow complexity.</p></article>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="impact" class="sec impact">
+  <div class="wrap">
+    <h2>Outcomes &amp; Impact</h2>
+    <p class="narrow">The success of the bidding module was evaluated not by feature adoption alone, but by decision quality and trust across the ecosystem.</p>
+    <div class="grid g4 stats">
+      <div class="stat"><b><span class="count" data-to="40">0</span>%</b><span>faster bid closures</span></div>
+      <div class="stat"><b><span class="count" data-to="27">0</span>%</b><span>higher participation</span></div>
+      <div class="stat"><b><span class="count" data-to="19">0</span>%</b><span>cost variance reduction</span></div>
+      <div class="stat"><b>Zero</b><span>dispute escalations</span></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h4>User Sentiment</h4><p class="quote">“This feels fair.”</p><p class="quote">“We trust the system.”</p></div>
+      <div class="card"><h4>Shift in perception</h4><p>From transactional tool to trusted decision-making partner.</p></div>
+    </div>
+    <p class="callout">Speed, decision quality, and trust increased across the bidding ecosystem. The bidding module became a foundational component of the logistics platform, enabling scalable procurement, reducing operational costs, and improving transporter relationships—while setting a strong UX standard for future enterprise products.</p>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  'use strict';
+  const $=(s,c=document)=>c?c.querySelector(s):null;
+  const $$=(s,c=document)=>c?[...c.querySelectorAll(s)]:[];
+
+  // Scroll progress bar
+  const bar=$('#progress');
+  function onScroll(){
+    const h=document.documentElement;
+    const max=h.scrollHeight-h.clientHeight;
+    if(bar&&max>0)bar.style.width=(h.scrollTop/max*100)+'%';
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Countdown timer in hero
+  const t=$('#timer');let sec=33*60+25;
+  if(t){
+    setInterval(()=>{
+      sec=sec>0?sec-1:33*60+25;
+      t.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');
+    },1000);
+  }
+
+  // Reveal on scroll + counters
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    e.target.classList.add('in');io.unobserve(e.target);
+  }),{threshold:.12});
+  $$('.reveal').forEach(el=>io.observe(el));
+
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    const el=e.target,to=+el.dataset.to,t0=performance.now();
+    (function tick(n){
+      const p=Math.min((n-t0)/1200,1);
+      el.textContent=Math.round(to*(1-Math.pow(1-p,3)));
+      if(p<1)requestAnimationFrame(tick);
+    })(t0);
+    cio.unobserve(el);
+  }),{threshold:.6});
+  $$('.count').forEach(el=>cio.observe(el));
+
+  // Challenge accordion
+  $$('.ch-h').forEach(b=>b.addEventListener('click',()=>{
+    const open=b.getAttribute('aria-expanded')==='true';
+    b.setAttribute('aria-expanded',String(!open));
+    if(b.nextElementSibling)b.nextElementSibling.classList.toggle('open',!open);
+  }));
+  const first=$('.ch-h');
+  if(first&&innerWidth>900)first.click();
+
+  // Generic tab switcher
+  function tabs(group,attr){
+    if(!group)return;
+    const btns=$$('.tab',group);
+    btns.forEach(b=>b.addEventListener('click',()=>{
+      btns.forEach(x=>{
+        x.classList.toggle('on',x===b);
+        x.setAttribute('aria-selected',String(x===b));
+      });
+      btns.forEach(x=>{
+        const p=$('#'+x.dataset[attr]);
+        if(p)p.classList.toggle('show',x===b);
+      });
+      $$('.reveal',$('#'+b.dataset[attr])).forEach(r=>r.classList.add('in'));
+    }));
+  }
+  tabs($('#personas .tabs'),'p');
+  tabs($('#stabs'),'s');
+
+  // Bid confidence indicator
+  const msgs={
+    'Competitive':'Competitive — you’re likely to be shortlisted at $1,450.',
+    'Aggressive':'Aggressive — price is low; check your margin and SLA before submitting.',
+    'High Risk':'High Risk — this bid may not cover costs or may miss the SLA.'
+  };
+  const gout=$('#gout');
+  $$('#gauge button').forEach(b=>b.addEventListener('click',()=>{
+    $$('#gauge button').forEach(x=>x.classList.toggle('on',x===b));
+    if(gout)gout.textContent=msgs[b.dataset.s]||'';
+  }));
+
+  // Editable bid
+  const save=$('#save');
+  if(save)save.addEventListener('click',()=>{
+    const v=parseFloat($('#bid').value),m=$('#bmsg');
+    if(!v||v<=0){if(m)m.textContent='Enter a bid amount above $0.';return}
+    if(m)m.textContent='Saved. Bid at $'+v.toLocaleString()+' · you can edit until T-30.';
+  });
+})();
+</script>

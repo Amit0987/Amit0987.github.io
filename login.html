@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; media-src 'self' https:; connect-src 'self' https://api.github.com; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login — Amit Kumar</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/auth.css"><link rel="stylesheet" href="css/connect.css"></head>
+<body class="auth">
+<form id="lf" class="card"><h1>Admin login</h1><p>Sign in to manage your portfolio.</p>
+<input id="lu" placeholder="Username" autocomplete="username" autofocus required><input id="pw" type="password" placeholder="Password" autocomplete="current-password" required>
+<button class="b">Sign in</button><p id="le" class="err"></p><a href="#" id="fg">Forgot password?</a><a href="index.html">← Back to website</a></form>
+<form id="rf" class="card" hidden><h2>Reset password</h2><p>Enter your username, the recovery code you saved when the account was created, and a new password.</p>
+<input id="ru" placeholder="Username" required><input id="rc" placeholder="Recovery code (XXXX-XXXX-XXXX-XXXX)" required><input id="rp" type="password" placeholder="New password (10+ characters)" autocomplete="new-password" required>
+<button class="b">Reset password</button><p id="re" class="err"></p><a href="#" id="bk">← Back to login</a></form>
+<script src="js/core.js?v=4"></script><script src="data/users.js"></script><script src="js/backend.js?v=4"></script><script src="js/auth.js?v=4"></script><script src="js/login.js?v=4"></script>
+</body></html>

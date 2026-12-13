@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+body.auth{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;font:14px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:radial-gradient(520px circle at 82% 8%,rgba(143,108,255,.42),transparent 60%),radial-gradient(420px circle at 8% 92%,rgba(200,242,90,.16),transparent 60%),#16132B}
+.card{width:min(400px,100%);background:#fff;border-radius:24px;padding:34px;display:grid;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.45)}.card[hidden]{display:none}
+.card h1,.card h2{margin:0;font-size:24px;font-weight:600}.card p{margin:0;color:#5B5878;font-size:13px}.card .err{color:#B42318;font-weight:500}
+.card input{width:100%;padding:12px 14px;border:1px solid #CFCBE6;border-radius:12px;font:inherit}.card a{color:#16132B;font-size:13px}
+.b{background:#16132B;color:#fff;border:0;border-radius:99px;padding:12px 20px;font:500 14px system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;cursor:pointer}.b.ghost{background:#fff;color:#16132B;border:1px solid #CFCBE6}
+.codebox{font:600 19px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-align:center;background:#F5F4FA;border:1px dashed #8F6CFF;border-radius:12px;padding:14px;user-select:all}
+@media (pointer:coarse){a,button.link,.card a{display:inline-flex;align-items:center;min-height:44px}}

@@ -1,0 +1,194 @@
+/* ==========================================================================
+   WORK DETAIL PAGE STYLESHEET (css/project.css)
+   Applies to project.html and Admin live preview.
+   ========================================================================== */
+
+/* Page layout container */
+.project-detail {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 110px 24px 80px;
+  box-sizing: border-box;
+}
+
+/* Floating "All work" back button (fixed bottom-left corner) */
+.back-link,
+.floating-back-btn {
+  position: fixed !important;
+  bottom: 28px !important;
+  left: 28px !important;
+  z-index: 99999 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  color: var(--ink, #16132B) !important;
+  background: rgba(251, 249, 244, 0.94) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid var(--line, #E3E0F1) !important;
+  padding: 12px 22px !important;
+  border-radius: 999px !important;
+  margin: 0 !important;
+  box-shadow: 0 8px 24px rgba(22,19,43, 0.12), 0 2px 6px rgba(22,19,43, 0.06) !important;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, background 0.2s ease, color 0.2s ease !important;
+  cursor: pointer !important;
+}
+
+.back-link:hover,
+.floating-back-btn:hover {
+  background: var(--ink, #16132B) !important;
+  color: #FFFFFF !important;
+  border-color: var(--ink, #16132B) !important;
+  box-shadow: 0 12px 32px rgba(22,19,43, 0.22), 0 4px 10px rgba(22,19,43, 0.12) !important;
+  transform: translateY(-2px) scale(1.02) !important;
+}
+
+.back-link:active,
+.floating-back-btn:active {
+  transform: translateY(0) scale(0.98) !important;
+  box-shadow: 0 4px 12px rgba(22,19,43, 0.15) !important;
+}
+
+/* Dark background mode */
+.pg-light .back-link,
+.pg-light .floating-back-btn {
+  background: rgba(22,19,43, 0.88) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4) !important;
+}
+
+.pg-light .back-link:hover,
+.pg-light .floating-back-btn:hover {
+  background: #FFFFFF !important;
+  color: #16132B !important;
+  border-color: #FFFFFF !important;
+}
+
+@media (max-width: 600px) {
+  .back-link,
+  .floating-back-btn {
+    bottom: 20px !important;
+    left: 20px !important;
+    padding: 10px 18px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* Custom page wrapper */
+.project-custom-page {
+  width: 100%;
+}
+
+.project-custom-page img,
+.project-custom-page video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+/* Base Case Study Utility Classes (Ready to use in Admin) */
+.cs-hero {
+  margin-bottom: 48px;
+}
+
+.cs-hero h1 {
+  font-size: clamp(32px, 5.2vw, 56px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  color: var(--ink, #16132B);
+  margin: 12px 0 16px;
+}
+
+.cs-lead {
+  font-size: clamp(17px, 2.2vw, 21px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--mute, #5B5878);
+  margin: 0;
+}
+
+.cs-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--card, #FFFFFF);
+  border: 1px solid var(--line, #E3E0F1);
+  color: var(--ink, #16132B);
+}
+
+.cs-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 36px 0;
+}
+
+.cs-metric {
+  background: var(--card, #FFFFFF);
+  border: 1px solid var(--line, #E3E0F1);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.cs-metric b {
+  display: block;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--ink, #16132B);
+  margin-bottom: 6px;
+}
+
+.cs-metric span {
+  font-size: 13.5px;
+  color: var(--mute, #5B5878);
+  line-height: 1.4;
+  display: block;
+}
+
+.cs-section {
+  margin: 48px 0;
+}
+
+.cs-section h2 {
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--ink, #16132B);
+  margin: 0 0 16px;
+}
+
+.cs-section p {
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: var(--ink, #16132B);
+  margin: 0 0 16px;
+}
+
+.cs-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+@media (max-width: 768px) {
+  .project-detail, #projbox {
+    padding-top: 85px;
+  }
+  .cs-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}

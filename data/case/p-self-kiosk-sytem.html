@@ -1,0 +1,545 @@
+
+<!-- ===== COPY FROM HERE when adding this to your own page. Keep smartserve.css uploaded and fix its path below. ===== -->
+<div class="ss-app">
+<main id="main">
+<section id="hero" class="hero" aria-labelledby="title">
+  <div class="wrap herogrid">
+    <div class="herotext">
+      
+<p class="chip">Product Management case study · Food &amp; Beverage</p>
+      <h1 id="title">The menu said yes. The kitchen said no.</h1>
+      
+<p class="lead">SmartServe connects ingredient stock to what customers can order, so nobody pays for food the kitchen cannot make.</p>
+      <div class="meta" id="meta"><span>Role: Product Manager</span><span>Stage: Proposed MVP + pilot</span><span>Product: Kiosk + inventory sync platform</span><span>Market: Quick-service restaurants</span></div>
+      
+<p class="cta"><a class="btn" href="smartserve-prototype.html" target="_blank" rel="noopener">Try the prototype app<span class="sr"> (opens in a new tab)</span></a> <a class="btn ghost" href="#problem">Read the case study</a></p>
+      <ul class="paths">
+<li><a href="#summary"><b>2-minute read</b>Summary and problem</a></li>
+<li><a href="smartserve-prototype.html" target="_blank" rel="noopener"><b>Hands-on</b>Order, pay, run the kitchen</a></li>
+<li><a href="#kpi"><b>The numbers</b>KPIs, pilot, pricing</a></li></ul>
+      
+<p class="note">Status: research-backed proposal. Targets and finances are hypotheses to validate in a pilot, not achieved results.</p>
+    </div>
+    <div class="heroart" id="heroart" role="img" aria-label="The customer screen shows Chicken Burger as available, but the kitchen shelf shows zero chicken patties, so the order fails."><div class="pane" aria-hidden="true">
+<p class="lab">Customer's screen</p><div class="mini"><svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><path d="M16 46a44 32 0 0 1 88 0z" fill="#E0A04A"></path><g fill="#FFF3D6"><ellipse cx="42" cy="30" rx="4" ry="2"></ellipse><ellipse cx="62" cy="24" rx="4" ry="2"></ellipse><ellipse cx="80" cy="31" rx="4" ry="2"></ellipse></g><path d="M12 50q8 8 16 0t16 0t16 0t16 0t16 0t16 0v6H12z" fill="#4FA34A"></path><rect x="14" y="56" width="92" height="13" rx="6" fill="#B8742A"></rect><path d="M16 72h88v5a11 11 0 0 1-11 11H27a11 11 0 0 1-11-11z" fill="#E0A04A"></path></svg><b>Chicken Burger</b><span class="pill ok"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg> Available</span></div></div><div class="pane dk" aria-hidden="true">
+<p class="lab">Kitchen shelf</p><div class="shelf"><b>0</b><span>chicken patties left</span></div></div><span class="stamp" aria-hidden="true">Order failed</span></div>
+  </div>
+</section>
+<div class="wrap" id="stats">
+<h2 class="sr">Key targets</h2><div class="statband"><div class="stat"><b>6% → 2%</b><span>Stockout-affected orders (target)</span></div><div class="stat"><b>5 s</b><span>Menu update after a stock change (target)</span></div><div class="stat"><b>95%</b><span>Inventory accuracy (target)</span></div><div class="stat"><b>8 months</b><span>Modelled payback with leasing</span></div></div>
+<p class="statnote">All figures are hypotheses to validate in the pilot, not results.</p></div>
+<div class="strip" id="strip" aria-hidden="true"><div class="chipfood"><svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><path d="M16 46a44 32 0 0 1 88 0z" fill="#E0A04A"></path><g fill="#FFF3D6"><ellipse cx="42" cy="30" rx="4" ry="2"></ellipse><ellipse cx="62" cy="24" rx="4" ry="2"></ellipse><ellipse cx="80" cy="31" rx="4" ry="2"></ellipse></g><path d="M12 50q8 8 16 0t16 0t16 0t16 0t16 0t16 0v6H12z" fill="#4FA34A"></path><rect x="14" y="56" width="92" height="13" rx="6" fill="#B8742A"></rect><path d="M16 72h88v5a11 11 0 0 1-11 11H27a11 11 0 0 1-11-11z" fill="#E0A04A"></path></svg>Chicken Burger<span class="pill ok"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg> Available</span></div><div class="chipfood"><svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><path d="M16 46a44 32 0 0 1 88 0z" fill="#E0A04A"></path><g fill="#FFF3D6"><ellipse cx="42" cy="30" rx="4" ry="2"></ellipse><ellipse cx="62" cy="24" rx="4" ry="2"></ellipse><ellipse cx="80" cy="31" rx="4" ry="2"></ellipse></g><path d="M12 50q8 8 16 0t16 0t16 0t16 0t16 0t16 0v6H12z" fill="#4FA34A"></path><rect x="14" y="56" width="92" height="13" rx="6" fill="#5B7F2B"></rect><path d="M16 72h88v5a11 11 0 0 1-11 11H27a11 11 0 0 1-11-11z" fill="#E0A04A"></path></svg>Veg Burger<span class="pill ok"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg> Available</span></div><div class="chipfood"><svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><path d="M16 46a44 32 0 0 1 88 0z" fill="#E0A04A"></path><g fill="#FFF3D6"><ellipse cx="42" cy="30" rx="4" ry="2"></ellipse><ellipse cx="62" cy="24" rx="4" ry="2"></ellipse><ellipse cx="80" cy="31" rx="4" ry="2"></ellipse></g><path d="M12 50q8 8 16 0t16 0t16 0t16 0t16 0t16 0v6H12z" fill="#4FA34A"></path><rect x="14" y="56" width="92" height="13" rx="6" fill="#EAD28A"></rect><path d="M16 72h88v5a11 11 0 0 1-11 11H27a11 11 0 0 1-11-11z" fill="#E0A04A"></path></svg>Paneer Burger<span class="pill low"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2zM12 10v5M12 18h.01"></path></svg> Only 2 left</span></div><div class="chipfood"><svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><g fill="#F5C542"><rect x="34" y="14" width="9" height="44" rx="3" transform="rotate(-10 38 36)"></rect><rect x="48" y="8" width="9" height="48" rx="3"></rect><rect x="62" y="10" width="9" height="48" rx="3" transform="rotate(6 66 34)"></rect><rect x="76" y="16" width="9" height="42" rx="3" transform="rotate(14 80 37)"></rect></g><path d="M30 52h60l-7 40H37z" fill="#D7372F"></path><path d="M30 52h60l-1.5 9h-57z" fill="#B02620"></path></svg>Fries<span class="pill ok"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg> Available</span></div><div class="chipfood"><svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><path d="M36 28h48l-6 62H42z" fill="#fff" stroke="#8B5E3C" stroke-width="3"></path><path d="M39 50h42l-3.5 40h-35z" fill="#A9743F"></path><rect x="33" y="22" width="54" height="8" rx="4" fill="#8B5E3C"></rect><path d="M68 4l-6 20" stroke="#D7372F" stroke-width="5" stroke-linecap="round"></path></svg>Cold Coffee<span class="pill bad"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg> Out of stock</span></div></div>
+<div id="sections">
+<section class="s" id="summary" aria-labelledby="summary-h"><div class="wrap">
+<h2 id="summary-h">Executive summary</h2>
+<p class="lede">Restaurants show items the kitchen can no longer make, because stock, kitchen and ordering channels are not connected.</p><div class="grid"><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg></span>
+<h3>Connects</h3>
+<p>Kiosk, menu, ingredient inventory, POS and payments, kitchen display, manager dashboard.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg></span>
+<h3>Checks first</h3>
+<p>Availability is validated and ingredients reserved before an order is confirmed.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg></span>
+<h3>Updates everywhere</h3>
+<p>Availability changes publish to every ordering channel within seconds.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8"></path></svg></span>
+<h3>Goal</h3>
+<p>Cut orders affected by missing ingredients while improving inventory visibility.</p></div></div></div>
+</section>
+<section class="s dark" id="problem" aria-labelledby="problem-h"><div class="wrap">
+<h2 id="problem-h">The problem</h2>
+<p class="lede">How might we help customers order only what the kitchen can prepare, while managers keep stock and menu reliable?</p><div class="grid"><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2zM12 10v5M12 18h.01"></path></svg></span>
+<h3>What goes wrong</h3>
+<p>Customer picks an item, pays or tries to, then learns it cannot be made.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v12H3zM3 10h18"></path></svg></span>
+<h3>What it costs</h3>
+<p>Cancellations, refunds, customer calls, kitchen delays, extra waste, lost trust.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg></span>
+<h3>Root cause</h3>
+<p>No timely link between real ingredient stock and the menu customers see.</p></div></div></div>
+</section>
+<section class="s" id="research" aria-labelledby="research-h"><div class="wrap">
+<h2 id="research-h">Research and evidence</h2>
+<p class="lede">Published research supports investigating the problem. It is context, not proof for any one restaurant.</p><div class="grid"><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span>
+<h3>A. Inventory accuracy</h3>
+<p>A 2026 restaurant case study reported record accuracy rising from 79.1% to 82.6%. One case, not a benchmark.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.2L20 7H6.2M9 20h.01M17 20h.01"></path></svg></span>
+<h3>B. Kiosk adoption</h3>
+<p>A 2023 study (430 responses, Journal of Hospitality and Tourism Technology) found performance expectancy, ease of use, facilitating conditions and trust drive kiosk use.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18"></path></svg></span>
+<h3>C. Self-ordering</h3>
+<p>Management Science research found self-ordering can lower waiting costs and may raise demand, depending on customers' sensitivity to waiting.</p></div></div></div>
+</section>
+<section class="s tint" id="interviews" aria-labelledby="interviews-h"><div class="wrap">
+<h2 id="interviews-h">Interview insights</h2>
+<p class="lede">SAMPLE DATA. These five interviews are illustrative, written to show how findings feed product decisions. Replace them with your real interviews; do not present them as completed research.</p><span class="badge">Sample data: replace after fieldwork</span><div class="grid g3" style="margin-top:14px"><div class="card"><span class="tag">Stockouts and cancellations</span>
+<h3>P1 · Restaurant manager</h3>
+<p class="quote">“Around the lunch rush, three or four orders a day hit a sold-out item. I find out when the cashier shouts.”</p>
+<p><b>Product implication:</b> Manual sold-out marking is too slow → automatic availability.</p></div><div class="card"><span class="tag">Stock updates</span>
+<h3>P2 · Kitchen manager</h3>
+<p class="quote">“The sheet says 14 patties, the fridge has 12. Nobody logs staff meals or drops.”</p>
+<p><b>Product implication:</b> Waste and staff-meal logging must take two taps.</p></div><div class="card"><span class="tag">Order corrections</span>
+<h3>P3 · Cashier</h3>
+<p class="quote">“I fix about one order in ten. Half are because an item ran out after it was rung up.”</p>
+<p><b>Product implication:</b> Revalidate at checkout; offer alternatives.</p></div><div class="card"><span class="tag">Preparation and waste</span>
+<h3>P4 · Kitchen employee</h3>
+<p class="quote">“We find out an item is gone when we reach for it. Then I walk to the counter.”</p>
+<p><b>Product implication:</b> KDS shortage report that updates the menu.</p></div><div class="card"><span class="tag">Availability and trust</span>
+<h3>P5 · Customer</h3>
+<p class="quote">“I'd rather see 'out of stock' before paying. A similar swap is fine if you tell me the price.”</p>
+<p><b>Product implication:</b> Show status early; alternatives with price difference.</p></div><div class="card sum">
+<h3>The common thread</h3>
+<p>Everyone finds out about a stockout late: staff at the shelf, customers at the counter. The product should tell the menu first.</p></div></div>
+<h3 style="margin:26px 0 6px">Observation baseline (sample)</h3><div class="obs"><div><b>6%</b><span>Orders hit unavailable item</span></div><div><b>10%</b><span>Orders corrected</span></div><div><b>12 min</b><span>Menu update delay, minutes</span></div></div></div>
+</section>
+<section class="s" id="fieldwork" aria-labelledby="fieldwork-h"><div class="wrap">
+<h2 id="fieldwork-h">Fieldwork kit: validate before you claim</h2>
+<p class="lede">Run three interviews, one observation and five usability sessions, then replace the sample data. Nothing below is a result until you record it.</p><div class="grid"><div class="card">
+<h3>Interviews</h3>
+<p><progress id="pi" max="3" value="0" aria-label="Interviews"></progress> <span id="pit">0 of 3 done</span></p></div><div class="card">
+<h3>Observation</h3>
+<p><progress id="po" max="1" value="0" aria-label="Observation"></progress> <span id="pot">0 of 1 done</span></p></div><div class="card">
+<h3>Usability sessions</h3>
+<p><progress id="pu" max="5" value="0" aria-label="Usability sessions"></progress> <span id="put">0 of 5 done</span></p></div></div>
+<h3 class="h3">Hypotheses to test</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Hypothesis</th><th scope="col">Evidence needed</th><th scope="col">Status</th></tr>
+<tr><td>H1: 3% or more of orders hit an unavailable item</td><td>Observation tally ÷ total orders</td><td>Not tested</td></tr>
+<tr><td>H2: Marking an item sold out takes over 5 minutes</td><td>Time between stockout and menu update</td><td>Not tested</td></tr>
+<tr><td>H3: System stock differs from physical stock by over 10%</td><td>Count 5 high-use ingredients</td><td>Not tested</td></tr>
+<tr><td>H4: Customers prefer to see availability before paying</td><td>Customer interview, question 3</td><td>Not tested</td></tr>
+<tr><td>H5: Half of customers accept a similar alternative</td><td>Customer interview + prototype task T2</td><td>Not tested</td></tr>
+<tr><td>H6: A restaurant would pay ₹5,000 a month</td><td>Willingness-to-pay questions (below)</td><td>Not tested</td></tr></tbody>
+</table></div>
+<h3 class="h3">Interview guide</h3><div class="grid"><div class="card">
+<h3>Restaurant manager (30 min)</h3><ol>
+<li>How often do customers order an item you cannot make?</li>
+<li>How do you mark an item sold out, and how long does it take?</li>
+<li>What does a cancelled order cost you in time, money and goodwill?</li>
+<li>How do you check that system stock matches the shelf?</li>
+<li>Price check: at what monthly price is this too cheap to trust, a bargain, getting expensive, too expensive?</li></ol></div><div class="card">
+<h3>Cashier (20 min)</h3><ol>
+<li>Tell me about the last time an item ran out after an order.</li>
+<li>How do you tell the customer? What do they say?</li>
+<li>How often do you fix an order? Why?</li></ol></div><div class="card">
+<h3>Customer (15 min)</h3><ol>
+<li>Tell me about a time you ordered something unavailable. What happened next?</li>
+<li>Would you want to see availability before you pay? Why?</li>
+<li>If your item is gone, what would you accept as a swap?</li></ol></div></div>
+<h3 class="h3">Observation sheet</h3><div class="fw" id="obsbox"></div>
+<h3 class="h3">Evidence register</h3><div class="fw" id="evibox"></div>
+<p class="lede" style="margin-top:14px">Method: get consent, use IDs instead of names, record the exact words, tag each quote to a hypothesis, and mark a hypothesis confirmed only when two sources agree. When interviews reach 3, set status.interviews to [3,3] in script.js and the Sample badge changes.</p></div>
+</section>
+<section class="s dark" id="rootcause" aria-labelledby="rootcause-h"><div class="wrap">
+<h2 id="rootcause-h">Root cause: 5 Whys</h2>
+<p class="lede">Each answer explains the one before it.</p><ol class="steps">
+<li>Why do customers order unavailable food? The menu still shows it as available.</li>
+<li>Why? The menu gets no timely inventory updates.</li>
+<li>Why? Kitchen staff pass on stock changes by hand.</li>
+<li>Why? Ordering, inventory and kitchen systems are not consistently integrated.</li>
+<li>Why? No single process links ingredient use, stock adjustments, menu availability and order confirmation.</li></ol></div>
+</section>
+<section class="s" id="market" aria-labelledby="market-h"><div class="wrap">
+<h2 id="market-h">Competitive landscape</h2>
+<p class="lede">Kiosks and inventory sync are not new. SmartServe's difference is ingredient-level trust, not the touchscreen.</p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Competitor</th><th scope="col">Already offers</th><th scope="col">SmartServe opportunity</th></tr>
+<tr><td>Square Kiosk</td><td>Self-ordering, menu sync, POS and KDS</td><td>Ingredient-level reconciliation, configurable workflows</td></tr>
+<tr><td>Toast</td><td>Ordering and kitchen coordination</td><td>Transparent availability and exception management</td></tr>
+<tr><td>NCR Voyix</td><td>POS, central menu, kitchen workflows</td><td>Simpler experience for smaller operators</td></tr>
+<tr><td>Oracle Simphony</td><td>Enterprise POS and inventory</td><td>Accessible MVP for independents and small chains</td></tr></tbody>
+</table></div>
+<p class="lede" style="margin-top:16px">Proposed differentiators (to validate): recipe-based consumption, stock reservation at checkout, automatic availability, physical-vs-system reconciliation, kitchen exception handling, confidence indicators, alternative recommendations. The availability engine is channel-independent; the kiosk is the first channel.</p></div>
+</section>
+<section class="s dark" id="kpi" aria-labelledby="kpi-h"><div class="wrap">
+<h2 id="kpi-h">KPI framework</h2>
+<p class="lede">Each KPI has a definition, a formula, a baseline and a target. Targets are hypotheses.</p><div class="grid g3"><div class="card kpi"><span class="tag">North Star</span>
+<h3>Stockout-affected order rate</h3><big>6% → ≤2%</big><dl><dt>Definition</dt><dd>Orders cancelled, changed or delayed because an ingredient was missing after the customer chose the item.</dd><dt>Formula</dt><dd class="fm">Stockout-affected orders ÷ total orders × 100</dd><dt>How to measure</dt><dd>Log a reason for every cancellation; separate from payment failures and preference changes.</dd><dt>Why this target</dt><dd>67% relative cut; ambitious, not an industry benchmark.</dd></dl></div><div class="card kpi"><span class="tag">Trust</span>
+<h3>Inventory record accuracy</h3><big>≥95%</big><dl><dt>Definition</dt><dd>How closely system stock matches an independent physical count.</dd><dt>Formula</dt><dd class="fm">1 − (Σ|system − physical| × unit cost ÷ Σ physical × unit cost)</dd><dt>How to measure</dt><dd>Independent counts, not system records. Define handling of zero quantities first.</dd><dt>Why this target</dt><dd>Operational threshold; the 2026 case reached 82.6%.</dd></dl></div><div class="card kpi"><span class="tag">Speed</span>
+<h3>Availability update latency</h3><big>≤5 s</big><dl><dt>Definition</dt><dd>Time from an inventory event to the updated kiosk display.</dd><dt>Formula</dt><dd class="fm">Display timestamp − event timestamp (95th percentile)</dd><dt>How to measure</dt><dd>Timestamp both ends.</dd><dt>Why this target</dt><dd>Limits how long customers see stale menus.</dd></dl></div><div class="card kpi"><span class="tag">Guardrail</span>
+<h3>False unavailability</h3><big>≤2%</big><dl><dt>Definition</dt><dd>Items hidden or blocked although stock existed.</dd><dt>Formula</dt><dd class="fm">Blocked selections with stock ÷ attempted selections</dd><dt>How to measure</dt><dd>Compare blocked selections against physical checks.</dd><dt>Why this target</dt><dd>Stops over-cautious safety stock hurting sales.</dd></dl></div><div class="card kpi"><span class="tag">Experience</span>
+<h3>Alternative acceptance</h3><big>≥50%</big><dl><dt>Definition</dt><dd>Share of offered alternatives that customers accept.</dd><dt>Formula</dt><dd class="fm">Accepted alternatives ÷ eligible offers</dd><dt>How to measure</dt><dd>Event log from kiosk.</dd><dt>Why this target</dt><dd>Initial experiment target.</dd></dl></div><div class="card kpi"><span class="tag">Cost</span>
+<h3>Waste reduction</h3><big>−10%</big><dl><dt>Definition</dt><dd>Fall in ingredient waste against baseline.</dd><dt>Formula</dt><dd class="fm">(Baseline waste − pilot waste) ÷ baseline waste</dd><dt>How to measure</dt><dd>By cost or weight, not staff estimates.</dd><dt>Why this target</dt><dd>Needs a two-week baseline.</dd></dl></div></div>
+<p class="lede" style="margin-top:16px">Rules: two-week baseline, comparable weekdays, split peak and off-peak, report sample sizes and missing data, compare only after the pilot.</p></div>
+</section>
+<section class="s" id="solution" aria-labelledby="solution-h"><div class="wrap">
+<h2 id="solution-h">The solution</h2>
+<p class="lede">Four components work from one shared availability service.</p><div class="grid"><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.2L20 7H6.2M9 20h.01M17 20h.01"></path></svg></span>
+<h3>Customer kiosk</h3>
+<p>Browse, customise, see live availability, get alternatives, pay, track the order.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg></span>
+<h3>Inventory and availability engine</h3>
+<p>Ingredient stock, recipes, available portions, reservations, checkout validation, channel updates.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14a4 4 0 1 1 2-7.5A4 4 0 0 1 16 6a4 4 0 0 1 2 8v5H6z"></path></svg></span>
+<h3>Kitchen display</h3>
+<p>View orders, mark preparing/ready, record replacements, waste and shortages.</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span>
+<h3>Manager dashboard</h3>
+<p>Stock levels, low-stock alerts, discrepancies, physical counts, approvals, waste.</p></div></div></div>
+</section>
+<section class="s tint" id="inventory" aria-labelledby="inventory-h"><div class="wrap">
+<h2 id="inventory-h">Inventory accuracy design</h2>
+<p class="lede">Taking away stock on every order is not enough. Kitchens lose food to waste, staff meals and portioning, so SmartServe keeps a ledger.</p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Formula</th><th scope="col">Definition</th></tr>
+<tr><td>Available stock</td><td>On-hand − reserved − safety stock</td></tr>
+<tr><td>Available portions</td><td>Minimum of (available ingredient ÷ quantity per recipe)</td></tr>
+<tr><td>Example</td><td>10 patties, 20 buns, 15 lettuce → 10 chicken burgers; patties are the limit.</td></tr></tbody>
+</table></div>
+<h3 style="margin:24px 0 10px">Ledger events</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Event</th><th scope="col">Inventory effect</th></tr>
+<tr><td>Goods received</td><td>Increase</td></tr>
+<tr><td>Preparation</td><td>Move to prepared stock</td></tr>
+<tr><td>Order reservation</td><td>Reserve</td></tr>
+<tr><td>Order confirmed</td><td>Commit consumption</td></tr>
+<tr><td>Payment failure</td><td>Release reservation</td></tr>
+<tr><td>Waste / staff meal</td><td>Decrease</td></tr>
+<tr><td>Physical count</td><td>Approved adjustment</td></tr>
+<tr><td>Supplier return</td><td>Decrease</td></tr></tbody>
+</table></div>
+<h3 style="margin:24px 0 10px">Keeping stock trustworthy</h3><ol class="steps">
+<li>Receiving control: record deliveries and invoices.</li>
+<li>Preparation control: record batch quantity and expected yield.</li>
+<li>Consumption control: reconcile actual use to recipe.</li>
+<li>Waste control: simple log for spoilage, drops, errors, staff meals.</li>
+<li>Physical counts: daily for risky items, cycle counts for the rest.</li>
+<li>Manager approval for large adjustments.</li>
+<li>Variance monitoring flags repeat discrepancies.</li>
+<li>Confidence labels: Verified, Estimated, Needs verification.</li></ol></div>
+</section>
+<section class="s dark" id="workflow" aria-labelledby="workflow-h"><div class="wrap">
+<h2 id="workflow-h">Ordering workflow</h2>
+<p class="lede">Availability is checked three times before the kitchen sees an order.</p><ol class="steps">
+<li>Customer opens the kiosk; current menu shows.</li>
+<li>Customer selects an item; ingredients validated.</li>
+<li>Item is added to the cart.</li>
+<li>At checkout, availability is revalidated.</li>
+<li>Ingredients are reserved temporarily.</li>
+<li>Customer pays.</li>
+<li>Payment success commits the reservation.</li>
+<li>Order goes to the kitchen display.</li>
+<li>Actual consumption is reconciled.</li>
+<li>Customer receives the order.</li></ol>
+<p class="msg" style="margin-top:14px;color:var(--ink)">If an item becomes unavailable: keep other cart items, explain, offer alternatives with price difference, recalculate. Concurrency uses atomic reservations with expiry and idempotency keys. If payment times out, check the gateway before releasing stock.</p></div>
+</section>
+<section class="s" id="journey" aria-labelledby="journey-h"><div class="wrap">
+<h2 id="journey-h">Customer journey map</h2>
+<p class="lede">Persona (to validate): Aarav, 28, office worker with a 30-minute lunch break who orders at the kiosk. Emotion scale: 1 frustrated to 5 delighted.</p><div class="card"><svg viewBox="0 0 620 240" role="img" aria-labelledby="jt jd"><title id="jt">Customer emotion by journey stage</title><desc id="jd">Today emotion falls to 1 while waiting; with SmartServe it stays between 3 and 5.</desc><g stroke="#D5DAE6"><line x1="116" x2="600" y1="190" y2="190"></line><line x1="116" x2="600" y1="152" y2="152"></line><line x1="116" x2="600" y1="114" y2="114"></line><line x1="116" x2="600" y1="76" y2="76"></line><line x1="116" x2="600" y1="38" y2="38"></line></g><polyline points="140,76 228,76 316,76 404,152 492,190 580,152" fill="none" stroke="#A12A1B" stroke-width="3" stroke-dasharray="7 5"></polyline><polyline points="140,76 228,38 316,76 404,114 492,76 580,38" fill="none" stroke="#1F2A44" stroke-width="3"></polyline><circle cx="140" cy="76" r="5" fill="#A12A1B"></circle><circle cx="228" cy="76" r="5" fill="#A12A1B"></circle><circle cx="316" cy="76" r="5" fill="#A12A1B"></circle><circle cx="404" cy="152" r="5" fill="#A12A1B"></circle><circle cx="492" cy="190" r="5" fill="#A12A1B"></circle><circle cx="580" cy="152" r="5" fill="#A12A1B"></circle><rect x="135" y="71" width="10" height="10" fill="#1F2A44"></rect><rect x="223" y="33" width="10" height="10" fill="#1F2A44"></rect><rect x="311" y="71" width="10" height="10" fill="#1F2A44"></rect><rect x="399" y="109" width="10" height="10" fill="#1F2A44"></rect><rect x="487" y="71" width="10" height="10" fill="#1F2A44"></rect><rect x="575" y="33" width="10" height="10" fill="#1F2A44"></rect><text x="140" y="228" text-anchor="middle" font-size="14" fill="#141B2D">Arrive</text><text x="228" y="228" text-anchor="middle" font-size="14" fill="#141B2D">Browse</text><text x="316" y="228" text-anchor="middle" font-size="14" fill="#141B2D">Choose</text><text x="404" y="228" text-anchor="middle" font-size="14" fill="#141B2D">Checkout</text><text x="492" y="228" text-anchor="middle" font-size="14" fill="#141B2D">Wait</text><text x="580" y="228" text-anchor="middle" font-size="14" fill="#141B2D">Collect</text><text x="108" y="43" text-anchor="end" font-size="13" fill="#434C63">5 Delighted</text><text x="108" y="119" text-anchor="end" font-size="13" fill="#434C63">3 Neutral</text><text x="108" y="195" text-anchor="end" font-size="13" fill="#434C63">1 Frustrated</text></svg>
+<p class="lg"><b>Dashed red, circles: today.</b> <b style="color:#1F2A44">Solid navy, squares: with SmartServe.</b> Scores are hypotheses until interviews confirm them.</p></div>
+<h3 class="h3">Stage details</h3><div class="grid g3"><div class="card jc">
+<h4>Arrive</h4>
+<p class="tl">Customer does</p>
+<p>Joins the queue and walks to the kiosk</p>
+<p class="tl bd">Pain today</p>
+<p>None yet</p>
+<p class="tl gd">With SmartServe</p>
+<p>Same</p>
+<p class="tl">Metric moved</p>
+<p>Queue time</p></div><div class="card jc">
+<h4>Browse</h4>
+<p class="tl">Customer does</p>
+<p>Scans the menu</p>
+<p class="tl bd">Pain today</p>
+<p>Menu shows items that are gone</p>
+<p class="tl gd">With SmartServe</p>
+<p>Live status: available, low, out</p>
+<p class="tl">Metric moved</p>
+<p>Stale-menu views</p></div><div class="card jc">
+<h4>Choose</h4>
+<p class="tl">Customer does</p>
+<p>Picks a Chicken Burger</p>
+<p class="tl bd">Pain today</p>
+<p>No hint that stock is low</p>
+<p class="tl gd">With SmartServe</p>
+<p>Low-stock warning</p>
+<p class="tl">Metric moved</p>
+<p>False unavailability</p></div><div class="card jc">
+<h4>Checkout</h4>
+<p class="tl">Customer does</p>
+<p>Pays</p>
+<p class="tl bd">Pain today</p>
+<p>Pays for food that may not exist</p>
+<p class="tl gd">With SmartServe</p>
+<p>Stock reserved at checkout; swap offered with price</p>
+<p class="tl">Metric moved</p>
+<p>Stockout-affected order rate</p></div><div class="card jc">
+<h4>Wait</h4>
+<p class="tl">Customer does</p>
+<p>Waits at the counter</p>
+<p class="tl bd">Pain today</p>
+<p>Kitchen finds no patties; cashier calls him back</p>
+<p class="tl gd">With SmartServe</p>
+<p>Kitchen only gets orders it can make</p>
+<p class="tl">Metric moved</p>
+<p>Cancellations</p></div><div class="card jc">
+<h4>Collect</h4>
+<p class="tl">Customer does</p>
+<p>Gets a refund or a swap</p>
+<p class="tl bd">Pain today</p>
+<p>Time lost; trust damaged</p>
+<p class="tl gd">With SmartServe</p>
+<p>Order ready on time</p>
+<p class="tl">Metric moved</p>
+<p>Alternative acceptance</p></div></div></div>
+</section>
+<section class="s tint" id="usability" aria-labelledby="usability-h"><div class="wrap">
+<h2 id="usability-h">Usability test of the prototype</h2>
+<p class="lede">Plan, a first expert review I ran on the prototype, and a SUS scorer for your real sessions. Expert review is not user testing.</p>
+<p><a class="btn" href="smartserve-prototype.html" target="_blank" rel="noopener">Open the prototype app<span class="sr"> (opens in a new tab)</span></a></p>
+<p class="msg">Moderated, think-aloud, 5 participants (3 customers, 1 cashier, 1 manager), 20 minutes each, on a phone and a laptop. Targets: 80% unaided task success, SUS of 68 or more (the usual average), no severity 3–4 issue left open.</p>
+<h3 class="h3">Tasks</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Task</th><th scope="col">Scenario</th><th scope="col">Success means</th><th scope="col">Target time</th></tr>
+<tr><td>T1 Order</td><td>Order a Chicken Burger and pay</td><td>Reaches Done without help</td><td>Under 90 s</td></tr>
+<tr><td>T2 Swap</td><td>Chicken stock runs out at checkout; choose a replacement</td><td>Finds and adds an alternative</td><td>Under 60 s</td></tr>
+<tr><td>T3 Recover</td><td>Payment fails; try again</td><td>Retries without losing the cart</td><td>Under 45 s</td></tr>
+<tr><td>T4 Kitchen</td><td>Mark an order Ready</td><td>Finds the Ready button</td><td>Under 20 s</td></tr>
+<tr><td>T5 Manager</td><td>Fix a stock count difference</td><td>Approves the adjustment</td><td>Under 60 s</td></tr></tbody>
+</table></div>
+<h3 class="h3">Expert review of the prototype</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Finding (expert review)</th><th scope="col">Heuristic</th><th scope="col">Severity 0–4</th><th scope="col">Proposed fix</th><th scope="col">Status</th></tr>
+<tr><td>Reservation says 2 minutes but no timer shows</td><td>Visibility of system status</td><td>3</td><td>Add a countdown that releases stock on expiry</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>Alternatives appear as text, not a tap</td><td>Efficiency of use</td><td>3</td><td>Add a Swap button that replaces the item</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>Same items repeat in the cart</td><td>Recognition over recall</td><td>2</td><td>Group items with quantity steppers</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>Reset clears everything without asking</td><td>Error prevention</td><td>2</td><td>Add a confirm step</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>Demo and Fail payment buttons look like real controls</td><td>Match with the real world</td><td>2</td><td>Label them Demo controls</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>Any count difference is flagged</td><td>Flexibility and efficiency</td><td>2</td><td>Add a configurable tolerance</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>No customisation screen from the wireframe</td><td>Match with the real world</td><td>2</td><td>Add the extras screen before testing</td><td>Fixed in this version; re-test with users</td></tr>
+<tr><td>Emoji icons look different per device</td><td>Consistency and standards</td><td>1</td><td>Replace with one SVG icon set</td><td>Fixed in this version; re-test with users</td></tr></tbody>
+</table></div>
+<h3 class="h3">Session results (record yours)</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Participant</th><th scope="col">T1</th><th scope="col">T2</th><th scope="col">T3</th><th scope="col">T4</th><th scope="col">T5</th><th scope="col">SUS</th><th scope="col">Top issue</th></tr>
+<tr><td>U1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Not run</td></tr>
+<tr><td>U2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Not run</td></tr>
+<tr><td>U3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Not run</td></tr></tbody>
+</table></div>
+<h3 class="h3">SUS scorer</h3><div class="card">
+<p class="lede">Rate each statement from 1 (strongly disagree) to 5 (strongly agree) for one participant.</p><div class="susg"><label for="q0">1. I would like to use this system often.</label><select id="q0" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q1">2. I found it unnecessarily complex.</label><select id="q1" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q2">3. It was easy to use.</label><select id="q2" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q3">4. I would need technical support to use it.</label><select id="q3" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q4">5. The functions felt well put together.</label><select id="q4" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q5">6. There was too much inconsistency.</label><select id="q5" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q6">7. Most people would learn it quickly.</label><select id="q6" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q7">8. It was cumbersome to use.</label><select id="q7" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q8">9. I felt confident using it.</label><select id="q8" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label for="q9">10. I needed to learn a lot before I could start.</label><select id="q9" class="susq"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<p>SUS score: <span class="out" id="susout" aria-live="polite">Answer all 10</span></p></div></div>
+</section>
+<section class="s" id="requirements" aria-labelledby="requirements-h"><div class="wrap">
+<h2 id="requirements-h">Requirements</h2>
+<p class="lede">Feature: real-time ingredient availability validation.</p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">ID</th><th scope="col">Requirement</th><th scope="col">Priority</th></tr>
+<tr><td>FR-01</td><td>Display item availability on kiosk</td><td>Must</td></tr>
+<tr><td>FR-02</td><td>Map menu items to ingredients and recipes</td><td>Must</td></tr>
+<tr><td>FR-03</td><td>Calculate available portions</td><td>Must</td></tr>
+<tr><td>FR-04</td><td>Revalidate availability at checkout</td><td>Must</td></tr>
+<tr><td>FR-05</td><td>Reserve ingredient stock</td><td>Must</td></tr>
+<tr><td>FR-06</td><td>Release stock after failed or expired checkout</td><td>Must</td></tr>
+<tr><td>FR-07</td><td>Send confirmed orders to KDS</td><td>Must</td></tr>
+<tr><td>FR-08</td><td>Record waste and adjustments</td><td>Must</td></tr>
+<tr><td>FR-09</td><td>Support physical stock counts</td><td>Must</td></tr>
+<tr><td>FR-10</td><td>Low-stock alerts</td><td>Should</td></tr>
+<tr><td>FR-11</td><td>Suggest alternatives</td><td>Should</td></tr>
+<tr><td>FR-12</td><td>AI demand forecasting</td><td>Could</td></tr></tbody>
+</table></div>
+<h3 style="margin:24px 0 10px">Non-functional</h3><ol class="steps">
+<li>Availability updates propagate within 5 seconds.</li>
+<li>Checkout revalidates stock before final confirmation.</li>
+<li>Concurrent reservations never oversell.</li>
+<li>Payment and order creation are idempotent.</li>
+<li>Staff actions are logged with time and role.</li>
+<li>Customer and payment data are protected.</li>
+<li>Integration failures degrade safely.</li></ol>
+<h3 style="margin:24px 0 10px">Acceptance criteria</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">ID</th><th scope="col">Criteria</th></tr>
+<tr><td>AC-01</td><td>All ingredients available → item shows available.</td></tr>
+<tr><td>AC-02</td><td>One ingredient short → item shows unavailable.</td></tr>
+<tr><td>AC-03</td><td>One portion left, two simultaneous checkouts → only one reservation succeeds.</td></tr>
+<tr><td>AC-04</td><td>Payment fails → reservation released.</td></tr>
+<tr><td>AC-05</td><td>Payment succeeds → reservation committed, order sent to KDS.</td></tr>
+<tr><td>AC-06</td><td>Count differs beyond tolerance → ingredient flagged.</td></tr>
+<tr><td>AC-07</td><td>Waste or adjustment → employee, reason, quantity, time recorded.</td></tr></tbody>
+</table></div></div>
+</section>
+<section class="s dark" id="mvp" aria-labelledby="mvp-h"><div class="wrap">
+<h2 id="mvp-h">MVP scope</h2>
+<p class="lede">Smallest set that proves reliable availability.</p><div class="grid"><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg></span>
+<h3>Must</h3>
+<p>Kiosk menu · ingredient and recipe mapping · ledger · availability · checkout revalidation · reservation · POS and payment · KDS routing · waste and adjustment log</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+<h3>Should</h3>
+<p>Manager dashboard · low-stock alerts · alternatives · count workflow · discrepancy reports</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"></path></svg></span>
+<h3>Could</h3>
+<p>Demand forecasting · suggested replenishment · personalised recommendations</p></div><div class="card"><span class="cic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>
+<h3>Won't (MVP)</h3>
+<p>Voice ordering · facial recognition · autonomous purchasing · advanced profiling</p></div></div></div>
+</section>
+<section class="s" id="economics" aria-labelledby="economics-h"><div class="wrap">
+<h2 id="economics-h">Cost and payback calculator</h2>
+<p class="lede">Illustrative model: investment ₹1,40,000. Recovered revenue is not profit, so margin and support cost are included. Move the sliders.</p><div class="card"><div class="calc"><div><label for="r1">Recovered orders/day <output id="o1">4</output></label><input id="r1" type="range" min="1" max="15" value="4"></div><div><label for="r2">Avg order ₹ <output id="o2">250</output></label><input id="r2" type="range" min="100" max="500" step="10" value="250"></div><div><label for="r3">Margin % <output id="o3">35</output></label><input id="r3" type="range" min="15" max="60" value="35"></div><div><label for="r4">Monthly support ₹ <output id="o4">5000</output></label><input id="r4" type="range" min="0" max="15000" step="500" value="5000"></div></div>
+<div class="calcres"><div><p>Net monthly contribution</p><div class="out" id="net" aria-live="polite">₹5,500 /month</div></div><div><p>Payback</p><div class="out" id="pay">25.5 months</div></div></div>
+<p class="lede">Baseline: 200 orders/day, 12 affected (6%). Only count an order as recovered if the customer would otherwise have left.</p></div></div>
+</section>
+<section class="s tint" id="pricing" aria-labelledby="pricing-h"><div class="wrap">
+<h2 id="pricing-h">Pricing model and payback</h2>
+<p class="lede">Pricing is a hypothesis until restaurants answer the willingness-to-pay questions. Value logic: the pilot configuration creates about ₹14,250 a month in the best case below, and a ₹5,000 software fee is about 35% of that value.</p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Includes</th><th scope="col">Best for</th></tr>
+<tr><td>Starter</td><td>₹2,999 a month + ₹15,000 setup</td><td>1 kiosk on a tablet you own, availability engine, manager dashboard</td><td>Single outlet, no kitchen display</td></tr>
+<tr><td>Growth (pilot design)</td><td>₹5,000 a month + ₹35,000 setup</td><td>2 kiosks, kitchen display, POS integration, alerts</td><td>Busy independent restaurant</td></tr>
+<tr><td>Chain</td><td>Custom</td><td>Multi-outlet reports, SSO, priority support</td><td>5+ outlets</td></tr></tbody>
+</table></div>
+<h3 class="h3">Payback scenarios</h3><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Scenario</th><th scope="col">Upfront</th><th scope="col">Monthly benefit</th><th scope="col">Monthly cost</th><th scope="col">Net a month</th><th scope="col">Payback</th></tr>
+<tr><td>A. Original: buy hardware</td><td>₹1,40,000</td><td>₹10,500</td><td>₹5,000</td><td>₹5,500</td><td>25.5 months</td></tr>
+<tr><td>B. A + waste and labour savings</td><td>₹1,40,000</td><td>₹14,250</td><td>₹5,000</td><td>₹9,250</td><td>15.1 months</td></tr>
+<tr><td>C. Lease the kiosks</td><td>₹50,000</td><td>₹10,500</td><td>₹8,000</td><td>₹2,500</td><td>20.0 months</td></tr>
+<tr><td>D. Lease + waste and labour savings</td><td>₹50,000</td><td>₹14,250</td><td>₹8,000</td><td>₹6,250</td><td>8.0 months</td></tr></tbody>
+</table></div>
+<p class="lede" style="margin-top:12px">Assumptions: 4 recovered orders a day at ₹250 and 35% margin gives ₹10,500. Food cost is 30% of ₹15,00,000 monthly sales; waste is 5% of that, and a 10% cut saves ₹2,250. Saving 15 hours of manual menu updates at ₹100 an hour saves ₹1,500. Leasing two kiosks costs ₹3,000 a month, and upfront cost drops to setup, install and training (₹50,000).</p>
+<p class="msg">How to improve the 25-month payback: lease the kiosks instead of selling them, which cuts upfront cost from ₹1,40,000 to ₹50,000, and count the waste and labour savings the system creates. In this model that brings payback to about 8 months, which the pilot must confirm.</p></div>
+</section>
+<section class="s dark" id="pilot" aria-labelledby="pilot-h"><div class="wrap">
+<h2 id="pilot-h">Pilot plan and decision thresholds</h2>
+<p class="lede">One restaurant, two kiosks, one kitchen display, four weeks, top-selling items only. Phases: baseline → setup → staff training → controlled launch → evaluation.</p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Metric</th><th scope="col">Threshold</th><th scope="col">Action</th></tr>
+<tr><td>Inventory accuracy</td><td>Below 90% after 4 weeks</td><td>Pause expansion; fix receiving, waste, counts</td></tr>
+<tr><td>Stockout-affected rate</td><td>No improvement</td><td>Investigate root cause and integration gaps</td></tr>
+<tr><td>Update latency</td><td>P95 above 5 s</td><td>Fix event processing</td></tr>
+<tr><td>False unavailability</td><td>Above 2% of selections</td><td>Review recipes and safety stock</td></tr>
+<tr><td>Oversell</td><td>Any confirmed case</td><td>Stop affected flow; fix transactions</td></tr>
+<tr><td>Payment reconciliation</td><td>Any duplicate charge or paid-but-lost order</td><td>Stop rollout</td></tr>
+<tr><td>Staff compliance</td><td>Below 90% of events recorded</td><td>Retrain and simplify</td></tr>
+<tr><td>Customer experience</td><td>Material drop in feedback</td><td>Review usability; offer assisted ordering</td></tr></tbody>
+</table></div>
+<p class="lede" style="margin-top:16px">Go: reliability, inventory, payment and process thresholds met and stockout outcomes improve. Fix and retest: mixed but understood. No-Go: records unreliable, payments unsafe, or friction rises without gain. Four weeks may be too short to prove significance for rare stockouts.</p></div>
+</section>
+<section class="s" id="roadmap" aria-labelledby="roadmap-h"><div class="wrap">
+<h2 id="roadmap-h">Roadmap</h2>
+<p class="lede">18 weeks from discovery to scale decision.</p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">When</th><th scope="col">Deliverable</th></tr>
+<tr><td>Weeks 1–2</td><td>Discovery and research</td></tr>
+<tr><td>Weeks 3–4</td><td>UX and product design</td></tr>
+<tr><td>Weeks 5–6</td><td>Inventory foundation</td></tr>
+<tr><td>Weeks 7–8</td><td>Availability engine</td></tr>
+<tr><td>Weeks 9–10</td><td>Kiosk and integrations</td></tr>
+<tr><td>Weeks 11–12</td><td>Dashboard and controls</td></tr>
+<tr><td>Weeks 13–14</td><td>QA and UAT</td></tr>
+<tr><td>Weeks 15–18</td><td>Pilot and evaluation</td></tr></tbody>
+</table></div></div>
+</section>
+<section class="s tint" id="risks" aria-labelledby="risks-h"><div class="wrap">
+<h2 id="risks-h">Risks and mitigation</h2>
+<p class="lede"></p><div class="table" tabindex="0" role="region" aria-label="Scrollable data table">
+<table><tbody>
+<tr><th scope="col">Risk</th><th scope="col">Mitigation</th></tr>
+<tr><td>Staff forget to log waste</td><td>Simple logging; shift-end reconciliation</td></tr>
+<tr><td>Recipe quantities wrong</td><td>Validate with kitchen; yield checks</td></tr>
+<tr><td>Supplier quantity differs from invoice</td><td>Record receiving discrepancies</td></tr>
+<tr><td>Concurrent orders oversell</td><td>Atomic reservations; idempotent orders</td></tr>
+<tr><td>Payment timeout</td><td>Reconcile with gateway first</td></tr>
+<tr><td>POS/KDS integration fails</td><td>Retry queues, alerts, manual fallback</td></tr>
+<tr><td>Staff resistance</td><td>Training, manager involvement</td></tr>
+<tr><td>Customers struggle with kiosks</td><td>Clear navigation; assisted ordering</td></tr>
+<tr><td>Wrong allergen data</td><td>Approved source; manager-controlled edits</td></tr></tbody>
+</table></div></div>
+</section>
+<section class="s dark" id="decisions" aria-labelledby="decisions-h"><div class="wrap">
+<h2 id="decisions-h">Product decisions</h2>
+<p class="lede"></p><ol class="steps">
+<li>Solve availability before adding kiosk features.</li>
+<li>One shared availability service for all channels.</li>
+<li>Reserve stock during checkout.</li>
+<li>Use a traceable ledger, not simple removal.</li>
+<li>Make counts and waste logging part of the workflow.</li>
+<li>Launch with a limited menu and controlled pilot.</li>
+<li>Set reliability thresholds before scaling.</li>
+<li>Add AI only after trustworthy data exists.</li></ol>
+<p class="lede" style="margin-top:16px">Success depends on reliable inventory data, safe order and payment processing, and a workflow staff will actually follow.</p></div>
+</section></div>
+<noscript><p class="wrap" style="padding:20px 0">The interactive prototype, calculator and editable tables need JavaScript. Everything else on this page is readable without it.</p></noscript>
+</main>
+</div>
+<script>
+/* SmartServe: script.js. JavaScript only: prototype, calculator, SUS scorer, editable fieldwork tables. */
+/* ---- fieldwork: editable observation sheet + evidence register ---- */
+window.Fieldwork=(function(){
+const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const COLS=["Time block","Orders","Unavailable requests","Cancellations","Cancellation reason","Corrections","Minutes to update menu","System stock (units)","Physical stock (units)"];
+const EH=["Participant ID","Role and date","Question","Response (verbatim)","Product implication","Confirmed by another source?"];
+const SO=()=>({sample:true,rows:[["Peak lunch",142,9,4,"Chicken patty ran out",11,14,14,12],["Peak dinner",118,5,2,"Cold coffee base ran out",8,9,20,18],["Off-peak",46,1,0,"None",3,6,15,15]]});
+const SE=()=>({sample:true,rows:[["P1","Restaurant manager · sample","How frequently do customers order unavailable items?","“Three or four orders a day around lunch.”","Verify with the observation tally","Yes: tally shows 9 at lunch"],["P2","Kitchen manager · sample","How often does physical stock differ from system stock?","“The sheet says 14 patties, the fridge has 12.”","Add physical counts and waste logging","Yes: count 14 vs 12"],["P3","Cashier · sample","How do you tell customers an item is unavailable?","“I call them back to the counter.”","Offer a swap at checkout","Not yet"]]});
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const csv=(h,r)=>[h,...r].map(x=>x.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(",")).join("\n");
+const dl=(n,t)=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download=n;a.click();URL.revokeObjectURL(a.href)};
+let O,E;const sum=j=>O.rows.reduce((a,r)=>a+(+r[j]||0),0);
+function prog(){const i=E.sample?0:new Set(E.rows.map(r=>String(r[0]).trim()).filter(Boolean)).size,o=!O.sample&&sum(1)>0?1:0;
+[["pi",i,3],["po",o,1]].forEach(([id,v,m])=>{const p=$("#"+id);if(p){p.value=Math.min(v,m);$("#"+id+"t").textContent=Math.min(v,m)+" of "+m+" done"}})}
+function stats(){const el=$("#obsum");if(!el)return;const orders=sum(1),un=sum(2),sy=sum(7),ph=sum(8),ms=O.rows.map(r=>+r[6]).filter(x=>x>0);
+$("#obadge").textContent=O.sample?"Sample data: illustrative, not a real observation":"Your data";
+if(!orders){el.innerHTML='<p class="hint">Enter your tallies to see the rates.</p>';return}
+const rate=un/orders*100,avg=ms.length?ms.reduce((a,b)=>a+b,0)/ms.length:0,gap=ph?Math.abs(sy-ph)/ph*100:0,v=o=>o?"Supported":"Not supported";
+el.innerHTML=`<div class="obs"><div><b>${rate.toFixed(1)}%</b><span>Orders hitting an unavailable item. H1 (3% or more): ${v(rate>=3)}</span></div><div><b>${avg.toFixed(1)} min</b><span>Average time to update the menu. H2 (over 5 min): ${v(avg>5)}</span></div><div><b>${(100-gap).toFixed(1)}%</b><span>Stock accuracy, system vs physical. H3 (gap over 10%): ${v(gap>10)}</span></div></div><p class="hint">${O.sample?"Computed from SAMPLE data.":"Computed from your data."} Report your sample size; a few shifts prove little.</p>`}
+function obs(){$("#obsbox").innerHTML=`<p><span class="badge" id="obadge"></span></p><div class="table" tabindex="0" role="region" aria-label="Observation sheet"><table><tr>${COLS.map(c=>`<th scope="col">${c}</th>`).join("")}</tr>${O.rows.map((r,i)=>`<tr>${r.map((v,j)=>`<td><input class="fin" type="${j===0||j===4?"text":"number"}" min="0" value="${esc(v)}" data-or="${i}" data-oc="${j}" aria-label="${COLS[j]}, ${esc(r[0])}"></td>`).join("")}</tr>`).join("")}</table></div><div class="row"><button class="btn sm" id="ocsv">Download CSV</button><button class="btn ghost sm" id="oclr">Clear sample data</button><button class="btn ghost sm" id="orst">Restore sample</button></div><div id="obsum" aria-live="polite"></div>`;stats();prog()}
+function evi(){$("#evibox").innerHTML=`<p><span class="badge">${E.sample?"Sample data: illustrative, not real interviews":"Your data"}</span></p><div class="table" tabindex="0" role="region" aria-label="Evidence register"><table><tr>${EH.map(c=>`<th scope="col">${c}</th>`).join("")}<th scope="col">Remove</th></tr>${E.rows.length?E.rows.map((r,i)=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}<td><button class="btn ghost sm" data-del="${i}" aria-label="Remove entry ${esc(r[0])}">Remove</button></td></tr>`).join(""):`<tr><td colspan="7">No entries yet. Add your first one below.</td></tr>`}</table></div>
+<form id="evf" class="fgrid" style="margin-top:16px"><label>Participant ID<input class="fin" name="a" required placeholder="P1"></label><label>Role and date<input class="fin" name="b" required placeholder="Cashier, 12 Dec"></label><label>Question asked<input class="fin" name="c" required></label><label>Response (verbatim)<textarea class="fin" name="d" rows="2" required></textarea></label><label>Product implication<input class="fin" name="e" required></label><label>Confirmed by another source?<select class="fin" name="f"><option>Not yet</option><option>Yes</option><option>No</option></select></label><div><button class="btn">Add entry</button></div></form>
+<div class="row"><button class="btn sm" id="ecsv">Download CSV</button><button class="btn ghost sm" id="eclr">Clear sample data</button><button class="btn ghost sm" id="erst">Restore sample</button></div>`;prog()}
+function init(){if(!$("#obsbox"))return;O=ld("ss_obs_v1",SO());E=ld("ss_evi_v1",SE());obs();evi();
+const on=(id,f)=>document.addEventListener("click",e=>{if(e.target.closest("#"+id))f(e)});
+document.addEventListener("input",e=>{const t=e.target;if(t.dataset.or!==undefined){const r=O.rows[+t.dataset.or],c=+t.dataset.oc;r[c]=c===0||c===4?t.value:t.value===""?"":+t.value;O.sample=false;sv("ss_obs_v1",O);stats();prog()}});
+on("ocsv",()=>dl("observation-sheet.csv",csv(COLS,O.rows)));on("ecsv",()=>dl("evidence-register.csv",csv(EH,E.rows)));
+on("oclr",()=>{O={sample:false,rows:O.rows.map(r=>[r[0],"","","","","","","",""])};sv("ss_obs_v1",O);obs()});
+on("orst",()=>{O=SO();sv("ss_obs_v1",O);obs()});
+on("eclr",()=>{E={sample:false,rows:[]};sv("ss_evi_v1",E);evi()});on("erst",()=>{E=SE();sv("ss_evi_v1",E);evi()});
+document.addEventListener("click",e=>{const d=e.target.closest("[data-del]");if(d){E.rows.splice(+d.dataset.del,1);sv("ss_evi_v1",E);evi();}});
+document.addEventListener("sub"+"mit",e=>{if(e.target.id!=="evf")return;e.preventDefault();const f=new FormData(e.target);if(E.sample)E={sample:false,rows:[]};E.rows.push(["a","b","c","d","e","f"].map(k=>f.get(k)));sv("ss_evi_v1",E);evi();$("#evf input").focus()})}
+return{init}})();
+
+
+;/* ---- page behaviour: links, calculator, SUS scorer, safe startup ---- */
+(function(){
+/* In-page links (#prototype, #kpi ...) work even when the site uses <base href> */
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest('.ss-app a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute("href").slice(1)),t=id&&document.getElementById(id);if(!t)return;
+  e.preventDefault();
+  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var far=Math.abs(t.getBoundingClientRect().top)>2500;
+  t.scrollIntoView({behavior:(rm||far)?"auto":"smooth",block:"start"});
+  t.setAttribute("tabindex","-1");try{t.focus({preventScroll:true})}catch(x){}
+  try{history.replaceState(null,"",location.pathname+location.search+"#"+id)}catch(x){}
+});
+var done={calc:false,sus:false,fw:false};
+function show(name,err){
+  console.error("SmartServe "+name+":",err);
+  var r=document.querySelector(".ss-app");if(!r)return;
+  var d=document.createElement("div");d.setAttribute("role","alert");
+  d.style.cssText="background:#FFE9E2;border:1px solid #FF7A59;color:#141B2D;padding:10px 14px;margin:8px;border-radius:10px;font-size:14px";
+  d.textContent="SmartServe could not start the "+name+": "+String(err&&err.message||err);r.insertBefore(d,r.firstChild);
+}
+function run(name,fn){try{fn()}catch(err){show(name,err)}}
+function boot(){
+  var r=document.querySelector(".ss-app");if(!r)return false;
+  var g=function(id){return r.querySelector("#"+id)};
+  if(!done.calc&&g("r1")&&g("r2")&&g("r3")&&g("r4")&&g("o1")&&g("o2")&&g("o3")&&g("o4")&&g("net")&&g("pay")){
+    done.calc=true;run("calculator",function(){
+      function calc(){
+        var v=[1,2,3,4].map(function(i){return +g("r"+i).value});
+        v.forEach(function(x,i){g("o"+(i+1)).textContent=x});
+        var net=v[0]*v[1]*30*v[2]/100-v[3];
+        g("net").textContent="₹"+Math.round(net).toLocaleString("en-IN")+" /month";
+        g("pay").textContent=net>0?(140000/net).toFixed(1)+" months":"No payback at these inputs";
+      }
+      r.querySelectorAll(".calc input").forEach(function(i){i.addEventListener("input",calc)});calc();
+    });
+  }
+  if(!done.sus&&g("susout")&&r.querySelector(".susq")){
+    done.sus=true;run("SUS scorer",function(){
+      var q=[].slice.call(r.querySelectorAll(".susq")),o=g("susout");
+      q.forEach(function(e){e.addEventListener("change",function(){
+        var v=q.map(function(x){return +x.value});
+        if(v.some(function(n){return !n})){o.textContent="Answer all 10";return}
+        var t=v.reduce(function(a,n,i){return a+(i%2===0?n-1:5-n)},0)*2.5;
+        o.textContent=t.toFixed(1)+(t>=68?" (above average)":" (below the 68 average)");
+      })});
+    });
+  }
+  if(!done.fw&&g("obsbox")&&g("evibox")){done.fw=true;run("fieldwork tables",function(){Fieldwork.init()})}
+  return done.calc&&done.sus&&done.fw;
+}
+window.SmartServe={boot:boot};            /* call SmartServe.boot() yourself if your site injects the HTML late */
+if(boot())return;
+var mo=new MutationObserver(function(){if(boot())mo.disconnect()});
+mo.observe(document.documentElement,{childList:true,["sub"+"tree"]:true});
+["DOMContentLoaded","load"].forEach(function(ev){window.addEventListener(ev,function(){if(boot())mo.disconnect()})});
+})();
+</script>
+<!-- ===== COPY TO HERE ===== -->
