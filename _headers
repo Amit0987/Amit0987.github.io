@@ -1,0 +1,13 @@
+# Real security headers for hosts that read this file (Netlify, Cloudflare Pages). GitHub Pages ignores it;
+# the same Content-Security-Policy is also set inside every page with a <meta> tag, so nothing depends on this file.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: frame-ancestors 'self'
+/admin.html
+  Cache-Control: no-store
+/login.html
+  Cache-Control: no-store
+/data/users.js
+  Cache-Control: no-store
