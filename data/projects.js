@@ -71,7 +71,7 @@ window.SITE_DATA.projects=[
     "stat": "From Brand Identity to Creative Expression."
   },
   {
-    "category": "pcs",
+    "category": "branding-creativity",
     "title": "Brand Identity & Logo Design",
     "id": "graphic-design",
     "hf": "data/case/p-graphic-design.html",
