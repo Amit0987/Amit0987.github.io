@@ -162,5 +162,24 @@ window.SITE_DATA.projects=[
     "id": "social-media-digital-creatives",
     "hf": "data/case/p-social-media-digital-creatives.html",
     "cf": "css/case_study/social-media-digital-creatives.css"
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Packaging & Product Branding",
+    "summary": "Creating attractive and functional packaging experiences that bring product identities to life. Explore packaging concepts, product labels, stickers, bottle designs, box layouts, and branded product presentation.",
+    "tags": [
+      "Packaging Design",
+      "Product Branding",
+      "Label Design",
+      "Box Design",
+      "Bottle Design",
+      "Product Graphics",
+      "Packaging Mockups",
+      "Product Presentation"
+    ],
+    "stat": "Designing the First Impression of Every Product.",
+    "id": "packaging-product-branding",
+    "hf": "data/case/p-packaging-product-branding.html",
+    "cf": "css/case_study/packaging-product-branding.css"
   }
 ];
