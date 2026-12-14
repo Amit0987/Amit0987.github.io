@@ -128,9 +128,20 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Creative Experiments",
+    "title": "Brand Applications & Assets",
     "id": "creative-experiments",
     "hf": "data/case/p-creative-experiments.html",
-    "cf": "css/case_study/creative-experiments.css"
+    "cf": "css/case_study/creative-experiments.css",
+    "summary": "Extending brand identities across different physical and digital touchpoints to create a consistent brand experience. Explore business stationery, corporate documents, packaging, merchandise, promotional materials, and other branded applications.",
+    "tags": [
+      "Brand Applications",
+      "Corporate Stationery",
+      "Business Cards",
+      "Letterhead Design",
+      "Packaging Merchandise",
+      "Brand Collateral",
+      "Visual Consistency"
+    ],
+    "stat": "Bringing Brand Identity Into the Real World."
   }
 ];
