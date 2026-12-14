@@ -39,7 +39,8 @@ window.SITE_DATA.projects=[
     ],
     "id": "chat-input",
     "hf": "data/case/p-chat-input.html",
-    "cf": "css/case_study/chat-input.css"
+    "cf": "css/case_study/chat-input.css",
+    "image": "uploads/images/mxmy15a4-Chatgpt_thumbnail.jpg"
   },
   {
     "category": "pcs",
