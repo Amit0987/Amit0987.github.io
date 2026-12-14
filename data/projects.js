@@ -89,7 +89,7 @@ window.SITE_DATA.projects=[
     "stat": "Every Brand Begins With an Identity."
   },
   {
-    "category": "pcs",
+    "category": "branding-creativity",
     "title": "Poster & Advertising Design",
     "id": "brand-applications",
     "hf": "data/case/p-brand-applications.html",
