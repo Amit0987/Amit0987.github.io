@@ -181,5 +181,24 @@ window.SITE_DATA.projects=[
     "id": "packaging-product-branding",
     "hf": "data/case/p-packaging-product-branding.html",
     "cf": "css/case_study/packaging-product-branding.css"
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Creative Experiments & Visual Art",
+    "summary": "A space for exploring creative ideas, experimenting with visual styles, and pushing the boundaries of graphic design. This collection includes typography experiments, digital illustrations, photo manipulation, abstract compositions, and unconventional visual concepts.",
+    "tags": [
+      "Creative Exploration",
+      "Typography Art",
+      "Digital Illustration",
+      "Photo Manipulation",
+      "Abstract Design",
+      "Visual Experiments",
+      "Art Direction",
+      "Experimental Graphics"
+    ],
+    "stat": "Exploring Ideas Beyond the Ordinary.",
+    "id": "creative-experiments-visual-art",
+    "hf": "data/case/p-creative-experiments-visual-art.html",
+    "cf": "css/case_study/creative-experiments-visual-art.css"
   }
 ];
