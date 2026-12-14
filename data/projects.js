@@ -72,10 +72,21 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Graphic Design",
+    "title": "Brand Identity & Logo Design",
     "id": "graphic-design",
     "hf": "data/case/p-graphic-design.html",
-    "cf": "css/case_study/graphic-design.css"
+    "cf": "css/case_study/graphic-design.css",
+    "summary": "Creating distinctive brand identities that communicate a business's vision, personality, and values. This collection showcases logo concepts, visual identity systems, typography, color palettes, and complete branding solutions developed for different industries.",
+    "tags": [
+      "Logo Design",
+      "Brand Identity",
+      "Visual Identity",
+      "Brand Strategy",
+      "Typography Color System",
+      "Logo Concepts",
+      "Brand Guidelines"
+    ],
+    "stat": "Every Brand Begins With an Identity."
   },
   {
     "category": "pcs",
