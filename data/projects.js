@@ -73,5 +73,12 @@ window.SITE_DATA.projects=[
     "id": "brand-applications",
     "hf": "data/case/p-brand-applications.html",
     "cf": "css/case_study/brand-applications.css"
+  },
+  {
+    "category": "pcs",
+    "title": "Digital Creatives",
+    "id": "digital-creatives",
+    "hf": "data/case/p-digital-creatives.html",
+    "cf": "css/case_study/digital-creatives.css"
   }
 ];
