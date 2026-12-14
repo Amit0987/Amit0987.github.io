@@ -143,5 +143,24 @@ window.SITE_DATA.projects=[
       "Visual Consistency"
     ],
     "stat": "Bringing Brand Identity Into the Real World."
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Social Media & Digital Creatives",
+    "summary": "Developing engaging digital creatives that help brands connect with their audiences across online platforms. This collection includes social media posts, carousel designs, digital advertisements, promotional campaigns, and platform-specific visual content.",
+    "tags": [
+      "Social Media Design",
+      "Instagram Creatives",
+      "Digital Advertising",
+      "Carousel Design",
+      "Marketing Campaigns",
+      "YouTube Thumbnails",
+      "LinkedIn Graphics",
+      "Digital Branding"
+    ],
+    "stat": "Creating Digital Experiences That Get Noticed.",
+    "id": "social-media-digital-creatives",
+    "hf": "data/case/p-social-media-digital-creatives.html",
+    "cf": "css/case_study/social-media-digital-creatives.css"
   }
 ];
