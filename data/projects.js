@@ -52,5 +52,12 @@ window.SITE_DATA.projects=[
     "id": "self-kiosk-sytem",
     "hf": "data/case/p-self-kiosk-sytem.html",
     "cf": "css/case_study/self-kiosk-sytem.css"
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Brand Identity",
+    "id": "brand-identity",
+    "hf": "data/case/p-brand-identity.html",
+    "cf": "css/case_study/brand-identity.css"
   }
 ];
