@@ -127,7 +127,7 @@ window.SITE_DATA.projects=[
     "stat": "Making Brands Visible at Every Scale."
   },
   {
-    "category": "pcs",
+    "category": "branding-creativity",
     "title": "Brand Applications & Assets",
     "id": "creative-experiments",
     "hf": "data/case/p-creative-experiments.html",
