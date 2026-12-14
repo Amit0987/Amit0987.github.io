@@ -55,10 +55,20 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "branding-creativity",
-    "title": "Brand Identity",
+    "title": "Building Brands. Creating Visual Experiences.",
     "id": "brand-identity",
     "hf": "data/case/p-brand-identity.html",
-    "cf": "css/case_study/brand-identity.css"
+    "cf": "css/case_study/brand-identity.css",
+    "summary": "A collection of brand identities, graphic design, marketing visuals, and creative explorations. From developing distinctive brand identities to designing impactful posters, banners, and digital assets, every project brings ideas to life through thoughtful visual communication.",
+    "tags": [
+      "Brand Identity",
+      "Graphic Design",
+      "Visual Communication",
+      "Art Direction",
+      "Creative Design",
+      "Marketing Design"
+    ],
+    "stat": "From Brand Identity to Creative Expression."
   },
   {
     "category": "pcs",
