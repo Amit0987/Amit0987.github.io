@@ -108,7 +108,7 @@ window.SITE_DATA.projects=[
     "stat": "Turning Ideas Into Visual Impact."
   },
   {
-    "category": "pcs",
+    "category": "branding-creativity",
     "title": "Banner & Advertising Graphics",
     "id": "digital-creatives",
     "hf": "data/case/p-digital-creatives.html",
