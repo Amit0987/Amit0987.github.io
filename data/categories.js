@@ -6,10 +6,6 @@ window.SITE_DATA.categories=[
     "label": "Product Case Study"
   },
   {
-    "id": "ai-product",
-    "label": "AI Product"
-  },
-  {
     "id": "branding-creativity",
     "label": "Branding & Creativity"
   }
