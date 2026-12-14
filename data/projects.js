@@ -59,5 +59,12 @@ window.SITE_DATA.projects=[
     "id": "brand-identity",
     "hf": "data/case/p-brand-identity.html",
     "cf": "css/case_study/brand-identity.css"
+  },
+  {
+    "category": "pcs",
+    "title": "Graphic Design",
+    "id": "graphic-design",
+    "hf": "data/case/p-graphic-design.html",
+    "cf": "css/case_study/graphic-design.css"
   }
 ];
