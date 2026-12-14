@@ -80,5 +80,12 @@ window.SITE_DATA.projects=[
     "id": "digital-creatives",
     "hf": "data/case/p-digital-creatives.html",
     "cf": "css/case_study/digital-creatives.css"
+  },
+  {
+    "category": "pcs",
+    "title": "Creative Experiments",
+    "id": "creative-experiments",
+    "hf": "data/case/p-creative-experiments.html",
+    "cf": "css/case_study/creative-experiments.css"
   }
 ];
