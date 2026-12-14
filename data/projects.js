@@ -90,10 +90,22 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Brand Applications",
+    "title": "Poster & Advertising Design",
     "id": "brand-applications",
     "hf": "data/case/p-brand-applications.html",
-    "cf": "css/case_study/brand-applications.css"
+    "cf": "css/case_study/brand-applications.css",
+    "summary": "Designing visually engaging posters that capture attention and communicate messages effectively. This collection includes promotional campaigns, product advertisements, event posters, festival creatives, and conceptual graphic compositions.",
+    "tags": [
+      "Poster Design",
+      "Advertising Design",
+      "Promotional Graphics",
+      "Event Posters",
+      "Campaign Design",
+      "Typography",
+      "Visual Storytelling",
+      "Creative Layouts"
+    ],
+    "stat": "Turning Ideas Into Visual Impact."
   },
   {
     "category": "pcs",
