@@ -109,10 +109,22 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Digital Creatives",
+    "title": "Banner & Advertising Graphics",
     "id": "digital-creatives",
     "hf": "data/case/p-digital-creatives.html",
-    "cf": "css/case_study/digital-creatives.css"
+    "cf": "css/case_study/digital-creatives.css",
+    "summary": "Creating impactful large-format graphics designed to promote brands, products, services, and events across physical spaces. This collection features promotional flex banners, exhibition graphics, hoardings, standees, and advertising backdrops.",
+    "tags": [
+      "Banner Design",
+      "Flex Design",
+      "Large Format Printing",
+      "Hoarding Design",
+      "Exhibition Graphics",
+      "Standee Design",
+      "Outdoor Advertising",
+      "Print Design"
+    ],
+    "stat": "Making Brands Visible at Every Scale."
   },
   {
     "category": "pcs",
