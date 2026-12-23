@@ -704,5 +704,5 @@ html:has(.case-study) {
 }
 
 .art {
-    aspect-ratio: none !important;
+    aspect-ratio: auto;
 }
