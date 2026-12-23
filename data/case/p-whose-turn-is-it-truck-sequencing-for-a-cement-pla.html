@@ -1,0 +1,1020 @@
+<!-- To add this to a portfolio page, copy everything from <main class="case-study"> to </main> -->
+    <main class="case-study">
+      <section class="f cover">
+        <img
+          class="art"
+          src="assets/illustrations/01-cover-yard.svg"
+          width="1440"
+          height="860"
+          alt="Cement plant yard from above, trucks crowding in front of six loaders"
+        />
+        <div class="title">
+          <h1>Whose turn is it?</h1>
+          <p>How I planned the truck loading sequence for a cement plant, loader by loader.</p>
+        </div>
+      </section>
+
+      <section class="f wrap about">
+        <div class="col">
+          <p class="big">
+            In a cement plant yard I saw one argument all the time. Every truck driver wants to be loaded
+            first. The plant loses time over it, and so do the drivers.
+          </p>
+          <p>
+            I watched how trucks move from the gate to the loader, tried eight different screens, and ended
+            with a simple idea: give every truck a loader, and its turn and its loading time come together.
+            This page is the full story, with every screen I drew on the way.
+          </p>
+        </div>
+        <dl>
+          <div>
+            <dt>Place</dt>
+            <dd>Cement plant yard, 9 loading points (6 bag loaders, 3 silos)</dd>
+          </div>
+          <div>
+            <dt>Used on</dt>
+            <dd>Office laptop, 150 or more trucks at a time</dd>
+          </div>
+          <div>
+            <dt>Used by</dt>
+            <dd>Yard supervisor, loading staff, plant head</dd>
+          </div>
+          <div>
+            <dt>Stage</dt>
+            <dd>Working prototype with sample trucks</dd>
+          </div>
+        </dl>
+        <nav aria-label="Contents">
+          <h2 class="small">In this story</h2>
+          <a href="#day">One truck’s day</a><a href="#first">Everyone wants to go first</a
+          ><a href="#cost">What it does to the plant</a><a href="#know">What I had to work with</a
+          ><a href="#ideas">Eight screens</a><a href="#same">The idea that worked</a
+          ><a href="#screen">The final screen</a><a href="#rules">How the turn is decided</a
+          ><a href="#wrong">What can go wrong</a><a href="#next">What I still have to prove</a>
+        </nav>
+      </section>
+
+      <section class="f day" id="day">
+        <div class="wrap">
+          <h2>One truck’s day</h2>
+          <p class="col">
+            A truck comes in at the gate. The office makes its delivery order (DO). It parks in the yard and
+            waits to be called to a loader. After loading it goes out. I will follow one truck through this
+            story: 6361, the red one.
+          </p>
+        </div>
+        <img
+          class="art"
+          src="assets/illustrations/02-one-truck-day.svg"
+          width="1440"
+          height="430"
+          alt="The way of one truck: gate, DO office, yard, loader, gate out"
+        />
+        <ol class="wrap steps">
+          <li>Gate in</li>
+          <li>DO is made</li>
+          <li>Waits in the yard</li>
+          <li>Loads</li>
+          <li>Gate out</li>
+        </ol>
+      </section>
+
+      <section class="f first" id="first">
+        <div class="wrap two">
+          <h2>Everyone wants to go first</h2>
+          <div>
+            <p>
+              Every driver has the same wish: finish loading and get back on the road. So one driver asks to
+              go before the others, and somebody moves him up.
+            </p>
+            <p>
+              The next driver sees this and asks too. Trucks leave their parking and come close to the loaders
+              to hold a place. Now the truck whose turn it really is cannot get through.
+            </p>
+          </div>
+        </div>
+        <div class="scroll">
+          <img
+            class="art"
+            src="assets/illustrations/03-everyone-wants-first.svg"
+            width="1440"
+            height="760"
+            alt="Trucks blocking each other while one loader stands empty"
+          />
+        </div>
+      </section>
+
+      <section class="f wrap cost" id="cost">
+        <h2>What it does to the plant</h2>
+        <div class="panels">
+          <figure>
+            <img
+              class="art"
+              src="assets/illustrations/04-loader-empty.svg"
+              width="700"
+              height="440"
+              alt="A loader is free but the truck it needs is blocked"
+            />
+            <figcaption>Loader 3 is free. The truck it could take is parked behind the others.</figcaption>
+          </figure>
+          <figure>
+            <img
+              class="art"
+              src="assets/illustrations/05-driver-missing.svg"
+              width="700"
+              height="440"
+              alt="A truck is called but its driver is at the tea stall"
+            />
+            <figcaption>The truck is called, but nobody knows where its driver is.</figcaption>
+          </figure>
+          <figure>
+            <img
+              class="art"
+              src="assets/illustrations/06-payment-pending.svg"
+              width="700"
+              height="440"
+              alt="A truck at the loader with a delivery order whose payment is pending"
+            />
+            <figcaption>
+              The truck reaches the loader. Only then someone finds that the payment is pending.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              class="art"
+              src="assets/illustrations/07-drivers-at-office.svg"
+              width="700"
+              height="440"
+              alt="Drivers standing around the yard office window"
+            />
+            <figcaption>A driver says his turn was skipped, and there is no record to show him.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="f wrap know" id="know">
+        <div class="two">
+          <h2>What I had to work with</h2>
+          <div>
+            <p>
+              Before drawing a screen, I wrote down what the plant knows about a truck in each queue. A ready
+              truck has everything. A waiting truck has its papers, but no loader and no loading time yet.
+            </p>
+            <p>
+              This small difference decided a lot later. A calendar can show ready trucks. It cannot show
+              waiting ones, because there is no time to put them at.
+            </p>
+          </div>
+        </div>
+        <div class="slips">
+          <div class="slip">
+            <p>Ready queue</p>
+            <h3>GJ 06 VC 6361</h3>
+            <table>
+              <tr>
+                <th>Material</th>
+                <td>PPC, 400 bags</td>
+              </tr>
+              <tr>
+                <th>Gate in</th>
+                <td>7:30 AM</td>
+              </tr>
+              <tr>
+                <th>DO</th>
+                <td>DO-55212</td>
+              </tr>
+              <tr>
+                <th>Loader</th>
+                <td>Loader 1</td>
+              </tr>
+              <tr>
+                <th>Loading time</th>
+                <td>about 12:50 PM</td>
+              </tr>
+            </table>
+          </div>
+          <div class="slip">
+            <p>Waiting queue</p>
+            <h3>MP 28 MD 6671</h3>
+            <table>
+              <tr>
+                <th>Material</th>
+                <td>PPC, 400 bags</td>
+              </tr>
+              <tr>
+                <th>Gate in</th>
+                <td>8:46 AM</td>
+              </tr>
+              <tr>
+                <th>DO</th>
+                <td>DO-55249</td>
+              </tr>
+              <tr>
+                <th>Loader</th>
+                <td><span class="blank"></span></td>
+              </tr>
+              <tr>
+                <th>Loading time</th>
+                <td><span class="blank"></span></td>
+              </tr>
+            </table>
+            <img class="pen" src="assets/pen-marks/mark-not-known-yet.svg" alt="" aria-hidden="true" />
+            <p class="hand">not known yet</p>
+          </div>
+        </div>
+        <h3 class="gap">Three people look at the same yard</h3>
+        <table class="people">
+          <tr>
+            <th>Loading staff and drivers</th>
+            <td>“When is my turn, and where do I go?”</td>
+            <td>
+              Many have studied up to 5th standard. They need a truck number, a place and one instruction.
+            </td>
+          </tr>
+          <tr>
+            <th>Yard supervisor</th>
+            <td>“Which truck is stuck, and who can fix it?”</td>
+            <td>He looks after 150 trucks. He needs the problem and the button for it in one place.</td>
+          </tr>
+          <tr>
+            <th>Plant head</th>
+            <td>“Where are we losing time?”</td>
+            <td>He needs a few counts, empty loaders, and trucks that have waited too long.</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="f wrap ideas" id="ideas">
+        <div class="two">
+          <h2>Eight screens</h2>
+          <div>
+            <p>
+              I did not know the answer, so I drew every way I could think of. These are the actual screens.
+              The red marks are my notes on what to keep and what to drop.
+            </p>
+          </div>
+        </div>
+        <article class="idea side" id="idea-1">
+          <div class="words">
+            <h3>1. Cards and a table</h3>
+            <p>
+              I started where most software starts. One card for each truck, with all its details, and a table
+              view for people who like tables.
+            </p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-1-cards-and-table.webp"
+              width="1500"
+              height="1125"
+              alt="Idea 1, yard queue with cards for each truck"
+            /><img
+              class="pen"
+              src="assets/pen-marks/mark-idea-1-cards-and-table.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+          <div class="after">
+            <p><b>What worked.</b> Nothing is missing. Search and the counts on top are useful.</p>
+            <p>
+              <b>What did not.</b> It needs 10 pages for 150 trucks. I was reading trucks one by one and could
+              not see the queue.
+            </p>
+            <p class="hand">Kept: search and the counts</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="f wrap ideas">
+        <article class="idea full" id="idea-2">
+          <div class="words">
+            <h3>2. Loader lanes</h3>
+            <p>
+              I gave every loader its own column. The truck being loaded is on top, and the next trucks stand
+              below it in order.
+            </p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-2-loader-lanes.webp"
+              width="1900"
+              height="1135"
+              alt="Idea 2, one column for each loader"
+            /><img
+              class="pen"
+              src="assets/pen-marks/mark-idea-2-loader-lanes.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+          <div class="after">
+            <p>
+              <b>What worked.</b> For the first time I could point at a truck and say when it goes: after
+              these two, at Loader 4.
+            </p>
+            <p>
+              <b>What did not.</b> It does not say how long that will take. And 104 waiting trucks have no
+              loader, so they had to sit in a corner.
+            </p>
+            <p class="hand">This one stayed in my head</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="f wrap ideas pair">
+        <article class="idea" id="idea-3">
+          <div class="words">
+            <h3>3. The whole yard on one screen</h3>
+            <p>All 150 trucks as small tiles, no pages. Type a number and every other truck fades.</p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-3-whole-yard.webp"
+              width="1500"
+              height="938"
+              alt="Idea 3, all 150 trucks as tiles with one truck found"
+            /><img class="pen" src="assets/pen-marks/mark-idea-3-whole-yard.svg" alt="" aria-hidden="true" />
+          </div>
+          <div class="after">
+            <p><b>What worked.</b> Finding one truck is very quick.</p>
+            <p><b>What did not.</b> The tiles have no order. I could see the crowd but not the queue.</p>
+            <p class="hand">Kept: fading the other trucks</p>
+          </div>
+        </article>
+        <article class="idea" id="idea-4">
+          <div class="words">
+            <h3>4. Truck flow</h3>
+            <p>
+              Four columns for four stages: waiting, ready, at loader, loaded. Trucks move from left to right.
+            </p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-4-truck-flow.webp"
+              width="1500"
+              height="938"
+              alt="Idea 4, four columns from waiting to loaded"
+            /><img class="pen" src="assets/pen-marks/mark-idea-4-truck-flow.svg" alt="" aria-hidden="true" />
+          </div>
+          <div class="after">
+            <p><b>What worked.</b> Anyone can understand it in a few seconds.</p>
+            <p><b>What did not.</b> It tells where a truck is. It does not tell who loads next.</p>
+            <p class="hand">Kept: the four steps, on the truck card</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="f wrap ideas">
+        <article class="idea side flip" id="idea-5">
+          <div class="words">
+            <h3>5. Only the trucks that need help</h3>
+            <p>
+              For a supervisor the hard part is the trucks that are stuck, so I made a screen with nothing
+              else. Each problem has the button that solves it.
+            </p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-5-needs-action.webp"
+              width="1500"
+              height="1055"
+              alt="Idea 5, a list of trucks that need action with buttons"
+            /><img
+              class="pen"
+              src="assets/pen-marks/mark-idea-5-needs-action.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+          <div class="after">
+            <p><b>What worked.</b> The problem, the reason and the next step are in one row.</p>
+            <p>
+              <b>What did not.</b> All the healthy trucks disappear. He can fix things here but cannot plan
+              the next hour.
+            </p>
+            <p class="hand">Kept: as the “2 to fix” button</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="f wrap ideas">
+        <article class="idea full" id="idea-6">
+          <div class="words">
+            <h3>6. Loading timeline</h3>
+            <p>
+              Each loader became a row and each loading became a bar. A longer bar means a longer loading. The
+              red line is now.
+            </p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-6-loading-timeline.webp"
+              width="1900"
+              height="1135"
+              alt="Idea 6, loading time as bars for every loader"
+            /><img
+              class="pen"
+              src="assets/pen-marks/mark-idea-6-loading-timeline.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+          <div class="after">
+            <p>
+              <b>What worked.</b> Empty time on a loader is suddenly visible. The dashed red gaps are minutes
+              the plant is losing.
+            </p>
+            <p>
+              <b>What did not.</b> Exact times look like a promise to the driver. And waiting trucks still
+              have no place here.
+            </p>
+            <p class="hand">This one too</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="f wrap ideas pair">
+        <article class="idea" id="idea-7">
+          <div class="words">
+            <h3>7. Yard map</h3>
+            <p>A map of the parking, the weighbridges and the loaders, with each truck in its bay.</p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-7-yard-map.webp"
+              width="1500"
+              height="938"
+              alt="Idea 7, a map of the yard with parking bays"
+            /><img class="pen" src="assets/pen-marks/mark-idea-7-yard-map.svg" alt="" aria-hidden="true" />
+          </div>
+          <div class="after">
+            <p><b>What worked.</b> It looks like the real yard, so nobody has to learn it.</p>
+            <p>
+              <b>What did not.</b> It needs the live position of every truck, which I do not have. It also
+              does not show the turn.
+            </p>
+            <p class="hand">Left out, until trucks are tracked</p>
+          </div>
+        </article>
+        <article class="idea" id="idea-8">
+          <div class="words">
+            <h3>8. One phone for each loader</h3>
+            <p>The loader operator sees one truck and one big button. Start loading, then done.</p>
+          </div>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/idea-8-loader-phone.webp"
+              width="1500"
+              height="938"
+              alt="Idea 8, two phone screens for a loader operator"
+            /><img
+              class="pen"
+              src="assets/pen-marks/mark-idea-8-loader-phone.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+          <div class="after">
+            <p><b>What worked.</b> It is the simplest screen of all.</p>
+            <p><b>What did not.</b> It shows one loader. The supervisor has nine.</p>
+            <p class="hand">Kept: its simple words</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="f wrap same" id="same">
+        <div class="two">
+          <h2>The idea that worked</h2>
+          <div><p>I put all eight next to each other, and kept going back to the same two.</p></div>
+        </div>
+        <div class="wall">
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-1-cards-and-table.webp"
+                width="1500"
+                height="1125"
+                alt="Cards and table"
+              />
+            </div>
+            <figcaption>1. Cards and table</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-2-loader-lanes.webp"
+                width="1900"
+                height="1135"
+                alt="Loader lanes"
+              />
+            </div>
+            <img
+              class="pen"
+              src="assets/pen-marks/mark-wall-idea-2-loader-lanes.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <figcaption>2. Loader lanes</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-3-whole-yard.webp"
+                width="1500"
+                height="938"
+                alt="Whole-yard tiles"
+              />
+            </div>
+            <figcaption>3. Whole-yard tiles</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-4-truck-flow.webp"
+                width="1500"
+                height="938"
+                alt="Truck flow"
+              />
+            </div>
+            <figcaption>4. Truck flow</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-5-needs-action.webp"
+                width="1500"
+                height="1055"
+                alt="Needs action"
+              />
+            </div>
+            <figcaption>5. Needs action</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-6-loading-timeline.webp"
+                width="1900"
+                height="1135"
+                alt="Loading timeline"
+              />
+            </div>
+            <img
+              class="pen"
+              src="assets/pen-marks/mark-wall-idea-6-loading-timeline.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <figcaption>6. Loading timeline</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-7-yard-map.webp"
+                width="1500"
+                height="938"
+                alt="Yard map"
+              />
+            </div>
+            <figcaption>7. Yard map</figcaption>
+          </figure>
+          <figure>
+            <div class="crop">
+              <img
+                loading="lazy"
+                src="assets/screens/idea-8-loader-phone.webp"
+                width="1500"
+                height="938"
+                alt="Operator phone"
+              />
+            </div>
+            <figcaption>8. Operator phone</figcaption>
+          </figure>
+        </div>
+        <div class="two late">
+          <h3>Lanes showed the turn. The timeline showed the time.</h3>
+          <div>
+            <p>
+              Then I noticed they had the same trucks, on the same loader, in the same order. If a truck has a
+              loader, its place in the line also tells when it will load. Sequencing and loading happen
+              together.
+            </p>
+            <p>So I stopped making one queue for the whole yard, and made one queue for each loader.</p>
+          </div>
+        </div>
+        <div class="scroll">
+          <img
+            class="art"
+            src="assets/illustrations/08-same-line.svg"
+            width="1440"
+            height="640"
+            alt="Trucks standing in line at Loader 1, and under them the same trucks as bars of loading time"
+          />
+        </div>
+      </section>
+
+      <section class="f wrap screen" id="screen">
+        <div class="two">
+          <h2>The final screen</h2>
+          <div>
+            <p>
+              I called it Loader plan. Each row is a loader. Black is loading now, grey is called and coming,
+              white comes later. Red is used only when something needs attention. Our truck 6361 is second at
+              Loader 1, at about 12:50.
+            </p>
+          </div>
+        </div>
+        <div class="shot">
+          <img
+            loading="lazy"
+            src="assets/screens/final-1-ready-queue.webp"
+            width="2000"
+            height="1318"
+            alt="Loader plan, ready queue with one row for each loader"
+          /><img class="pen" src="assets/pen-marks/mark-final-1-ready-queue.svg" alt="" aria-hidden="true" />
+        </div>
+        <p class="note">All trucks, names and times on these screens are sample data.</p>
+      </section>
+
+      <section class="f wrap feat">
+        <div class="two">
+          <h3>The waiting queue is by material</h3>
+          <div>
+            <p>
+              These trucks have no loader and no time, so the screen does not guess one. They stand in line
+              for their material: PPC, OPC or PSC. The black truck goes next, as soon as a loader has a free
+              place.
+            </p>
+          </div>
+        </div>
+        <div class="shot">
+          <img
+            loading="lazy"
+            src="assets/screens/final-2-waiting-queue.webp"
+            width="1900"
+            height="1252"
+            alt="Waiting queue, trucks in turn order for each material"
+          />
+        </div>
+      </section>
+
+      <section class="f wrap feat duo">
+        <figure>
+          <h3>A driver asks about his truck</h3>
+          <p>
+            Type the last 4 digits. His truck comes to the front and everything else goes dark. He can see
+            where he stands and what is left.
+          </p>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/final-3-search.webp"
+              width="1500"
+              height="760"
+              alt="Search result card for truck 6671"
+            />
+          </div>
+        </figure>
+        <figure>
+          <h3>A truck becomes urgent</h3>
+          <p>
+            Truck 5832 moves up to place 3, never higher, and a reason must be chosen. The two trucks already
+            called stay where they are.
+          </p>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/final-4-urgent.webp"
+              width="1500"
+              height="314"
+              alt="Truck 5832 marked urgent at Loader 1"
+            /><img class="pen" src="assets/pen-marks/mark-final-4-urgent.svg" alt="" aria-hidden="true" />
+          </div>
+          <h3 class="gap">The internet goes off</h3>
+          <p>Old times would be wrong, so the screen hides them and keeps the order. Loading can go on.</p>
+          <div class="shot">
+            <img
+              loading="lazy"
+              src="assets/screens/final-5-internet-off.webp"
+              width="1500"
+              height="652"
+              alt="No internet message, with place numbers instead of times"
+            />
+          </div>
+        </figure>
+      </section>
+
+      <section class="f wrap feat">
+        <div class="two">
+          <h3>A loader breaks down</h3>
+          <div>
+            <p>
+              Loader 4 stops with a truck half loaded. The “to fix” panel opens with the problem on top, and
+              one button moves its 5 trucks to other loaders with the same cement. The same panel handles a
+              driver who did not come, and lists every stopped truck with the office that must act.
+            </p>
+          </div>
+        </div>
+        <div class="shot">
+          <img
+            loading="lazy"
+            src="assets/screens/final-6-loader-breakdown.webp"
+            width="1900"
+            height="1252"
+            alt="Loader 4 is broken and the fix panel is open"
+          /><img
+            class="pen"
+            src="assets/pen-marks/mark-final-6-loader-breakdown.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </section>
+
+      <section class="f wrap feat">
+        <div class="two">
+          <h3>A screen for the loading staff</h3>
+          <div>
+            <p>
+              It is the same queue without a clock. Loading now, come now, get ready, please wait, in Hindi
+              and English. Find your number and look at the colour.
+            </p>
+          </div>
+        </div>
+        <div class="shot">
+          <img
+            loading="lazy"
+            src="assets/screens/final-7-labour-screen.webp"
+            width="1900"
+            height="1252"
+            alt="Labour screen with large truck numbers in Hindi and English"
+          /><img
+            class="pen"
+            src="assets/pen-marks/mark-final-7-labour-screen.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </section>
+
+      <section class="f wrap rules" id="rules">
+        <div class="two">
+          <h2>How the turn is decided</h2>
+          <div>
+            <p>
+              A new screen will not stop the asking if the order can still be changed quietly. So the order
+              comes from five rules, checked from top to bottom, and every change is saved with the time and
+              the reason.
+            </p>
+          </div>
+        </div>
+        <ol class="order">
+          <li>
+            <i>1</i><b>Called trucks stay.</b> The first two trucks at each loader are already moving. Nobody
+            goes before them.
+          </li>
+          <li>
+            <i>2</i><b>Urgent trucks come next,</b> with a written reason. More than 5 urgent trucks gives a
+            warning.
+          </li>
+          <li><i>3</i><b>Then high priority orders,</b> agreed by the plant beforehand.</li>
+          <li>
+            <i>4</i><b>Then trucks waiting more than 5 hours.</b> A normal truck is not left behind all day.
+          </li>
+          <li><i>5</i><b>Then gate time.</b> Everyone else loads in the order they came in.</li>
+        </ol>
+        <table class="people">
+          <tr>
+            <th>A driver asks to go first</th>
+            <td>Nothing moves. He can see his place, and the reason for it.</td>
+          </tr>
+          <tr>
+            <th>A called truck does not come</th>
+            <td>
+              It goes 2 places back and the next truck loads. After a second miss it returns to the waiting
+              queue.
+            </td>
+          </tr>
+          <tr>
+            <th>Payment is pending</th>
+            <td>
+              The truck leaves the line and the others move up. It keeps its gate time, so it does not start
+              again from the back.
+            </td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="f wrap wrong" id="wrong">
+        <div class="two">
+          <h2>What can go wrong</h2>
+          <div>
+            <p>
+              I listed 28 situations that can disturb the sequence. The prototype handles 23. The 5 in red
+              need the plant’s real systems, such as the weighbridge and user logins.
+            </p>
+          </div>
+        </div>
+        <div class="cases">
+          <div>
+            <h3>Loader and silo</h3>
+            <ul>
+              <li>Loader breaks down</li>
+              <li>Broken loader starts again</li>
+              <li>Bags finish or silo is empty</li>
+              <li>Lunch or planned repair</li>
+              <li>Next truck needs another material</li>
+              <li>Loader is empty but trucks wait</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Truck and driver</h3>
+            <ul>
+              <li>Called truck does not come</li>
+              <li>Truck misses its turn twice</li>
+              <li>“Done” was not pressed</li>
+              <li>Truck breaks down at the loader</li>
+              <li class="todo">Wrong truck comes to the loader</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Papers and payment</h3>
+            <ul>
+              <li>Payment pending</li>
+              <li>DO does not match the truck</li>
+              <li>Truck papers expired</li>
+              <li>DO is cancelled after sequencing</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Turn and priority</h3>
+            <ul>
+              <li>Truck becomes urgent</li>
+              <li>Too many urgent trucks</li>
+              <li>Normal truck waits too long</li>
+              <li>Driver says his turn was skipped</li>
+              <li>Wrong button is pressed</li>
+              <li class="todo">Two people change one truck</li>
+              <li class="todo">Only allowed people can change</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Weight and gate out</h3>
+            <ul>
+              <li>Weight does not match the DO</li>
+              <li class="todo">Weighbridge stops working</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Screen and system</h3>
+            <ul>
+              <li>Internet goes off</li>
+              <li>150 or more trucks</li>
+              <li>Same last 4 digits</li>
+              <li class="todo">Queue continues after midnight</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="f wrap next" id="next">
+        <div class="two">
+          <h2>What I still have to prove</h2>
+          <div>
+            <p>
+              This is a prototype. It has not run in a plant yet, so I have no results to show. If a plant
+              tries it, I would measure these four things for a week before and a week after:
+            </p>
+            <ul>
+              <li>hours from gate in to gate out for one truck</li>
+              <li>minutes a loader stands empty while trucks are waiting</li>
+              <li>how many times a day the order is changed, by whom and why</li>
+              <li>trucks still in the yard after 4 hours</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="f end">
+        <img
+          class="art"
+          src="assets/illustrations/09-end-yard-in-lines.svg"
+          width="1440"
+          height="860"
+          alt="The same yard with one line of trucks for each loader"
+        />
+        <div class="title"><p>The same yard, with one line for each loader. 6361 is next.</p></div>
+      </section>
+    </main>
+
+<script> // Click any drawing or screen to see it large.
+// Arrow keys or Back / Next move between pictures. Esc closes.
+(() => {
+  const page = document.querySelector(".case-study");
+  if (!page || !window.HTMLDialogElement) return;
+
+  const pictures = [
+    ...page.querySelectorAll(
+      ".shot > img:first-child, .crop > img, .panels .art, .scroll > .art, .day > .art",
+    ),
+  ];
+  let now = 0;
+
+  const viewer = document.createElement("dialog");
+  viewer.className = "viewer";
+  viewer.setAttribute("aria-label", "Picture viewer");
+  viewer.innerHTML = `
+    <div class="viewer-bar">
+      <p></p>
+      <button type="button" data-go="-1">Back</button>
+      <button type="button" data-go="1">Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+    <div class="viewer-stage"><div class="viewer-pic"></div></div>`;
+  page.append(viewer);
+
+  const stage = viewer.querySelector(".viewer-stage");
+  const holder = viewer.querySelector(".viewer-pic");
+  const caption = viewer.querySelector("p");
+
+  // Fit the picture to the window. On a phone keep it wide enough to read, and let it scroll.
+  function fit() {
+    const picture = pictures[now];
+    const ratio = picture.getAttribute("width") / picture.getAttribute("height");
+    const roomX = stage.clientWidth - 40;
+    const roomY = stage.clientHeight - 20;
+    const width = Math.max(Math.min(roomX, roomY * ratio), Math.min(900, 560 * ratio));
+    holder.style.width = `${width}px`;
+    holder.style.height = `${width / ratio}px`;
+  }
+
+  function show(index) {
+    now = (index + pictures.length) % pictures.length;
+    const picture = pictures[now];
+    const large = new Image();
+    large.src = picture.src;
+    large.alt = picture.alt;
+    holder.replaceChildren(large);
+
+    // Keep the red pen marks on top of the screen
+    const mark = picture.closest(".shot")?.querySelector(".pen");
+    if (mark) holder.append(mark.cloneNode());
+
+    caption.textContent = picture.alt;
+    fit();
+    stage.scrollTo(0, 0);
+  }
+
+  function open(index) {
+    viewer.showModal();
+    show(index);
+    document.documentElement.style.overflow = "hidden";
+  }
+
+  pictures.forEach((picture, index) => {
+    picture.classList.add("can-open");
+    picture.tabIndex = 0;
+    picture.setAttribute("role", "button");
+    picture.setAttribute("aria-label", `${picture.alt}. Open large`);
+    picture.addEventListener("click", () => open(index));
+    picture.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        open(index);
+      }
+    });
+  });
+
+  viewer.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (button?.dataset.go) show(now + Number(button.dataset.go));
+    else if (button || event.target === stage) viewer.close();
+  });
+  viewer.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowRight") show(now + 1);
+    if (event.key === "ArrowLeft") show(now - 1);
+  });
+  viewer.addEventListener("close", () => {
+    document.documentElement.style.overflow = "";
+    pictures[now].focus({ preventScroll: true });
+  });
+  addEventListener("resize", () => {
+    if (viewer.open) fit();
+  });
+})();
+</script>
