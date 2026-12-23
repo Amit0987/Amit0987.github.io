@@ -1,0 +1,734 @@
+/* Whose turn is it? Case study styles.
+   Every rule starts with .case-study, so it will not change the rest of your portfolio. */
+
+@font-face {
+  font-family: "Mukta";
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/mukta-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Mukta";
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/mukta-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Mukta";
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/mukta-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kalam";
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/kalam-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Saira Stencil One";
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/saira-stencil-one-latin-400-normal.woff2") format("woff2");
+}
+.case-study {
+  color-scheme: light;
+  --ink: #161616;
+  --red: #c8001a;
+}
+.case-study * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html:has(.case-study) {
+  scroll-behavior: smooth;
+}
+.case-study {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font:
+    400 20px/1.6 Mukta,
+    "Noto Sans",
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+.case-study h1,
+.case-study h2,
+.case-study h3,
+.case-study p,
+.case-study ul,
+.case-study ol,
+.case-study dl,
+.case-study dd,
+.case-study figure {
+  margin: 0;
+  padding: 0;
+}
+.case-study img,
+.case-study svg {
+  display: block;
+  max-width: 100%;
+}
+.case-study img {
+  height: auto;
+}
+.case-study h2 {
+  font-size: clamp(32px, 3.2vw, 46px);
+  line-height: 1.12;
+  font-weight: 700;
+}
+.case-study h3 {
+  font-size: clamp(23px, 2vw, 28px);
+  line-height: 1.25;
+  font-weight: 700;
+}
+.case-study p + p {
+  margin-top: 0.8em;
+}
+.case-study b {
+  font-weight: 700;
+}
+.case-study .wrap {
+  width: min(1240px, 100% - 40px);
+  margin-inline: auto;
+}
+.case-study .f {
+  padding-block: clamp(36px, 4.4vw, 64px);
+}
+.case-study .f.wrap {
+  width: min(1240px, 100% - 40px);
+}
+.case-study .col {
+  max-width: 720px;
+}
+.case-study .two {
+  max-width: 760px;
+  margin: 0 auto clamp(28px, 3.2vw, 48px);
+}
+.case-study .two h2 {
+  margin-bottom: 16px;
+}
+.case-study .two h3 {
+  margin-bottom: 8px;
+}
+.case-study a:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+.case-study .hand {
+  font:
+    700 24px/1.3 Kalam,
+    cursive;
+  color: var(--red);
+}
+.case-study .gap {
+  margin-top: clamp(36px, 4vw, 56px);
+}
+.case-study .note {
+  font-size: 16px;
+  color: #5c5c5c;
+  margin-top: 14px;
+}
+
+/* ---------- Cover and ending ---------- */
+.case-study .cover,
+.case-study .end {
+  position: relative;
+  padding: 0;
+  background: #d2cfc8;
+  overflow: hidden;
+  aspect-ratio: 1440/860;
+}
+.case-study .cover > .art,
+.case-study .end > .art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 0 0;
+}
+.case-study .cover .title {
+  position: absolute;
+  left: 6.9%;
+  bottom: 6.5%;
+  width: 62%;
+}
+.case-study .cover h1 {
+  font:
+    400 clamp(60px, 9vw, 150px)/0.92 "Saira Stencil One",
+    Mukta,
+    sans-serif;
+  text-transform: uppercase;
+  max-width: 6.2em;
+}
+.case-study .cover .title p {
+  font-size: clamp(18px, 1.75vw, 28px);
+  line-height: 1.4;
+  margin-top: 18px;
+  max-width: 27em;
+  font-weight: 500;
+}
+.case-study .end .title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  padding: 22px max(20px, calc((100% - 1240px) / 2));
+}
+.case-study .end .title p {
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 700;
+}
+
+/* ---------- Introduction and contents ---------- */
+.case-study .about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 44px 80px;
+  padding-top: clamp(44px, 6vw, 88px);
+}
+.case-study .big {
+  font-size: clamp(25px, 2.5vw, 35px);
+  line-height: 1.4;
+  font-weight: 500;
+}
+.case-study .about .col {
+  max-width: 780px;
+}
+.case-study .about dl {
+  font-size: 18px;
+  line-height: 1.45;
+}
+.case-study .about dl div {
+  padding: 11px 0;
+  border-top: 1px solid #bdbdbd;
+}
+.case-study .about dt {
+  color: #5c5c5c;
+}
+.case-study .about dd {
+  font-weight: 500;
+}
+.case-study .about nav {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  align-items: baseline;
+  border-top: 3px solid var(--ink);
+  padding-top: 16px;
+}
+.case-study .about nav a {
+  color: var(--ink);
+  font-size: 18px;
+  text-underline-offset: 4px;
+  text-decoration-color: #9a9a9a;
+  padding: 6px 0;
+}
+.case-study .about nav a:hover {
+  color: var(--red);
+}
+.case-study h2.small {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-right: 6px;
+}
+
+/* ---------- Truck’s day, crowd and plant problems ---------- */
+.case-study .day h2,
+.case-study .day .col {
+  max-width: 760px;
+  margin-inline: auto;
+}
+.case-study .day h2 {
+  margin-bottom: 16px;
+}
+.case-study .day > .art {
+  width: 100%;
+  margin-top: 36px;
+}
+.case-study .steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1.45fr 1.9fr 1.5fr 0.5fr;
+  font-weight: 700;
+  margin-top: 14px;
+}
+.case-study .steps li {
+  padding-left: 0;
+}
+.case-study .steps li:last-child {
+  white-space: nowrap;
+}
+.case-study .day {
+  padding-bottom: 20px;
+}
+.case-study .first > .scroll > .art {
+  width: 100%;
+}
+.case-study .cost h2 {
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+.case-study .panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 32px;
+}
+.case-study .panels .art {
+  width: 100%;
+}
+.case-study figcaption {
+  margin-top: 12px;
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+/* ---------- Slips and tables ---------- */
+.case-study .slips {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+.case-study .slip {
+  position: relative;
+  border: 1.5px solid var(--ink);
+  padding: 22px 28px 24px;
+}
+.case-study .slip > p:first-child {
+  color: #5c5c5c;
+}
+.case-study .slip table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+.case-study .slip th {
+  text-align: left;
+  font-weight: 400;
+  color: #5c5c5c;
+  width: 38%;
+}
+.case-study .slip th,
+.case-study .slip td {
+  border-top: 1px solid #cfcfcf;
+  padding: 9px 0;
+  height: 52px;
+}
+.case-study .slip td {
+  font-weight: 700;
+}
+.case-study .slip .hand {
+  position: absolute;
+  right: 52px;
+  bottom: 52px;
+}
+.case-study .slip {
+  overflow: visible;
+}
+.case-study .people {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+}
+.case-study .people th,
+.case-study .people td {
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid #bdbdbd;
+  padding: 16px 28px 16px 0;
+  font-weight: 400;
+}
+.case-study .people th {
+  font-weight: 700;
+  width: 26%;
+}
+.case-study .people td:last-child {
+  padding-right: 0;
+}
+
+/* ---------- Screens with pen marks ---------- */
+.case-study .shot {
+  position: relative;
+  border: 1px solid #c9c9c9;
+}
+.case-study .shot > img:first-child {
+  width: 100%;
+}
+.case-study .pen {
+  position: absolute;
+  left: -8%;
+  top: -8%;
+  width: 116%;
+  height: 116%;
+  max-width: none;
+  pointer-events: none;
+}
+.case-study .idea .after {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+.case-study .idea .after p + p {
+  margin: 0;
+}
+.case-study .idea.side {
+  display: grid;
+  grid-template-columns: minmax(0, 800px) minmax(0, 1fr);
+  gap: 18px 44px;
+  grid-template-rows: auto 1fr;
+}
+.case-study .idea.side .shot {
+  grid-row: 1/3;
+  grid-column: 1;
+  align-self: start;
+}
+.case-study .idea.side .words,
+.case-study .idea.side .after {
+  grid-column: 2;
+}
+.case-study .idea.flip {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 800px);
+}
+.case-study .idea.flip .shot {
+  grid-column: 2;
+}
+.case-study .idea.flip .words,
+.case-study .idea.flip .after {
+  grid-column: 1;
+}
+.case-study .idea h3 {
+  margin-bottom: 8px;
+}
+.case-study .idea.full .words {
+  max-width: 760px;
+  margin: 0 auto 26px;
+}
+.case-study .idea.full .after {
+  max-width: 760px;
+  margin: 24px auto 0;
+}
+.case-study .pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 40px;
+  align-items: start;
+}
+.case-study .pair .idea {
+  display: grid;
+  gap: 20px;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+}
+.case-study .pair .shot {
+  align-self: start;
+}
+
+/* ---------- Wall of eight ideas ---------- */
+.case-study .wall {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 30px;
+  margin: 8px 0 clamp(48px, 6vw, 84px);
+}
+.case-study .wall figure {
+  position: relative;
+}
+.case-study .crop {
+  aspect-ratio: 3/2;
+  overflow: hidden;
+  border: 1px solid #c9c9c9;
+}
+.case-study .crop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+}
+.case-study .wall .pen {
+  height: auto;
+  aspect-ratio: 3/2;
+  top: 0;
+  margin-top: -5.333%;
+}
+.case-study .wall figcaption {
+  margin-top: 14px;
+  font-size: 18px;
+}
+.case-study .same .scroll > .art {
+  width: 100%;
+}
+
+/* ---------- Final screen features ---------- */
+.case-study .duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 40px;
+  align-items: start;
+}
+.case-study .duo h3 + p {
+  margin: 6px 0 18px;
+}
+
+/* ---------- Rules, situations and next steps ---------- */
+.case-study .order {
+  padding-left: 0;
+  list-style: none;
+  max-width: 760px;
+  margin-inline: auto;
+  font-size: 21px;
+  margin-bottom: 44px;
+}
+.case-study .rules .people,
+.case-study .know .people,
+.case-study .know .gap {
+  max-width: 980px;
+  margin-inline: auto;
+}
+.case-study .order li {
+  padding: 12px 0 12px 56px;
+  position: relative;
+}
+.case-study .order i {
+  font-style: normal;
+  position: absolute;
+  left: 0;
+  top: 4px;
+  font:
+    400 36px/1.3 "Saira Stencil One",
+    Mukta;
+}
+.case-study .cases {
+  columns: 3;
+  column-gap: 60px;
+}
+.case-study .cases > div {
+  break-inside: avoid;
+  margin-bottom: 34px;
+}
+.case-study .cases ul {
+  list-style: none;
+  margin-top: 6px;
+}
+.case-study .cases h3 {
+  font-size: 22px;
+}
+.case-study .cases .todo {
+  color: var(--red);
+  font-weight: 500;
+}
+.case-study .next ul {
+  margin-top: 14px;
+  padding-left: 24px;
+}
+.case-study .next li {
+  margin-top: 6px;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .case-study {
+    font-size: 18px;
+  }
+  .case-study .about {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .case-study .idea.side,
+  .case-study .idea.flip,
+  .case-study .pair,
+  .case-study .duo {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .case-study .idea.side,
+  .case-study .idea.flip {
+    gap: 16px;
+  }
+  .case-study .pair .idea {
+    display: flex;
+    flex-direction: column;
+  }
+  .case-study .pair .shot {
+    flex: none;
+  }
+  .case-study .idea.side .words,
+  .case-study .idea.flip .words {
+    order: 0;
+  }
+  .case-study .idea.side .after {
+    order: 2;
+  }
+  .case-study .cases {
+    columns: 2;
+  }
+  .case-study .wall {
+    gap: 26px 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 700px) {
+  .case-study .cover,
+  .case-study .end {
+    aspect-ratio: auto;
+  }
+  .case-study .cover > .art {
+    height: auto;
+    width: 210%;
+    max-width: none;
+    margin-left: -46%;
+    aspect-ratio: 1440/790;
+  }
+  .case-study .cover .title {
+    position: static;
+    width: auto;
+    padding: 0 20px 36px;
+    margin-top: -40px;
+    position: relative;
+  }
+  .case-study .cover h1 {
+    font-size: 19vw;
+  }
+  .case-study .end > .art {
+    height: 380px;
+  }
+  .case-study .end .title {
+    position: static;
+  }
+  .case-study .scroll {
+    overflow-x: auto;
+  }
+  .case-study .scroll > .art {
+    width: 860px !important;
+    max-width: none;
+  }
+  .case-study .day > .art {
+    width: 100%;
+  }
+  .case-study .steps {
+    display: block;
+    padding-left: 22px;
+    list-style: decimal;
+    font-weight: 500;
+  }
+  .case-study .panels,
+  .case-study .slips {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .case-study .people tr {
+    display: block;
+    border-top: 1px solid #bdbdbd;
+    padding: 12px 0;
+  }
+  .case-study .people th,
+  .case-study .people td {
+    display: block;
+    border: 0;
+    padding: 2px 0;
+    width: auto;
+  }
+  .case-study .order {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 480px) {
+  .case-study .cases {
+    columns: 1;
+  }
+  .case-study .slip .hand {
+    right: 24px;
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.case-study) {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- Click a picture to see it large (script.js) ---------- */
+.case-study .can-open {
+  cursor: zoom-in;
+}
+.case-study .can-open:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+.case-study .viewer {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: #161616;
+  color: #fff;
+}
+.case-study .viewer::backdrop {
+  background: #161616;
+}
+.case-study .viewer-bar {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 20px;
+  font-size: 18px;
+  line-height: 1.3;
+}
+.case-study .viewer-bar p {
+  flex: 1;
+  margin: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.case-study .viewer-bar button {
+  font:
+    500 17px/1 Mukta,
+    sans-serif;
+  color: #fff;
+  background: none;
+  border: 1px solid #8a8a8a;
+  border-radius: 6px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+.case-study .viewer-bar button:hover {
+  background: #fff;
+  color: #161616;
+}
+.case-study .viewer-bar button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+.case-study .viewer-stage {
+  position: absolute;
+  inset: 64px 0 0;
+  overflow: auto;
+  padding: 0 20px 20px;
+  display: flex;
+}
+.case-study .viewer-pic {
+  position: relative;
+  margin: auto;
+  flex: none;
+  overflow: hidden;
+}
+.case-study .viewer-pic > img:first-child {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
