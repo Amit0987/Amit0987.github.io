@@ -1,36 +1,6 @@
 /* Whose turn is it? Case study styles.
    Every rule starts with .case-study, so it will not change the rest of your portfolio. */
 
-@font-face {
-  font-family: "Mukta";
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/mukta-latin-400-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Mukta";
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/fonts/mukta-latin-500-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Mukta";
-  font-weight: 700;
-  font-display: swap;
-  src: url("assets/fonts/mukta-latin-700-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Kalam";
-  font-weight: 700;
-  font-display: swap;
-  src: url("assets/fonts/kalam-latin-700-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Saira Stencil One";
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/saira-stencil-one-latin-400-normal.woff2") format("woff2");
-}
 .case-study {
   color-scheme: light;
   --ink: #161616;
