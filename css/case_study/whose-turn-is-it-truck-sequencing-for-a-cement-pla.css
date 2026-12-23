@@ -702,3 +702,7 @@ html:has(.case-study) {
   width: 100%;
   height: 100%;
 }
+
+.art {
+    aspect-ratio: 4/3 !important;
+}
