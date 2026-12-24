@@ -154,6 +154,22 @@ window.SITE_DATA.projects=[
     "stat": "Bringing Brand Identity Into the Real World."
   },
   {
+    "category": "pcs",
+    "title": "How I fixed bulker loading at a cement plant",
+    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
+    "tags": [
+      "Product Management",
+      "User Research",
+      "RFID",
+      "Dashboard Design",
+      "Cement Industry Automation"
+    ],
+    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
+    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
     "category": "branding-creativity",
     "title": "Social Media & Digital Creatives",
     "summary": "Developing engaging digital creatives that help brands connect with their audiences across online platforms. This collection includes social media posts, carousel designs, digital advertisements, promotional campaigns, and platform-specific visual content.",
@@ -171,22 +187,6 @@ window.SITE_DATA.projects=[
     "id": "social-media-digital-creatives",
     "hf": "data/case/p-social-media-digital-creatives.html",
     "cf": "css/case_study/social-media-digital-creatives.css"
-  },
-  {
-    "category": "pcs",
-    "title": "How I fixed bulker loading at a cement plant",
-    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
-    "tags": [
-      "Product Management",
-      "User Research",
-      "RFID",
-      "Dashboard Design",
-      "Cement Industry Automation"
-    ],
-    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
-    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
-    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   },
   {
     "category": "branding-creativity",
