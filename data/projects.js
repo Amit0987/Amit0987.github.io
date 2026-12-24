@@ -79,23 +79,6 @@ window.SITE_DATA.projects=[
     "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   },
   {
-    "category": "branding-creativity",
-    "title": "Building Brands. Creating Visual Experiences.",
-    "id": "brand-identity",
-    "hf": "data/case/p-brand-identity.html",
-    "cf": "css/case_study/brand-identity.css",
-    "summary": "A collection of brand identities, graphic design, marketing visuals, and creative explorations. From developing distinctive brand identities to designing impactful posters, banners, and digital assets, every project brings ideas to life through thoughtful visual communication.",
-    "tags": [
-      "Brand Identity",
-      "Graphic Design",
-      "Visual Communication",
-      "Art Direction",
-      "Creative Design",
-      "Marketing Design"
-    ],
-    "stat": "From Brand Identity to Creative Expression."
-  },
-  {
     "category": "pcs",
     "title": "Whose turn is it? Truck sequencing for a cement plant",
     "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
@@ -112,6 +95,23 @@ window.SITE_DATA.projects=[
     "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
     "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
     "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Building Brands. Creating Visual Experiences.",
+    "id": "brand-identity",
+    "hf": "data/case/p-brand-identity.html",
+    "cf": "css/case_study/brand-identity.css",
+    "summary": "A collection of brand identities, graphic design, marketing visuals, and creative explorations. From developing distinctive brand identities to designing impactful posters, banners, and digital assets, every project brings ideas to life through thoughtful visual communication.",
+    "tags": [
+      "Brand Identity",
+      "Graphic Design",
+      "Visual Communication",
+      "Art Direction",
+      "Creative Design",
+      "Marketing Design"
+    ],
+    "stat": "From Brand Identity to Creative Expression."
   },
   {
     "category": "branding-creativity",
