@@ -32,18 +32,6 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Petcure - From one-time vet visits to lifelong pet care.",
-    "summary": "A pet health passport for urban India, framed with product outcomes, business outcomes and a KPI tree, validated with research and measured with a success tree.",
-    "tags": [
-      "Mobile"
-    ],
-    "id": "petcure",
-    "hf": "data/case/p-petcure.html",
-    "cf": "css/case_study/petcure.css",
-    "image": "uploads/images/mwucy81q-Group-28.jpg"
-  },
-  {
-    "category": "pcs",
     "title": "SmartServe: Cutting Restaurant Order Failures with Real-Time Inventory",
     "summary": "A product proposal that links kitchen ingredient stock to what customers can order on a self-service kiosk, so nobody pays for food the kitchen can't make. Includes KPIs, a pilot plan, pricing and a working prototype.",
     "tags": [
@@ -61,6 +49,18 @@ window.SITE_DATA.projects=[
     "cf": "css/case_study/self-kiosk-sytem.css",
     "image": "uploads/images/my1eod5h-SmartServe_Thumbnail.png",
     "video": ""
+  },
+  {
+    "category": "pcs",
+    "title": "Petcure - From one-time vet visits to lifelong pet care.",
+    "summary": "A pet health passport for urban India, framed with product outcomes, business outcomes and a KPI tree, validated with research and measured with a success tree.",
+    "tags": [
+      "Mobile"
+    ],
+    "id": "petcure",
+    "hf": "data/case/p-petcure.html",
+    "cf": "css/case_study/petcure.css",
+    "image": "uploads/images/mwucy81q-Group-28.jpg"
   },
   {
     "category": "pcs",
