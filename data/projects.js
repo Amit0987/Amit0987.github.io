@@ -232,6 +232,7 @@ window.SITE_DATA.projects=[
     ],
     "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
     "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css"
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   }
 ];
