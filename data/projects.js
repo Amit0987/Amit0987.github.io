@@ -70,18 +70,6 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Petcure - From one-time vet visits to lifelong pet care.",
-    "summary": "A pet health passport for urban India, framed with product outcomes, business outcomes and a KPI tree, validated with research and measured with a success tree.",
-    "tags": [
-      "Mobile"
-    ],
-    "id": "petcure",
-    "hf": "data/case/p-petcure.html",
-    "cf": "css/case_study/petcure.css",
-    "image": "uploads/images/mwucy81q-Group-28.jpg"
-  },
-  {
-    "category": "pcs",
     "title": "How I fixed bulker loading at a cement plant",
     "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
     "tags": [
@@ -95,6 +83,18 @@ window.SITE_DATA.projects=[
     "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
     "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
     "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
+    "category": "pcs",
+    "title": "Petcure - From one-time vet visits to lifelong pet care.",
+    "summary": "A pet health passport for urban India, framed with product outcomes, business outcomes and a KPI tree, validated with research and measured with a success tree.",
+    "tags": [
+      "Mobile"
+    ],
+    "id": "petcure",
+    "hf": "data/case/p-petcure.html",
+    "cf": "css/case_study/petcure.css",
+    "image": "uploads/images/mwucy81q-Group-28.jpg"
   },
   {
     "category": "branding-creativity",
