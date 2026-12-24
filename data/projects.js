@@ -133,6 +133,24 @@ window.SITE_DATA.projects=[
     "stat": "Turning Ideas Into Visual Impact."
   },
   {
+    "category": "pcs",
+    "title": "Whose turn is it? Truck sequencing for a cement plant",
+    "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
+    "tags": [
+      "UX Case Study",
+      "Dashboard Design",
+      "Cement Industry",
+      "Vehicle Sequencing",
+      "Yard Management",
+      "Logistics"
+    ],
+    "stat": "",
+    "image": "uploads/images/my08rpfs-thumbnail-3-screen-200px-space.jpg",
+    "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
+    "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
+    "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
+  },
+  {
     "category": "branding-creativity",
     "title": "Banner & Advertising Graphics",
     "id": "digital-creatives",
@@ -150,24 +168,6 @@ window.SITE_DATA.projects=[
       "Print Design"
     ],
     "stat": "Making Brands Visible at Every Scale."
-  },
-  {
-    "category": "pcs",
-    "title": "Whose turn is it? Truck sequencing for a cement plant",
-    "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
-    "tags": [
-      "UX Case Study",
-      "Dashboard Design",
-      "Cement Industry",
-      "Vehicle Sequencing",
-      "Yard Management",
-      "Logistics"
-    ],
-    "stat": "",
-    "image": "uploads/images/my08rpfs-thumbnail-3-screen-200px-space.jpg",
-    "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
-    "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
-    "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
   },
   {
     "category": "branding-creativity",
