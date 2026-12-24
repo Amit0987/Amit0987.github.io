@@ -192,6 +192,22 @@ window.SITE_DATA.projects=[
     "cf": "css/case_study/packaging-product-branding.css"
   },
   {
+    "category": "pcs",
+    "title": "How I fixed bulker loading at a cement plant",
+    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
+    "tags": [
+      "Product Management",
+      "User Research",
+      "RFID",
+      "Dashboard Design",
+      "Cement Industry Automation"
+    ],
+    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
+    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
     "category": "branding-creativity",
     "title": "Creative Experiments & Visual Art",
     "summary": "A space for exploring creative ideas, experimenting with visual styles, and pushing the boundaries of graphic design. This collection includes typography experiments, digital illustrations, photo manipulation, abstract compositions, and unconventional visual concepts.",
@@ -209,22 +225,6 @@ window.SITE_DATA.projects=[
     "id": "creative-experiments-visual-art",
     "hf": "data/case/p-creative-experiments-visual-art.html",
     "cf": "css/case_study/creative-experiments-visual-art.css"
-  },
-  {
-    "category": "pcs",
-    "title": "How I fixed bulker loading at a cement plant",
-    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
-    "tags": [
-      "Product Management",
-      "User Research",
-      "RFID",
-      "Dashboard Design",
-      "Cement Industry Automation"
-    ],
-    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
-    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
-    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   },
   {
     "category": "pcs",
