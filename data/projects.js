@@ -170,6 +170,24 @@ window.SITE_DATA.projects=[
     "stat": "Bringing Brand Identity Into the Real World."
   },
   {
+    "category": "pcs",
+    "title": "Whose turn is it? Truck sequencing for a cement plant",
+    "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
+    "tags": [
+      "UX Case Study",
+      "Dashboard Design",
+      "Cement Industry",
+      "Vehicle Sequencing",
+      "Yard Management",
+      "Logistics"
+    ],
+    "stat": "",
+    "image": "uploads/images/my08rpfs-thumbnail-3-screen-200px-space.jpg",
+    "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
+    "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
+    "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
+  },
+  {
     "category": "branding-creativity",
     "title": "Social Media & Digital Creatives",
     "summary": "Developing engaging digital creatives that help brands connect with their audiences across online platforms. This collection includes social media posts, carousel designs, digital advertisements, promotional campaigns, and platform-specific visual content.",
@@ -187,24 +205,6 @@ window.SITE_DATA.projects=[
     "id": "social-media-digital-creatives",
     "hf": "data/case/p-social-media-digital-creatives.html",
     "cf": "css/case_study/social-media-digital-creatives.css"
-  },
-  {
-    "category": "pcs",
-    "title": "Whose turn is it? Truck sequencing for a cement plant",
-    "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
-    "tags": [
-      "UX Case Study",
-      "Dashboard Design",
-      "Cement Industry",
-      "Vehicle Sequencing",
-      "Yard Management",
-      "Logistics"
-    ],
-    "stat": "",
-    "image": "uploads/images/my08rpfs-thumbnail-3-screen-200px-space.jpg",
-    "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
-    "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
-    "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
   },
   {
     "category": "branding-creativity",
