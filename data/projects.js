@@ -57,19 +57,6 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Voice Input. From “I’ll just type” to a prompt you trust.",
-    "summary": "How I framed, researched, decided, designed and planned to measure voice adoption on the ChatGPT mobile app in India.",
-    "tags": [
-      "Mobile",
-      "mobile+web"
-    ],
-    "id": "chat-input",
-    "hf": "data/case/p-chat-input.html",
-    "cf": "css/case_study/chat-input.css",
-    "image": "uploads/images/mxmy15a4-Chatgpt_thumbnail.jpg"
-  },
-  {
-    "category": "pcs",
     "title": "How I fixed bulker loading at a cement plant",
     "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
     "tags": [
@@ -83,6 +70,19 @@ window.SITE_DATA.projects=[
     "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
     "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
     "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
+    "category": "pcs",
+    "title": "Voice Input. From “I’ll just type” to a prompt you trust.",
+    "summary": "How I framed, researched, decided, designed and planned to measure voice adoption on the ChatGPT mobile app in India.",
+    "tags": [
+      "Mobile",
+      "mobile+web"
+    ],
+    "id": "chat-input",
+    "hf": "data/case/p-chat-input.html",
+    "cf": "css/case_study/chat-input.css",
+    "image": "uploads/images/mxmy15a4-Chatgpt_thumbnail.jpg"
   },
   {
     "category": "pcs",
