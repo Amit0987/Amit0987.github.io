@@ -59,8 +59,8 @@ window.SITE_DATA.projects=[
     "id": "self-kiosk-sytem",
     "hf": "data/case/p-self-kiosk-sytem.html",
     "cf": "css/case_study/self-kiosk-sytem.css",
-    "image": "uploads/images/my1d328e-smartserve-thumbnail.png",
-    "video": "uploads/images/my1d328e-smartserve-thumbnail.png"
+    "image": "uploads/images/my1eod5h-SmartServe_Thumbnail.png",
+    "video": ""
   },
   {
     "category": "branding-creativity",
