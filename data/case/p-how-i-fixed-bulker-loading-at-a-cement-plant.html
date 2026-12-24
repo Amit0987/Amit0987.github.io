@@ -1,0 +1,1349 @@
+<main>
+
+<!-- CASE STUDY STARTS HERE. To put it inside a page you already have, copy everything down to "CASE STUDY ENDS HERE". -->
+<article class="bk" id="bulker-case-study">
+
+  <p class="bk-missing">If you can read this line, the design is not loading. Put style.css and script.js in the same folder as this page.</p>
+
+  <!-- START -->
+  <section class="bk-hero" id="start">
+    <div class="bk-hero-pin">
+      <svg class="bk-scene" data-bk="hero" role="img" aria-label="A blue bulker truck stops under a cement silo. The chute hangs above the hatch on top of its tank, and a sign tells the driver what to do."></svg>
+      <div class="bk-hero-copy">
+        <h1>How I fixed bulker loading at&nbsp;a&nbsp;cement&nbsp;plant</h1>
+        <p>The client had four problems: trucks waiting, wrong weights, spilled cement and no live view. I found the cause with the people who do the loading, designed a new workflow, and took it to a system that runs at the plant today.</p>
+      </div>
+      <div class="bk-tags" data-bk="heroTags" aria-hidden="true">
+        <span data-at="1420,-592">Silo</span><span data-at="1296,-384">Chute</span><span data-at="hatch,-312,96">Hatch</span><span data-at="hatch,-104,0">Bulker</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="bk-sec bk-what" id="summary">
+    <div>
+      <h2>The short version</h2>
+      <p class="bk-lead">A bulker is a tanker truck that carries loose cement. It is filled from the top: it parks under the silo, a pipe called the chute comes down onto a round opening called the hatch, and the cement drops in.</p>
+      <p class="bk-lead">It sounds simple. At the plant it was slow, dusty and hard to get right, and I took it from the first client meeting to a working system.</p>
+    </div>
+    <dl class="bk-facts">
+      <div><dt>The problem</dt><dd>Trucks waited, weights were off, cement spilled, and nobody could see a loading live</dd></div>
+      <div><dt>What I did</dt><dd>Managed the client, met everyone involved, did the research, designed the workflow and covered each scenario up to implementation</dd></div>
+      <div><dt>The cause</dt><dd>Everything at the loading point was judged by eye</dd></div>
+      <div><dt>The solution</dt><dd>An eight-step loading where each step waits for a check</dd></div>
+      <div><dt>Where it is now</dt><dd>Running at the plant</dd></div>
+      <div><dt>Left out on purpose</dt><dd>The client's name, the people, documents and real plant numbers, because they are confidential</dd></div>
+    </dl>
+  </section>
+
+  <!-- HOW I WORKED -->
+  <section class="bk-sec bk-process" id="process">
+    <h2>From the first meeting to a running system</h2>
+    <table class="bk-table">
+      <thead><tr><th scope="col">Stage</th><th scope="col">What I did</th><th scope="col">What came out of it</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="#meeting"><b>1</b>First meeting</a></th><td data-label="What I did">Listened to the client explain what goes wrong</td><td data-label="What came out of it">Four problems to solve</td></tr>
+        <tr><th scope="row"><a href="#visit"><b>2</b>At the loading point</a></th><td data-label="What I did">Visited the loading point to see how it is done by hand, and checked the weight slips</td><td data-label="What came out of it">What really happens in one loading</td></tr>
+        <tr><th scope="row"><a href="#people"><b>3</b>One on one</a></th><td data-label="What I did">Met the driver, the operator and the plant head separately</td><td data-label="What came out of it">What each person needs</td></tr>
+        <tr><th scope="row"><a href="#impact"><b>4</b>The real problem</a></th><td data-label="What I did">Followed the effect through the regular workflow, then looked for the cause</td><td data-label="What came out of it">One cause behind all four problems</td></tr>
+        <tr><th scope="row"><a href="#options"><b>5</b>The new workflow</a></th><td data-label="What I did">Did the research and designed the loading step by step</td><td data-label="What came out of it">Eight steps with a check after each one</td></tr>
+        <tr><th scope="row"><a href="#faults"><b>6</b>Every scenario</a></th><td data-label="What I did">Went through what can go wrong at each step</td><td data-label="What came out of it">A safe answer for each one</td></tr>
+        <tr><th scope="row"><a href="#live"><b>7</b>At the plant</a></th><td data-label="What I did">Took the workflow through implementation</td><td data-label="What came out of it">A system that is running today</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- STAGE 1: THE CLIENT MEETING -->
+  <section class="bk-meeting" id="meeting">
+    <div class="bk-sec bk-split-head">
+      <h2><span class="bk-stage-no">Stage 1 of 7</span>The client came with four problems</h2>
+      <div>
+        <p>The first meeting was about one thing: what goes wrong when a bulker is loaded. The client described four problems.</p>
+      </div>
+    </div>
+    <div class="bk-meeting-body">
+      <svg class="bk-meeting-pic" data-bk="meetingPic" role="img" aria-label="A meeting at a table. The client explains, I take notes, and bulkers are waiting outside the window."></svg>
+      <ul class="bk-said">
+        <li><h3>Trucks wait too long</h3><p>One loading takes its time, and the whole queue waits behind it.</p></li>
+        <li><h3>The weight goes over or under</h3><p>The truck leaves with a little more or a little less than the order.</p></li>
+        <li><h3>Cement spills and makes dust</h3><p>It lands on the truck, on the ground and on the people nearby.</p></li>
+        <li><h3>Nobody can see a loading live</h3><p>To know what is happening, somebody has to call or walk there.</p></li>
+      </ul>
+    </div>
+    <div class="bk-sec bk-after"><p class="bk-lead">These sounded like four separate problems. Before suggesting anything, I wanted to see a loading myself.</p></div>
+  </section>
+
+  <!-- STAGE 2: AT THE LOADING POINT -->
+  <section class="bk-problem" id="visit">
+    <div class="bk-sec bk-split-head">
+      <h2><span class="bk-stage-no">Stage 2 of 7</span>I went to see one loading</h2>
+      <p>It starts with parking. The hatch has to stop right under the chute, but it is on top of the tank, behind the driver, who can't see it from the seat. So the truck moves a little and stops. A helper outside shouts “back” or “left”, and the driver tries again.</p>
+    </div>
+    <figure class="bk-byhand">
+      <div class="bk-byhand-stage">
+        <svg class="bk-scene" data-bk="byhand" role="img" aria-label="Loading by hand. The truck has stopped a little away from the chute. A helper shouts directions, an operator lowers the chute, and cement spills beside the hatch."></svg>
+        <div class="bk-tags" data-bk="byhandTags" aria-hidden="true">
+          <span data-at="1046,-150">Operator</span><span data-at="driver,-320">Driver</span><span data-at="2158,-156" data-bk="shout" class="is-shout">Back!</span>
+        </div>
+      </div>
+      <figcaption>One loading by hand. The helper shouts, the driver guesses, and the chute still misses.</figcaption>
+    </figure>
+    <div class="bk-sec bk-problem-more">
+      <p>When the truck looks about right, an operator lowers the chute, opens the valve and watches the weight. Some cement is still falling when the valve closes, so the truck can easily end up a little over or a little under.</p>
+      <p>If the truck is not parked well, the chute doesn't sit on the hatch and cement spills out. And before any of this, somebody has to check on paper that it is the right truck for the right order.</p>
+      <p class="bk-lead">Any one of these is easy to do once. It is much harder to get all of them right on every truck, all day, in the dust and noise.</p>
+    </div>
+    <div class="bk-sec bk-slips">
+      <svg data-bk="slips" viewBox="0 0 560 330" role="img" aria-label="Three example weight slips. Two missed the target of 30 tonnes and one matched it."></svg>
+      <div>
+        <h3>Then I checked the weight slips</h3>
+        <p>A slip has the target weight and the final weight on it. Put side by side, they show how often and how far a loading missed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGE 3: ONE ON ONE -->
+  <section class="bk-people" id="people">
+    <div class="bk-sec bk-split-head">
+      <h2><span class="bk-stage-no">Stage 3 of 7</span>I met each person one on one</h2>
+      <p>I met the driver, the operator and the plant head separately. All three were talking about the same loading, but each of them sees a different part of it.</p>
+    </div>
+    <div class="bk-views">
+      <article>
+        <svg class="bk-view" data-bk="viewDriver" role="img" aria-label="From the driver's seat: the road ahead and two mirrors. The hatch is not visible."></svg>
+        <h3>The driver sees the road</h3>
+        <p>The mirrors show the sides of the tank, not the top. Nobody can say exactly how far off the hatch is, so the person moving the truck gets the least help.</p>
+        <p class="bk-need"><b>What it changed</b>A display that tells the driver which way to move, one instruction at a time.</p>
+      </article>
+        <article>
+          <svg class="bk-view" data-bk="viewOperator" role="img" aria-label="From the operator's place: a control box showing 30.3 tonnes, a chute, and a cloud of dust around the tank."></svg>
+          <h3>The operator sees dust</h3>
+          <p>The chute, the cement and the weight all have to be watched at the same time, next to a moving truck. Most of it is the same work repeated for every bulker.</p>
+          <p class="bk-need"><b>What it changed</b>The system does the repeated work and calls the operator only when a check fails.</p>
+        </article>
+        <article>
+          <svg class="bk-view" data-bk="viewSupervisor" role="img" aria-label="From the plant head's desk: a ringing phone, a paper weight slip, and the silos far away through the window."></svg>
+          <h3>The plant head sees a paper slip</h3>
+          <p>News comes by phone or on paper. If a customer says the weight was short, there isn't much to show.</p>
+          <p class="bk-need"><b>What it changed</b>A live dashboard, and a record of every step.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRY IT -->
+    <section class="bk-sec bk-try" id="try">
+      <div class="bk-try-head">
+        <h2>Try parking it yourself</h2>
+        <p data-bk="tryText">The driver's problem is easier to feel than to explain. You are in the seat now. Hold <b>Drive</b> to move, and stop when you think the hatch is under the chute.</p>
+      </div>
+      <div class="bk-game" data-bk="game">
+        <div class="bk-switch" role="group" aria-label="Choose how to park">
+          <button type="button" data-mode="blind" aria-pressed="true">Without the display</button>
+          <button type="button" data-mode="guided" aria-pressed="false">With the display</button>
+        </div>
+        <div class="bk-game-screen">
+          <svg class="bk-cab" data-bk="cab" role="img" aria-label="The view from the driver's seat"></svg>
+          <div class="bk-reveal" data-bk="reveal" hidden>
+            <svg class="bk-scene" data-bk="revealScene" role="img" aria-label="The truck seen from the side, showing how far the hatch is from the chute"></svg>
+            <span class="bk-gap" data-bk="gap"></span>
+          </div>
+        </div>
+        <div class="bk-pedals" data-bk="pedals">
+          <button type="button" class="bk-btn is-quiet" data-drive="-1">Reverse</button>
+          <button type="button" class="bk-btn" data-drive="1">Drive</button>
+          <button type="button" class="bk-btn is-quiet" data-bk="check">Stop here and check</button>
+        </div>
+        <div class="bk-result" data-bk="result" hidden>
+          <p data-bk="resultText"></p>
+          <button type="button" class="bk-btn" data-bk="again">Try again</button>
+        </div>
+        <p class="bk-hint" data-bk="hint">On a keyboard, hold the up and down arrow keys.</p>
+        <p class="bk-sr" aria-live="polite" data-bk="live"></p>
+      </div>
+    </section>
+
+    <!-- STAGE 4: THE EFFECT ON THE REGULAR WORKFLOW -->
+    <section class="bk-impact" id="impact">
+      <div class="bk-sec bk-split-head">
+        <h2><span class="bk-stage-no">Stage 4 of 7</span>One bad loading slows the whole plant</h2>
+        <p>Loading is one stop on a longer trip. Every bulker goes from the order to the yard, the gate, the loading point, the final weight, the bill and then the customer. When loading goes wrong, the trouble travels both ways. Pick a problem to follow it.</p>
+      </div>
+      <div class="bk-ripple" data-bk="ripple">
+        <div class="bk-ripple-pick" role="group" aria-label="The client's four problems">
+          <button type="button" aria-pressed="true">Trucks wait too long</button>
+          <button type="button" aria-pressed="false">Weight goes over or under</button>
+          <button type="button" aria-pressed="false">Cement spills and dust</button>
+          <button type="button" aria-pressed="false">No live view</button>
+        </div>
+        <div class="bk-route is-trip">
+          <ol data-bk="trip">
+            <li data-stop="order"><b></b><strong>Order</strong><span></span></li>
+            <li data-stop="yard"><b></b><strong>Yard</strong><span></span></li>
+            <li data-stop="gate"><b></b><strong>Gate</strong><span></span></li>
+            <li data-stop="loading"><b></b><strong>Loading</strong><span></span></li>
+            <li data-stop="weight"><b></b><strong>Final weight</strong><span></span></li>
+            <li data-stop="bill"><b></b><strong>Slip and bill</strong><span></span></li>
+            <li data-stop="customer"><b></b><strong>Customer</strong><span></span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="bk-sec bk-queue">
+        <div>
+          <h3>How a few minutes turn into hours</h3>
+          <p>If one loading takes longer than the gap between two trucks, the queue never clears. Move the sliders to see it.</p>
+          <label>A bulker arrives every <b data-bk="qArriveOut">30 min</b><input type="range" min="20" max="60" step="5" value="30" data-bk="qArrive"></label>
+          <label>One loading takes <b data-bk="qLoadOut">40 min</b><input type="range" min="15" max="60" step="5" value="40" data-bk="qLoad"></label>
+          <p class="bk-small">These are example numbers, not plant data.</p>
+        </div>
+        <div class="bk-queue-yard">
+          <p>Loaded in a 10-hour shift: <strong data-bk="qDone"></strong></p><div class="bk-minis" data-bk="qDoneRow" aria-hidden="true"></div>
+          <p>Still waiting at the end: <strong data-bk="qWait"></strong></p><div class="bk-minis" data-bk="qWaitRow" aria-hidden="true"></div>
+          <p class="bk-queue-say" aria-live="polite" data-bk="qSay"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE CAUSE -->
+    <section class="bk-sec bk-cause" id="cause">
+      <h2>Four problems, one cause</h2>
+      <p class="bk-intro">Take each problem, keep asking why, and they all end up in the same place.</p>
+      <div class="bk-whys">
+        <ol><li>Trucks wait too long</li><li>The truck needs several tries to line up</li><li>The driver can't see the hatch</li></ol>
+        <ol><li>The weight goes over or under</li><li>The valve closes too early or too late</li><li>Cement is still falling, and nobody can see how much</li></ol>
+        <ol><li>Cement spills and makes dust</li><li>The chute isn't sitting on the hatch</li><li>The truck stopped in the wrong place and nobody checked</li></ol>
+        <ol><li>Nobody can see a loading live</li><li>Only the people standing there know the status</li><li>Nothing is recorded while it happens</li></ol>
+      </div>
+      <div class="bk-root" data-bk="root"><h3>Everything was judged by eye</h3><svg class="bk-root-led is-wide" aria-hidden="true"></svg><svg class="bk-root-led is-tall" aria-hidden="true"></svg><p>Where the truck stands, whether the chute is sitting properly, when to close the valve, how far the loading has gone. Nothing was measured while it was happening.</p></div>
+      <p class="bk-lead">So there was one problem to solve, not four. If each step could be measured and checked, the loading would be faster, cleaner and closer to the right weight, and everyone could see it.</p>
+    </section>
+
+    <!-- THE PLAN -->
+    <section class="bk-sec bk-plan" id="plan">
+      <div class="bk-split-head">
+        <h2>What had to be true</h2>
+        <p>Each problem becomes one thing that has to be true, and one way to measure it.</p>
+      </div>
+      <table class="bk-table is-four">
+        <thead><tr><th scope="col">Problem</th><th scope="col">What had to be true</th><th scope="col">Where it is in the workflow</th><th scope="col">How to measure it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Trucks wait too long</th><td data-label="What had to be true">The driver can park without trying again and again, and nobody checks paper at the gate</td><td data-label="Where it is in the workflow">Steps 1, 3 and 4</td><td data-label="How to measure it">Minutes from entry to exit</td></tr>
+          <tr><th scope="row">Weight goes over or under</th><td data-label="What had to be true">The valve closes by weight, not by eye</td><td data-label="Where it is in the workflow">Steps 2, 6 and 7</td><td data-label="How to measure it">Gap between target and final weight</td></tr>
+          <tr><th scope="row">Cement spills and dust</th><td data-label="What had to be true">No cement flows until the chute is sitting on the hatch</td><td data-label="Where it is in the workflow">Step 5</td><td data-label="How to measure it">Loadings with a spill</td></tr>
+          <tr><th scope="row">No live view</th><td data-label="What had to be true">Every step is recorded while it happens</td><td data-label="Where it is in the workflow">Dashboard</td><td data-label="How to measure it">Loadings with a complete record</td></tr>
+          <tr><th scope="row">People close to the truck</th><td data-label="What had to be true">A person can stop everything at any time</td><td data-label="Where it is in the workflow">Emergency stop and manual control</td><td data-label="How to measure it">Times an operator had to step in</td></tr>
+        </tbody>
+      </table>
+      <p class="bk-lead">The number I would watch first is bulkers loaded right the first time: no second try, no correction, no spill and no call to the operator.</p>
+    </section>
+
+    <!-- STAGE 5: OPTIONS -->
+    <section class="bk-sec bk-options" id="options">
+      <div class="bk-split-head">
+        <h2><span class="bk-stage-no">Stage 5 of 7</span>Could something simpler work?</h2>
+        <p>Full automation is the biggest answer, so it has to earn its place. Here it is next to three smaller ones, checked against the client's four problems.</p>
+      </div>
+      <table class="bk-table is-options">
+        <thead><tr><th scope="col">Option</th><th scope="col">Waiting</th><th scope="col">Weight</th><th scope="col">Spills</th><th scope="col">Live view</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Paint a stop line on the ground<small>Hatches are in different places on different bulkers</small></th><td data-label="Waiting" class="is-part">Partly</td><td data-label="Weight" class="is-no">No</td><td data-label="Spills" class="is-part">Partly</td><td data-label="Live view" class="is-no">No</td></tr>
+          <tr><th scope="row">More helpers and better training<small>It still depends on somebody judging by eye</small></th><td data-label="Waiting" class="is-part">Partly</td><td data-label="Weight" class="is-part">Partly</td><td data-label="Spills" class="is-part">Partly</td><td data-label="Live view" class="is-no">No</td></tr>
+          <tr><th scope="row">Only stop the valve at the target weight<small>The truck is still parked by guesswork</small></th><td data-label="Waiting" class="is-no">No</td><td data-label="Weight" class="is-yes">Yes</td><td data-label="Spills" class="is-no">No</td><td data-label="Live view" class="is-part">Partly</td></tr>
+          <tr class="is-chosen"><th scope="row">Automate the loading, with a check after each step<small>What I chose</small></th><td data-label="Waiting" class="is-yes">Yes</td><td data-label="Weight" class="is-yes">Yes</td><td data-label="Spills" class="is-yes">Yes</td><td data-label="Live view" class="is-yes">Yes</td></tr>
+        </tbody>
+      </table>
+      <p>The price is more equipment, and more things that can fail. That is why every step has a check, and why I planned what happens when a check fails.</p>
+    </section>
+
+    <!-- THE EIGHT STEPS -->
+    <section class="bk-steps-part" id="steps">
+      <div class="bk-sec bk-steps-head">
+        <h2>The workflow I designed</h2>
+        <p>I divided the loading into eight small steps and gave each one a check. The next step can't start until that check passes. The chute can't come down on a truck that is still moving, and cement can't flow until the chute is sitting on the hatch.</p>
+      </div>
+      <div class="bk-route">
+        <ol>
+          <li><a href="#step-1"><b>1</b><strong>Check the truck</strong><span>Tag matches the order</span></a></li>
+          <li><a href="#step-2"><b>2</b><strong>Weigh it empty</strong><span>Reading is steady</span></a></li>
+          <li><a href="#step-3"><b>3</b><strong>Guide the driver</strong><span>Hatch is at the centre</span></a></li>
+          <li><a href="#step-4"><b>4</b><strong>Lock the position</strong><span>Truck is standing still</span></a></li>
+          <li><a href="#step-5"><b>5</b><strong>Chute down</strong><span>Hatch is covered</span></a></li>
+          <li><a href="#step-6"><b>6</b><strong>Load</strong><span>Weight keeps going up</span></a></li>
+          <li><a href="#step-7"><b>7</b><strong>Stop at the target</strong><span>Final weight is right</span></a></li>
+          <li><a href="#step-8"><b>8</b><strong>Chute up and go</strong><span>Chute is fully up</span></a></li>
+        </ol>
+        <p>If a check fails, the loading stops there and the operator is called. Pick a step to jump to it, keep scrolling to load one bulker, or <a href="#dashboard">skip to the dashboard</a>.</p>
+      </div>
+
+      <div class="bk-story" data-bk="story">
+        <div class="bk-stage">
+          <svg class="bk-scene" data-bk="storyScene" role="img" aria-label="The loading point. The picture follows the step you are reading."></svg>
+          <figure class="bk-above" data-bk="above"><svg viewBox="0 0 220 290" aria-hidden="true"></svg><figcaption>Seen from above</figcaption></figure>
+          <svg class="bk-mini-board" data-bk="miniBoard" viewBox="-1.500 -1.500 51 35" aria-hidden="true"></svg>
+        </div>
+
+        <ol class="bk-steps">
+          <li class="bk-step" id="step-1"><article class="bk-card">
+            <h3><span>1</span> Check the bulker at the entry</h3>
+            <p>Every bulker has an RFID tag on its windshield, the same idea as a FASTag at a toll gate. The reader picks it up and finds the order: which cement this truck has come for, and how much. The driver doesn't have to get down or show any paper.</p>
+            <p class="bk-check"><i></i><span>The tag matches the order</span></p>
+          </article></li>
+          <li class="bk-step" id="step-2"><article class="bk-card">
+            <h3><span>2</span> Weigh it empty</h3>
+            <p>The loading point stands on a weighbridge, a large scale that holds the whole truck. The system saves the empty weight first. Later it subtracts this from the live weight, and that is how it knows how much cement is inside.</p>
+            <p class="bk-check"><i></i><span>The whole truck is on the scale and the reading is steady</span></p>
+          </article></li>
+          <li class="bk-step" id="step-3"><article class="bk-card">
+            <h3><span>3</span> Help the driver park</h3>
+            <p>Sensors above the truck find the hatch and measure how far it is from the chute. The display gives one instruction at a time: left, right, forward, backward or stop.</p>
+            <p>A truck can't slide sideways, so for left the driver backs up a little and comes in again. The arrow keeps changing as the truck moves.</p>
+            <p class="bk-check"><i></i><span>The hatch is at the centre of the chute</span></p>
+          </article></li>
+          <li class="bk-step" id="step-4"><article class="bk-card">
+            <h3><span>4</span> Lock the position</h3>
+            <p>The display changes to HOLD. The driver pulls the handbrake and switches off the engine, and the system locks the position. It keeps checking until the loading is over. If the truck moves, the cement stops and the chute goes back up.</p>
+            <p class="bk-check"><i></i><span>The truck is standing still</span></p>
+          </article></li>
+          <li class="bk-step" id="step-5"><article class="bk-card">
+            <h3><span>5</span> Bring the chute down</h3>
+            <p>The chute comes down and covers the hatch fully. As cement goes in, it pushes dusty air out of the tank, so a dust collector pulls that air in for as long as the loading runs.</p>
+            <p class="bk-check"><i></i><span>The chute is sitting on the hatch and the dust collector is on</span></p>
+          </article></li>
+          <li class="bk-step" id="step-6"><article class="bk-card">
+            <h3><span>6</span> Load and show the live weight</h3>
+            <p>The valve opens and the cement starts to flow. The plant head can see how much has gone in and how much is left. If the valve is open but the weight isn't going up, the cement is stuck or the silo is empty.</p>
+            <p class="bk-check"><i></i><span>The weight keeps going up</span></p>
+          </article></li>
+          <li class="bk-step" id="step-7"><article class="bk-card">
+            <h3><span>7</span> Stop at the right weight</h3>
+            <p>Some cement is still falling after the valve closes. So the system slows the flow near the end and closes the valve a little early. The cement still in the air makes up the rest, and the final weight is saved with the truck and the order.</p>
+            <p class="bk-check"><i></i><span>The final weight is right</span></p>
+          </article></li>
+          <li class="bk-step" id="step-8"><article class="bk-card">
+            <h3><span>8</span> Lift the chute and let the truck go</h3>
+            <p>The system waits until the chute is all the way up. A truck that pulled out early would drag the chute with it. Then the signal turns green, the driver leaves, and the loading point is free for the next bulker.</p>
+            <p class="bk-check"><i></i><span>The chute is fully up</span></p>
+          </article></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="bk-room">
+      <!-- DASHBOARD: your screenshots go here. See the top of script.js -->
+      <section class="bk-sec bk-dash" id="dashboard">
+        <div class="bk-dash-head">
+          <h2>What the plant head sees</h2>
+          <p>One screen shows which step the truck is on, the empty weight, the live weight, the target and any alarm. Nobody has to walk to the loading point or make a call. After the truck leaves, the record stays, with the time of every step.</p>
+        </div>
+        <div data-bk="gallery"></div>
+      </section>
+
+      <!-- VIDEO: your video goes here. See the top of script.js -->
+      <section class="bk-sec bk-video" id="video">
+        <h2>See the whole loading</h2>
+        <div data-bk="video"></div>
+      </section>
+    </div>
+
+    <!-- DECISIONS -->
+    <section class="bk-sec bk-details" id="decisions">
+      <div class="bk-split-head">
+        <h2>Decisions I&nbsp;had to&nbsp;make</h2>
+        <p>Each of these made the system better in one way and harder in another.</p>
+      </div>
+      <div class="bk-detail-grid">
+        <article><svg data-bk="d1" viewBox="0 0 420 220" role="img" aria-label="Three tanks with hatches in different places"></svg><h3>Sensors instead of a painted line</h3><p>Hatches are not in the same place on every bulker, so a line on the ground would help one truck and mislead the next. The sensors find the hatch each time.</p><p class="bk-cost"><b>What it costs</b>Sensors have to be kept clean in a dusty place.</p></article>
+        <article><svg data-bk="d2" viewBox="0 0 420 220" role="img" aria-label="A chute pressing on a truck makes the scale read 30.3 instead of 30.0 tonnes"></svg><h3>A chute that hangs from its own frame</h3><p>The truck is standing on a scale, so any push from above would change the weight. The chute touches the hatch but never leans on it.</p><p class="bk-cost"><b>What it costs</b>The loading point needs a stronger frame.</p></article>
+        <article><svg data-bk="d3" viewBox="0 0 420 220" role="img" aria-label="An RFID reader with a short range that covers only the first truck"></svg><h3>A reader with a short range</h3><p>A long range would also pick up the truck waiting behind. A short range reads only the one at the barrier.</p><p class="bk-cost"><b>What it costs</b>Every truck has to stop at the barrier for the check.</p></article>
+        <article><svg data-bk="d4" viewBox="0 0 420 220" role="img" aria-label="An emergency stop button wired straight to the machines"></svg><h3>A stop button that skips the software</h3><p>The emergency stop is wired straight to the machines, so it works even if the software is stuck. An operator can also take over by hand, and the system notes who did it and why.</p><p class="bk-cost"><b>What it costs</b>More wiring, and it has to be tested separately.</p></article>
+      </div>
+    </section>
+
+    <!-- STAGE 6: EVERY SCENARIO -->
+    <section class="bk-sec bk-faults" id="faults">
+      <div class="bk-split-head">
+        <h2><span class="bk-stage-no">Stage 6 of 7</span>What if something goes wrong?</h2>
+        <p>I went through each step and asked what can go wrong there, then decided what the system should do. It stops at that step and tells the operator. Pick a problem to see it.</p>
+      </div>
+      <div class="bk-faults-body" data-bk="faults">
+        <div class="bk-fault-list" role="group" aria-label="Problems"></div>
+        <div class="bk-fault-stage"><svg class="bk-scene" data-bk="faultScene" role="img" aria-label="The loading point reacting to the problem you picked"></svg></div>
+        <div class="bk-fault-text" aria-live="polite">
+          <p data-bk="faultStep">Stops at step 1</p><h3 data-bk="faultTitle">The barrier stays closed</h3><p data-bk="faultText">The tag doesn't match any order, so the truck can't enter. The operator gets a message.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NETWORK -->
+    <div class="bk-room">
+      <section class="bk-sec bk-net" id="network">
+        <div class="bk-net-head">
+          <h2>What if the network goes down?</h2>
+          <p>The dashboard only shows the loading. The part that runs it is a PLC, a small industrial computer at the loading point. The reader, barrier, weighbridge, sensors, display, chute and valve all talk to the PLC. It means looking after two systems, but a loading never depends on the network.</p>
+        </div>
+        <div class="bk-net-demo" data-bk="net">
+          <div class="bk-net-yard"><svg class="bk-scene" data-bk="netScene" role="img" aria-label="A bulker being loaded"></svg><p>Loading point, run by the PLC</p></div>
+          <div class="bk-cable"><svg viewBox="0 0 200 120" aria-hidden="true"><path class="bk-cable-a" d="M0 60H76"/><path class="bk-cable-b" d="M124 60H200"/><g class="bk-plug-a"><rect x="66" y="42" width="30" height="36" rx="5"/><path d="M96 52h12M96 68h12"/></g><g class="bk-plug-b"><rect x="106" y="38" width="34" height="44" rx="6"/></g></svg>
+            <button type="button" class="bk-btn is-lamp" data-bk="pull" aria-pressed="false">Pull the cable</button></div>
+          <div class="bk-net-tv" data-bk="tv"><div class="bk-tv"><p data-bk="tvState">Loading</p><strong data-bk="tvNet">0.0 t</strong><small data-bk="tvNote">of 30.0 t</small></div><p>Dashboard, in the control room</p></div>
+        </div>
+        <p class="bk-net-line" aria-live="polite" data-bk="netLine">The cable is in. The dashboard follows the loading live.</p>
+      </section>
+    </div>
+
+    <!-- STAGE 7: AT THE PLANT -->
+    <section class="bk-sec bk-live" id="live">
+      <div class="bk-split-head">
+        <h2><span class="bk-stage-no">Stage 7 of 7</span>Daily work, before and now</h2>
+        <div>
+          <p>The system runs at the plant today. This is what changed for the people who work there.</p>
+        </div>
+      </div>
+      <table class="bk-table is-four">
+        <thead><tr><th scope="col">Work</th><th scope="col">Before</th><th scope="col">Now</th><th scope="col">Who feels it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Checking the truck</th><td data-label="Before">Somebody checks the order on paper</td><td data-label="Now" class="is-now">The tag is read at the barrier</td><td data-label="Who feels it">Driver, operator</td></tr>
+          <tr><th scope="row">Parking</th><td data-label="Before">A helper shouts and the driver tries again</td><td data-label="Now" class="is-now">The display shows one arrow at a time</td><td data-label="Who feels it">Driver</td></tr>
+          <tr><th scope="row">Lowering the chute</th><td data-label="Before">By hand, standing in the dust</td><td data-label="Now" class="is-now">By the system, after the truck is locked in place</td><td data-label="Who feels it">Operator</td></tr>
+          <tr><th scope="row">Stopping the cement</th><td data-label="Before">The operator watches the weight and closes the valve</td><td data-label="Now" class="is-now">The valve closes on its own at the target weight</td><td data-label="Who feels it">Operator, customer</td></tr>
+          <tr><th scope="row">Following a loading</th><td data-label="Before">A phone call or a walk to the loading point</td><td data-label="Now" class="is-now">Live on the dashboard</td><td data-label="Who feels it">Plant head</td></tr>
+          <tr><th scope="row">Keeping a record</th><td data-label="Before">A paper slip</td><td data-label="Now" class="is-now">Every step saved with its time</td><td data-label="Who feels it">Plant head, customer</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- RESULTS. These are example numbers, because the real ones are confidential. Keep the word "example" for as long as they are not real. -->
+  <section class="bk-sec bk-results" id="results">
+    <h2>The result, in example numbers</h2>
+    <p>The real plant numbers are confidential, so I can't show them. These are example numbers, not plant data. They show what to measure and what a better loading looks like.</p>
+    <div class="bk-result-rows">
+      <div><h3>Time from entry to exit</h3><p class="is-before"><b>Before</b><strong>40 min</strong></p><p class="is-after"><b>With the system</b><strong>25 min</strong></p></div>
+      <div><h3>Gap between target and final weight</h3><p class="is-before"><b>Before</b><strong>350 kg</strong></p><p class="is-after"><b>With the system</b><strong>50 kg</strong></p></div>
+      <div><h3>Loadings with a spill</h3><p class="is-before"><b>Before</b><strong>6 of 30</strong></p><p class="is-after"><b>With the system</b><strong>1 of 30</strong></p></div>
+      <div><h3>Loadings with a complete record</h3><p class="is-before"><b>Before</b><strong>0 of 30</strong></p><p class="is-after"><b>With the system</b><strong>30 of 30</strong></p></div>
+      <div><h3>Times an operator had to step in</h3><p class="is-before"><b>Before</b><strong>30 of 30</strong></p><p class="is-after"><b>With the system</b><strong>3 of 30</strong></p></div>
+    </div>
+    <p>In this example a bulker arrives every 30 minutes. At 40 minutes per loading, the queue keeps growing. At 25 minutes, there is no queue.</p>
+  </section>
+
+  <!-- WHAT I LEARNED -->
+  <section class="bk-sec bk-learned" id="learned">
+    <h2>What I learned</h2>
+    <ul>
+      <li>Ask why before building anything. The client brought four problems, and they all had the same cause.</li>
+      <li>Go and stand where the work happens. No report will tell you that the driver can't see the hatch.</li>
+      <li>Plan what happens when a step fails. Without that, an operator can't rely on the system.</li>
+    </ul>
+  </section>
+
+</article>
+<!-- CASE STUDY ENDS HERE -->
+
+</main>
+
+<script>
+/* ==================================================================
+   BULKER LOADING CASE STUDY
+
+   PART 1 IS YOURS: your dashboard screens and your video.
+   All the other text is in index.html.
+
+   Before you add a screen or the video, hide the client's name and
+   logo, truck numbers, faces and order details.
+
+   When you open the page on your own computer, dashed boxes show
+   what is still missing. Visitors to your live website never see
+   them. To see them there yourself, add ?owner to the end of the
+   page address.
+   ================================================================== */
+
+const CASE_STUDY = {
+
+  // YOUR DASHBOARD DESIGN
+  // Save your screenshots in the "media" folder with these names, or change the names here.
+  // Add or remove lines as you need. "text" is a short note under the picture.
+  dashboard: [
+    { image: 'media/dashboard-1.png', title: 'Live loading',  text: '' },
+    { image: 'media/dashboard-2.png', title: 'Truck details', text: '' },
+    { image: 'media/dashboard-3.png', title: 'Alarms',        text: '' },
+    { image: 'media/dashboard-4.png', title: 'Past loadings', text: '' }
+  ],
+
+  // YOUR VIDEO
+  // Either save it as media/demo.mp4, or paste a YouTube or Vimeo link in "link".
+  video: { file: 'media/demo.mp4', link: '', cover: 'media/demo-cover.jpg', text: '' }
+};
+
+/* ==================================================================
+   PART 2 RUNS THE PAGE. You don't need to change anything below.
+   ================================================================== */
+(() => {
+'use strict';
+
+const root = document.getElementById('bulker-case-study');
+if (!root) return;
+const $ = name => root.querySelector(`[data-bk="${name}"]`);
+const make = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
+const safe = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isWide = () => innerWidth >= 900;
+
+/* ------------------------------------------------------------------
+   The LED sign: every letter and arrow is drawn dot by dot
+------------------------------------------------------------------- */
+const FONT = {
+  A:[14,17,17,31,17,17,17],B:[30,17,17,30,17,17,30],C:[14,17,16,16,16,17,14],D:[30,17,17,17,17,17,30],
+  E:[31,16,16,30,16,16,31],F:[31,16,16,30,16,16,16],G:[14,17,16,23,17,17,15],H:[17,17,17,31,17,17,17],
+  I:[14,4,4,4,4,4,14],J:[7,2,2,2,2,18,12],K:[17,18,20,24,20,18,17],L:[16,16,16,16,16,16,31],
+  M:[17,27,21,21,17,17,17],N:[17,17,25,21,19,17,17],O:[14,17,17,17,17,17,14],P:[30,17,17,30,16,16,16],
+  Q:[14,17,17,17,21,18,13],R:[30,17,17,30,20,18,17],S:[15,16,16,14,1,1,30],T:[31,4,4,4,4,4,4],
+  U:[17,17,17,17,17,17,14],V:[17,17,17,17,17,10,4],W:[17,17,17,21,21,21,10],X:[17,17,10,4,10,17,17],
+  Y:[17,17,17,10,4,4,4],Z:[31,1,2,4,8,16,31],
+  0:[14,17,19,21,25,17,14],1:[4,12,4,4,4,4,14],2:[14,17,1,2,4,8,31],3:[31,2,4,2,1,17,14],
+  4:[2,6,10,18,31,2,2],5:[31,16,30,1,1,17,14],6:[6,8,16,30,17,17,14],7:[31,1,2,4,8,8,8],
+  8:[14,17,17,14,17,17,14],9:[14,17,17,15,1,2,12],
+  '-':[0,0,0,31,0,0,0],'?':[14,17,1,2,4,0,4],'!':[4,4,4,4,4,0,4]
+};
+/* narrow characters and small arrows: [width, rows] */
+const NARROW = {
+  ' ':[3,[0,0,0,0,0,0,0]], '.':[2,[0,0,0,0,0,3,3]], ':':[2,[0,3,3,0,3,3,0]],
+  '\u2193':[7,[8,8,8,73,42,28,8]], '\u2191':[7,[8,28,42,73,8,8,8]]
+};
+function textDots(str) {
+  const out = []; let x = 0;
+  for (const ch of String(str).toUpperCase()) {
+    const n = NARROW[ch], w = n ? n[0] : 5, rows = n ? n[1] : (FONT[ch] || FONT['-']);
+    rows.forEach((bits, y) => { for (let c = 0; c < w; c++) if (bits >> (w - 1 - c) & 1) out.push([x + c, y]); });
+    x += w + 1;
+  }
+  return { dots: out, width: Math.max(0, x - 1) };
+}
+const ICONS = (() => {
+  const S = 17, C = 8, up = [], stop = [], lock = [], bars = [], call = [];
+  for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+    const d = Math.abs(x - C);
+    if (y <= C ? d <= y : d <= 2) up.push([x, y]);
+    if (d + Math.abs(y - C) <= 11) stop.push([x, y]);
+    if (y >= 7 && y <= 16 && d <= 6 && !(d <= 1 && y >= 10 && y <= 13)) lock.push([x, y]);
+    if (y < 7 && ((d === 4 || d === 3) && y >= 2 || (d <= 3 && y <= 1 && !(d === 3 && y === 0)))) lock.push([x, y]);
+    if ((x >= 2 && x <= 6 || x >= 10 && x <= 14) && y >= 1 && y <= 15) bars.push([x, y]);
+    if (d <= 1 && (y <= 10 || y >= 14)) call.push([x, y]);
+  }
+  const turn = a => a.map(([x, y]) => [y, S - 1 - x]);          /* quarter turn to the left */
+  return { up, left: turn(up), down: turn(turn(up)), right: turn(turn(turn(up))), stop, lock, bars, call };
+})();
+const dotPath = list => list.map(([x, y]) => `M${x + .5} ${y + .5}h.001`).join('');
+let ledCount = 0;
+function ledMarkup(cols, rows, name) {
+  const id = 'bk-dots-' + (++ledCount);
+  return `<defs><pattern id="${id}" width="1" height="1" patternUnits="userSpaceOnUse"><circle cx=".5" cy=".5" r=".36" fill="#ffb21a"/></pattern></defs><rect width="${cols}" height="${rows}" fill="url(#${id})" opacity=".1"/><path class="bk-led-on" data-n="${name}" d=""/>`;
+}
+function boardDots(icon, word, cols = 48) {
+  const list = [];
+  if (icon) ICONS[icon].forEach(([x, y]) => list.push([x + Math.round((cols - 17) / 2), y + 2]));
+  if (word) { const t = textDots(word), o = Math.round((cols - t.width) / 2); t.dots.forEach(([x, y]) => list.push([x + o, y + 22])); }
+  return dotPath(list);
+}
+function lineDots(str, cols, rows, align = 'center') {
+  const t = textDots(str), oy = Math.round((rows - 7) / 2);
+  const ox = align === 'left' ? 1 : align === 'right' ? cols - t.width - 1 : Math.round((cols - t.width) / 2);
+  return dotPath(t.dots.map(([x, y]) => [x + ox, y + oy]).filter(([x, y]) => x >= 0 && x < cols && y >= 0 && y < rows));
+}
+
+/* ------------------------------------------------------------------
+   Small maths helpers
+------------------------------------------------------------------- */
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const mix = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+function track(t, keys) {                       /* value at time t from [time, value] pairs */
+  if (t <= keys[0][0]) return keys[0][1];
+  for (let i = 1; i < keys.length; i++)
+    if (t <= keys[i][0]) return mix(keys[i - 1][1], keys[i][1], ease(seg(t, keys[i - 1][0], keys[i][0])));
+  return keys[keys.length - 1][1];
+}
+
+/* ------------------------------------------------------------------
+   The loading point. Ground is y = 0, up is negative.
+------------------------------------------------------------------- */
+const CHUTE_X = 1420;        /* centre of the chute */
+const HATCH = 255;           /* hatch position on the tank, from the rear */
+const TRUCK = 706;           /* truck length */
+const TANK = 'M44-262H466C490-262 502-226 502-190C502-158 494-126 474-120L322-66Q300-58 280-58H232Q212-58 190-66L40-112C22-118 12-150 12-188C12-226 22-262 44-262Z';
+
+function wheel(x) {
+  return `<g transform="translate(${x} -37)"><g data-n="wheel"><circle r="37" fill="#1b272e"/><circle r="29" fill="none" stroke="#33434c" stroke-width="3"/><circle r="20" fill="#a9b5b9"/><circle r="20" fill="none" stroke="#7e8d94" stroke-width="2"/>${[0, 60, 120, 180, 240, 300].map(a => `<circle cx="0" cy="-13" r="2.6" fill="#5c6d76" transform="rotate(${a})"/>`).join('')}<circle r="6.5" fill="#5c6d76"/></g></g>`;
+}
+function person(x, y, o = {}) {
+  const vest = o.vest || '#e3d44a', hat = o.hat || '#f0b429', arm = o.arm === undefined ? 60 : o.arm, flip = o.flip ? -1 : 1;
+  return `<g transform="translate(${x} ${y}) scale(${flip * (o.s || 1)} ${o.s || 1})">
+    <path d="M-11-46L-12-4M8-46L10-4" stroke="#2f4552" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M-19 0h16M4 0h17" stroke="#18252d" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-17-86Q-17-94-8-94H7Q16-94 16-86L15-42H-16Z" fill="${vest}"/>
+    <path d="M-16-62H15.5" stroke="#f7f8f4" stroke-width="5"/>
+    <path d="M-9-88L-14-60L-6-44" stroke="#3f5a69" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g transform="translate(9 -86) rotate(${arm})"><path d="M0 0H34" stroke="#3f5a69" stroke-width="9" stroke-linecap="round"/><circle cx="39" cy="0" r="5.5" fill="#8a5a3c"/></g>
+    <rect x="-4" y="-102" width="9" height="10" fill="#7a4e33"/><circle cx="1" cy="-110" r="11.5" fill="#8a5a3c"/>
+    ${o.mask ? '<path d="M3-112H13Q14-102 6-100Q0-101 0-107Z" fill="#dfe5e6"/>' : ''}
+    <path d="M-13-113Q-12-128 1-128Q14-128 15-114L20-112Q20-110 17-110H-13Z" fill="${hat}"/></g>`;
+}
+
+function sceneMarkup(id, before) {
+  const plant = `
+    <g fill="#bfc8c6">
+      <path d="M-1180 0V-520H-1040V0ZM-1140-520V-590H-1080V-520ZM-1230 0L-1222-700H-1196L-1188 0Z"/>
+      <path d="M-1040-168L-540-128V-82L-1040-122ZM-960-130h26V0h-26ZM-790-116h26V0h-26ZM-620-104h26V0h-26Z"/>
+      <path d="M-520 0V-70Q-500-210-390-210T-260-70V0Z"/>
+      <path d="M-300-190L10-372V-340L-300-158Z"/>
+      <path d="M0 0V-392H150V0Z"/>
+      <path d="M210 0V-300Q210-318 228-318H292Q310-318 310-300V0ZM322 0V-300Q322-318 340-318H404Q422-318 422-300V0ZM434 0V-300Q434-318 452-318H516Q534-318 534-300V0Z"/>
+      <path d="M640 0V-120H980V0ZM700-120L760-170H920L980-120Z"/>
+      <path d="M1120 0V-560H1270V0ZM1160-560V-640H1230V-560ZM1330 0L1338-760H1366L1374 0Z"/>
+      <path d="M1374-180L1850-136V-92L1374-134ZM1450-140h26V0h-26ZM1640-122h26V0h-26Z"/>
+      <path d="M1880 0V-80Q1900-220 2010-220T2140-80V0Z"/>
+    </g>
+    <g fill="#cdd4d2"><path d="M-1160-480h100v30h-100ZM-1160-400h100v30h-100ZM-1160-320h100v30h-100ZM-1160-240h100v30h-100ZM1142-520h106v32h-106ZM1142-436h106v32h-106ZM1142-352h106v32h-106ZM1142-268h106v32h-106Z"/><path d="M20-352h110v24H20ZM20-300h110v24H20ZM20-248h110v24H20Z"/></g>
+    <g fill="#a9b8ad"><circle cx="590" cy="-34" r="44"/><circle cx="640" cy="-22" r="34"/><circle cx="548" cy="-18" r="30"/><circle cx="-1290" cy="-30" r="46"/><circle cx="-1340" cy="-16" r="32"/><circle cx="1060" cy="-26" r="40"/><circle cx="1020" cy="-12" r="26"/><circle cx="2210" cy="-32" r="46"/><circle cx="2260" cy="-16" r="32"/></g>`;
+
+  const silo = `
+    <g>
+      <rect x="1180" y="-512" width="34" height="500" fill="#8b9aa1"/><rect x="1203" y="-512" width="11" height="500" fill="#74858d"/>
+      <rect x="1626" y="-512" width="34" height="500" fill="#8b9aa1"/><rect x="1649" y="-512" width="11" height="500" fill="#74858d"/>
+      <rect x="1170" y="-22" width="54" height="12" fill="#74858d"/><rect x="1616" y="-22" width="54" height="12" fill="#74858d"/>
+    </g>
+    <g>
+      <rect x="1196" y="-1500" width="448" height="966" fill="#eceeea"/>
+      <rect x="1500" y="-1500" width="144" height="966" fill="#d2d8d5"/><rect x="1590" y="-1500" width="54" height="966" fill="#c0c8c5"/>
+      <g stroke="#cfd5d2" stroke-width="3" fill="none"><path d="M1196-690H1644M1196-846H1644M1196-1002H1644M1196-1158H1644M1196-1314H1644"/></g>
+      <text class="bk-paint" x="1232" y="-720" font-size="118" fill="#7d8e96">CEMENT</text>
+      <path d="M1206-512H1634L1474-430H1366Z" fill="#a9b5b9"/><path d="M1520-512H1634L1474-430H1438Z" fill="#8fa0a7"/>
+      <rect x="1168" y="-540" width="504" height="30" fill="#5f737d"/><rect x="1168" y="-518" width="504" height="8" fill="#4b5e68"/>
+    </g>`;
+
+  const ground = `
+    <rect x="-4000" y="-32" width="9000" height="20" fill="#c3cac7"/>
+    <rect x="-4000" y="-14" width="9000" height="88" fill="#3c4a52"/>
+    <path d="M-4000 58H5000" stroke="#8e9ba0" stroke-width="4" stroke-dasharray="70 60" fill="none"/>
+    <rect x="-4000" y="72" width="9000" height="14" fill="#d9dedb"/>
+    <rect x="-4000" y="84" width="9000" height="3000" fill="#b9c1be"/>`;
+
+  const deck = before ? '' : `
+    <g data-n="deck"><path d="M1098-15H1944L1922 68H1076Z" fill="#6f828b"/><path d="M1098-15H1944L1942-7H1096Z" fill="#92a2a9"/>
+    <path d="M1216-15L1194 68M1337-15L1315 68M1458-15L1436 68M1579-15L1557 68M1700-15L1678 68M1821-15L1799 68" stroke="#5a6d76" stroke-width="3"/>
+    <path d="M1098-15h26L1102 68h-26ZM1918-15h26L1922 68h-26Z" fill="url(#hz-${id})"/></g>`;
+
+  const farGear = before ? '' : `
+    <g data-n="reader"><rect x="1000" y="-338" width="11" height="324" fill="#5f737d"/><path d="M1006-332H972" stroke="#5f737d" stroke-width="9"/>
+      <g transform="translate(966 -322) rotate(16)"><rect x="-13" y="-6" width="22" height="66" rx="4" fill="#18252d"/><rect x="-16" y="-1" width="5" height="56" rx="2" fill="#eceeea"/><circle data-n="readerLamp" cx="-1" cy="-13" r="5" fill="#6b7f89"/></g>
+      <g data-n="waves" class="bk-waves" fill="none" stroke="#ffb21a" stroke-width="5" stroke-linecap="round" opacity="0"><path d="M930-306Q914-280 922-250"/><path d="M906-316Q882-280 894-238"/><path d="M882-326Q850-280 866-226"/></g></g>
+    <g><rect x="912" y="-120" width="34" height="108" rx="3" fill="#d3301f"/><rect x="912" y="-86" width="34" height="20" fill="#f4f5f2"/><rect x="906" y="-18" width="46" height="8" fill="#8f2015"/></g>
+    <g><rect x="2042" y="-262" width="16" height="250" fill="#5f737d"/><rect x="2024" y="-20" width="52" height="10" fill="#4b5e68"/>
+      <rect x="1930" y="-434" width="240" height="172" rx="7" fill="#18252d"/><rect x="1922" y="-442" width="256" height="12" rx="3" fill="#2c3d47"/>
+      <g transform="translate(1935 -427) scale(4.8)">${ledMarkup(48, 32, 'board')}</g></g>
+ <g data-n="plc"><rect x="1956" y="-150" width="66" height="136" rx="4" fill="#a9b5b9"/><rect x="1963" y="-142" width="52" height="96" rx="2" fill="#c3cbc8"/><circle cx="1973" cy="-130" r="4.500" fill="#3ddc84"/><path d="M1983-130H2006M1970-110H2008M1970-98H2008M1970-86H1996" stroke="#6b7f89" stroke-width="4"/></g>
+    <g><rect x="2252" y="-216" width="11" height="204" fill="#5f737d"/><rect x="2234" y="-306" width="47" height="96" rx="9" fill="#18252d"/><circle data-n="lampStop" cx="2257.500" cy="-281" r="15" fill="#3a2a2a"/><circle data-n="lampGo" cx="2257.500" cy="-236" r="15" fill="#22352c"/></g>
+    <g><path d="M1660-414H1700" stroke="#5f737d" stroke-width="9"/><rect x="1696" y="-440" width="184" height="54" rx="5" fill="#18252d"/><g transform="translate(1700 -435) scale(4.4)">${ledMarkup(40, 10, 'scale')}</g></g>
+    <g><path d="M1626-446H1560" stroke="#5f737d" stroke-width="9"/><path d="M1536-458h42v26h-42Z" fill="#18252d"/><circle cx="1547" cy="-433" r="7" fill="#0d1519" stroke="#ffb21a" stroke-width="3"/></g>
+    <g data-n="collector"><path d="M1180-452H1090V-440H1180Z" fill="#5f737d"/><rect x="1086" y="-548" width="86" height="96" rx="4" fill="#a9b5b9"/><rect x="1146" y="-548" width="26" height="96" fill="#8fa0a7"/>
+      <circle cx="1128" cy="-506" r="27" fill="#18252d"/><g transform="translate(1128 -506)"><g data-n="fan"><path d="M0 0Q6-20 0-23Q-14-20 0 0ZM0 0Q20 6 23 0Q20-14 0 0ZM0 0Q-6 20 0 23Q14 20 0 0ZM0 0Q-20-6-23 0Q-20 14 0 0Z" fill="#d9dedb"/></g></g>
+      <path d="M1172-474H1366" stroke="#8fa0a7" stroke-width="17"/><path d="M1366-474V-420H1392" stroke="#8fa0a7" stroke-width="17" fill="none" stroke-linejoin="round"/>
+      <path data-n="suction" class="bk-suction" d="M1390-420H1366V-474H1172" stroke="#e8ebe8" stroke-width="5" fill="none" stroke-dasharray="10 14" opacity="0"/></g>`;
+
+  const truck = `
+    <g data-n="truck">
+      <ellipse cx="350" cy="4" rx="366" ry="13" fill="#18252d" opacity=".28"/>
+      <rect x="430" y="-92" width="264" height="17" fill="#26343c"/><rect x="24" y="-88" width="196" height="13" fill="#26343c"/>
+      <path d="M428-112L500-126V-90H428Z" fill="#33434c"/><rect x="396" y="-104" width="12" height="82" fill="#6b7f89"/><rect x="388" y="-24" width="28" height="7" fill="#6b7f89"/>
+      <path d="M214-46H380M214-30H380" stroke="#8fa0a7" stroke-width="5"/><path d="M226-58V-28M366-84V-28" stroke="#6b7f89" stroke-width="6"/>
+      <g data-n="body">
+        <g stroke="#7d8e96" stroke-width="3.500" fill="none"><path d="M66-266V-292H206V-266M101-292V-266M136-292V-266M171-292V-266M306-266V-292H446V-266M341-292V-266M376-292V-266M411-292V-266"/></g>
+        <path d="${TANK}" fill="#f3f5f2"/>
+        <g clip-path="url(#tank-${id})"><path d="M0-150Q250-112 520-160V0H0Z" fill="#dbe0dd"/><path d="M0-104Q250-70 520-116V0H0Z" fill="#c3cbc8"/><path d="M30-250H480" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+        <path d="M118-262V-90M392-262V-92" stroke="#c3cbc8" stroke-width="4"/>
+        <text data-n="paint" class="bk-paint" x="136" y="-164" font-size="58" fill="#6b7f89">BULK CEMENT</text>
+        <g data-n="cut" opacity="0"><g clip-path="url(#tank-${id})"><rect x="0" y="-270" width="520" height="220" fill="#33444d"/>
+          <path data-n="fill" d="" fill="#a3aca9"/><path data-n="fillTop" d="" stroke="#c3cac7" stroke-width="5" fill="none"/>
+          <g data-n="stream"><rect data-n="streamBody" x="-11" y="-262" width="22" height="10" fill="#a3aca9"/><path data-n="streamDash" class="bk-fall" d="M-4-262V-60M5-262V-60" stroke="#d2d8d5" stroke-width="3" stroke-dasharray="9 13" fill="none"/></g></g>
+          <path d="${TANK}" fill="none" stroke="#f3f5f2" stroke-width="9"/><path d="${TANK}" fill="none" stroke="#7d8e96" stroke-width="2.500"/></g>
+        <path d="M64-264H212M300-264H450" stroke="#7d8e96" stroke-width="6"/>
+        <g data-n="hatch"><path d="M-37-272L-62-326" stroke="#c9860a" stroke-width="8" stroke-linecap="round"/><rect x="-31" y="-277" width="62" height="17" fill="#ffb21a"/><rect x="-37" y="-282" width="74" height="8" rx="3" fill="#ffc64f"/></g>
+        <path d="M22-226V-86M34-230V-84M22-210H34M22-186H34M22-162H34M22-138H34M22-114H34" stroke="#7d8e96" stroke-width="4"/>
+      </g>
+      <rect x="534" y="-268" width="11" height="180" rx="4" fill="#8fa0a7"/><path d="M539-268V-282H530" stroke="#8fa0a7" stroke-width="9" fill="none"/>
+      <rect x="524" y="-78" width="62" height="42" rx="8" fill="#a9b5b9"/><path d="M542-78V-36M568-78V-36" stroke="#7d8e96" stroke-width="3"/>
+      <path d="M556-68V-262Q556-274 568-275L664-279Q676-279 679-268L699-176L701-62Q701-54 693-54H679A48 48 0 0 0 589-54H568Q556-54 556-66Z" fill="#1f5e8c"/>
+      <path d="M556-68V-262Q556-274 568-275L586-276V-54H568Q556-54 556-66Z" fill="#18496d"/>
+      <path d="M556-152H699.500L700-136H556Z" fill="#f3f5f2"/>
+      <path d="M666-264H675.500L694-176H680Z" fill="#16323f"/>
+      <path d="M598-260L654-262L674-184Q640-178 598-178Z" fill="#bcd3dc"/>
+      <g><path d="M610-178Q610-206 628-208H640Q654-206 656-186L657-179Q634-176 610-178Z" fill="#e8e4d6"/><path d="M648-196L668-190" stroke="#8a5a3c" stroke-width="7" stroke-linecap="round"/><rect x="629" y="-216" width="9" height="11" fill="#7a4e33"/><circle cx="634" cy="-225" r="12.500" fill="#8a5a3c"/><path d="M621-226Q620-240 634-240Q646-240 647-228Q636-232 621-226Z" fill="#26343c"/></g>
+      <path d="M598-260L654-262L674-184Q640-178 598-178Z" fill="none" stroke="#16323f" stroke-width="4"/>
+      <path d="M592-268V-62" stroke="#18496d" stroke-width="3"/><rect x="602" y="-166" width="22" height="6" rx="2" fill="#16323f"/>
+      <path d="M676-278L706-268L704-260L678-267Z" fill="#16323f"/><path d="M688-236L708-232" stroke="#26343c" stroke-width="5"/><rect x="702" y="-238" width="9" height="40" rx="3" fill="#26343c"/>
+      <rect x="691" y="-116" width="11" height="26" rx="3" fill="#ffe9b0"/><path d="M686-84H708V-44Q708-38 700-38H684Z" fill="#26343c"/>
+      <rect data-n="tag" x="681" y="-216" width="8" height="18" rx="1.500" fill="#fff" transform="rotate(-12 685 -207)"/>
+      <path d="M36-80A44 44 0 0 1 112-76M116-76A44 44 0 0 1 192-80" stroke="#26343c" stroke-width="7" fill="none"/>
+      ${wheel(74)}${wheel(154)}${wheel(478)}${wheel(634)}
+      <g data-n="puff" class="bk-puff" fill="#93a0a3"><circle cx="526" cy="-292" r="7"/><circle cx="516" cy="-304" r="10"/></g>
+    </g>`;
+
+  const chute = `
+    <g data-n="beam" opacity="0"><path data-n="beamShape" d="" fill="#ffb21a" opacity=".22"/><path data-n="beamEdge" d="" stroke="#ffb21a" stroke-width="3" stroke-dasharray="8 8" fill="none"/></g>
+    <g><rect x="1382" y="-436" width="76" height="32" rx="3" fill="#33434c"/><rect x="1458" y="-431" width="34" height="20" rx="3" fill="#5f737d"/><circle data-n="valveLamp" cx="1475" cy="-421" r="5" fill="#d3301f"/>
+      <path data-n="cables" d="" stroke="#5f737d" stroke-width="3" fill="none"/><path data-n="bellows" d="" fill="#4b5e68" stroke="#7d8e96" stroke-width="3" stroke-linejoin="round"/>
+      <path data-n="spill" d="" fill="#a3aca9"/>
+      <g data-n="cap"><path d="M-24-30H24L42-4H-42Z" fill="#26343c"/><rect x="-46" y="-7" width="92" height="9" rx="3" fill="#18252d"/><circle data-n="capLamp" cx="0" cy="-17" r="5.500" fill="#6b7f89"/></g></g>`;
+
+  const barrier = before ? '' : `<g data-n="arm"><path data-n="armA" d="" stroke="#f4f5f2" stroke-width="15" stroke-linecap="round"/><path data-n="armB" d="" stroke="#d3301f" stroke-width="15" stroke-dasharray="26 26"/></g><circle cx="929" cy="-104" r="11" fill="#4b5e68"/>`;
+
+  const lock = before ? '' : ` <g data-n="lock" opacity="0" fill="none" stroke="#ffb21a" stroke-width="9" stroke-linecap="square"><path data-n="lockPath" d=""/></g>`;
+
+  const byHand = !before ? '' : `
+    <g><rect x="1106" y="-96" width="12" height="96" fill="#5f737d"/><rect x="1086" y="-146" width="52" height="56" rx="4" fill="#18252d"/><rect x="1095" y="-138" width="34" height="14" fill="#5b1c14"/><circle cx="1102" cy="-108" r="5" fill="#1e9e62"/><circle cx="1120" cy="-108" r="5" fill="#d3301f"/></g>
+    ${person(1046, 14, { arm: -22, mask: true })}
+    ${person(2158, 20, { arm: -48, flip: true, hat: '#d3301f' })}
+    <g data-n="cloud" fill="#c9cfcc"><circle cx="1372" cy="-300" r="30"/><circle cx="1336" cy="-282" r="22"/><circle cx="1402" cy="-326" r="22"/><circle cx="1300" cy="-262" r="15"/></g>
+    <path d="M1310 22Q1350-2 1392 4T1470 22Z" fill="#c3cac7"/>`;
+
+  return `<defs>
+      <clipPath id="tank-${id}"><path d="${TANK}"/></clipPath>
+      <pattern id="hz-${id}" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="22" height="22" fill="#18252d"/><rect width="11" height="22" fill="#ffb21a"/></pattern>
+    </defs>
+    <g data-n="far">${plant}</g>
+    <g data-n="world">${silo}${ground}${deck}${farGear}${barrier}${truck}${chute}${lock}${byHand}</g>`;
+}
+
+const LED = { amber: '#ffb21a', red: '#ff4a36', green: '#3ddc84' };
+
+function createScene(svg, opts = {}) {
+  const id = 'b' + Math.random().toString(36).slice(2, 7), before = !!opts.before;
+  svg.innerHTML = sceneMarkup(id, before);
+  const el = {}; svg.querySelectorAll('[data-n]').forEach(n => { (el[n.dataset.n] ||= []).push(n); });
+  const one = n => el[n] && el[n][0], set = (n, a, v) => { const e = one(n); if (e && e.getAttribute(a) !== String(v)) e.setAttribute(a, v); };
+  let W = 800, H = 500, last = {};
+  const base = { hatchX: CHUTE_X, hx: HATCH, barrier: 0, rfid: 'idle', board: ['bars', 'WAIT', 'red'], weight: '0.0', chute: 0, capOk: 0, dust: 0, valve: 0, flow: 0, flowTop: 0, level: 0, cut: 0, sensor: 0, lock: 0, signal: 'off', engine: 1, miss: 0, cloud: 0, lockTone: 'amber', plain: 0 };
+
+  function fillPath(level, hx) {
+    const y = mix(-62, -236, level), peak = y - mix(34, 12, level) * clamp(level * 14), w = mix(70, 250, clamp(level * 1.6));
+    const top = `M0 ${y}H${hx - w}Q${hx - w * .4} ${y} ${hx} ${peak}Q${hx + w * .4} ${y} ${hx + w} ${y}H520`;
+    return [top + 'V0H0Z', top, peak];
+  }
+  function update(next) {
+    const s = { ...base, ...next }, d = (k) => JSON.stringify(s[k]) !== JSON.stringify(last[k]);
+    const all = !last.__ready;
+    if (all || d('hatchX') || d('hx')) {
+      const x = s.hatchX - s.hx; set('truck', 'transform', `translate(${x.toFixed(2)} 16)`);
+      const a = (x / 37 * 57.2958 % 360).toFixed(1); (el.wheel || []).forEach(w => w.setAttribute('transform', `rotate(${a})`));
+      set('hatch', 'transform', `translate(${s.hx} 0)`);
+    }
+    if (all || d('level') || d('hx') || d('flow') || d('flowTop')) {
+      const [area, top, peak] = fillPath(s.level, s.hx); set('fill', 'd', s.level > .001 ? area : ''); set('fillTop', 'd', s.level > .001 ? top : '');
+      set('body', 'transform', `translate(0 ${(s.level * 5).toFixed(2)})`);
+      const y0 = mix(-262, peak, s.flowTop), h = Math.max(0, peak - y0 + 4);
+      set('stream', 'transform', `translate(${s.hx} 0)`); set('stream', 'opacity', s.flow > 0 || (s.flowTop > 0 && s.flowTop < 1) ? 1 : 0);
+      const w = mix(6, 24, s.flow || .35); set('streamBody', 'x', (-w / 2).toFixed(1)); set('streamBody', 'width', w.toFixed(1)); set('streamBody', 'y', y0.toFixed(1)); set('streamBody', 'height', h.toFixed(1));
+      set('streamDash', 'd', `M${(-w / 5).toFixed(1)} ${y0.toFixed(1)}V${peak.toFixed(1)}M${(w / 5).toFixed(1)} ${(y0 + 6).toFixed(1)}V${peak.toFixed(1)}`);
+    }
+    if (all || d('cut') || d('plain')) { set('cut', 'opacity', s.cut); set('paint', 'opacity', s.plain ? 0 : 1 - s.cut); }
+    if (all || d('chute') || d('miss')) {
+      const y = mix(-352, -278 + 16 + s.level * 5, s.chute); set('cap', 'transform', `translate(${CHUTE_X} ${y.toFixed(1)})`);
+      const y0 = -404, y1 = y - 30, n = 6, step = (y1 - y0) / n; let l = '', r = '';
+      for (let i = 0; i <= n; i++) { const yy = y0 + step * i; l += `${i ? 'L' : 'M'}${CHUTE_X - 21} ${yy.toFixed(1)}`; if (i < n) l += `L${CHUTE_X - 31} ${(yy + step / 2).toFixed(1)}`; }
+      for (let i = n; i >= 0; i--) { const yy = y0 + step * i; r += `L${CHUTE_X + 21} ${yy.toFixed(1)}`; if (i > 0) r += `L${CHUTE_X + 31} ${(yy - step / 2).toFixed(1)}`; }
+      let rings = ''; for (let i = 0; i < n; i++) { const yy = (y0 + step * (i + .5)).toFixed(1); rings += `M${CHUTE_X - 31} ${yy}H${CHUTE_X + 31}`; }
+      set('bellows', 'd', l + r + 'Z' + rings); set('cables', 'd', `M${CHUTE_X - 36}-404V${(y - 8).toFixed(1)}M${CHUTE_X + 36}-404V${(y - 8).toFixed(1)}`);
+      set('spill', 'd', s.miss ? `M${CHUTE_X - 13} ${y}L${CHUTE_X - 17}-252Q${CHUTE_X - 60}-250 ${CHUTE_X - 74}-240H${CHUTE_X + 40}Q${CHUTE_X + 30}-250 ${CHUTE_X + 15}-252L${CHUTE_X + 12} ${y}Z` : '');
+    }
+    if (all || d('capOk')) set('capLamp', 'fill', s.capOk === 'bad' ? LED.red : s.capOk ? LED.green : '#6b7f89');
+    if (all || d('valve')) set('valveLamp', 'fill', s.valve ? LED.green : LED.red);
+    if (all || d('dust')) { set('suction', 'opacity', s.dust ? .9 : 0); one('fan')?.classList.toggle('is-on', !!s.dust); }
+    if (all || d('barrier')) {
+      const a = s.barrier * Math.PI / 2, tx = 929 + Math.cos(a) * -96 + Math.sin(a) * 12, ty = -104 + Math.cos(a) * 92 + Math.sin(a) * -186;
+      const p = `M929-104L${tx.toFixed(1)} ${ty.toFixed(1)}`; set('armA', 'd', p); set('armB', 'd', p);
+    }
+    if (all || d('rfid')) { set('waves', 'opacity', s.rfid === 'scan' ? 1 : 0); set('readerLamp', 'fill', { idle: '#6b7f89', scan: LED.amber, ok: LED.green, bad: LED.red }[s.rfid]); set('tag', 'fill', s.rfid === 'scan' ? '#ffb21a' : '#ffffff'); }
+    if (all || d('board')) { set('board', 'd', s.board ? boardDots(s.board[0], s.board[1]) : ''); if (s.board) one('board')?.style.setProperty('stroke', LED[s.board[2]]); }
+    if (all || d('weight')) { set('scale', 'd', s.weight === '' ? '' : lineDots(s.weight + ' T', 40, 10, 'right')); one('scale')?.style.setProperty('stroke', LED.red); }
+    if (all || d('signal')) { set('lampStop', 'fill', s.signal === 'red' ? LED.red : '#3a2a2a'); set('lampGo', 'fill', s.signal === 'green' ? LED.green : '#22352c'); }
+    if (all || d('sensor') || d('hatchX')) {
+      set('beam', 'opacity', s.sensor);
+      if (s.sensor > 0) { const hx = s.hatchX; set('beamShape', 'd', `M1547-433L${(hx - 37).toFixed(1)}-266H${(hx + 37).toFixed(1)}Z`); set('beamEdge', 'd', `M1547-433L${(hx - 37).toFixed(1)}-266M1547-433L${(hx + 37).toFixed(1)}-266`); }
+    }
+    if (all || d('lock') || d('hatchX')) {
+      set('lock', 'opacity', clamp(s.lock * 3));
+      const g = mix(70, 16, clamp(s.lock)), x0 = s.hatchX - s.hx - g, x1 = s.hatchX - s.hx + TRUCK + g, y0 = -312 - g * .6, y1 = 26 + g * .5, c = 54;
+      set('lockPath', 'd', `M${x0} ${y0 + c}V${y0}H${x0 + c}M${x1 - c} ${y0}H${x1}V${y0 + c}M${x1} ${y1 - c}V${y1}H${x1 - c}M${x0 + c} ${y1}H${x0}V${y1 - c}`);
+    }
+    if (all || d('lockTone')) set('lock', 'stroke', LED[s.lockTone]);
+    if (all || d('cloud')) { set('cloud', 'opacity', s.cloud); set('cloud', 'transform', `translate(${(-26 * s.cloud).toFixed(1)} ${(-22 * s.cloud).toFixed(1)})`); }
+    if (all || d('engine')) one('puff')?.classList.toggle('is-on', !!s.engine);
+    last = { ...s, __ready: 1 };
+  }
+  /* point the camera: fit "view" (world units) inside "room" (pixels on screen) */
+  let cam = { s: 1, x: 0, y: 0 };
+  function camera(view, room) {
+    const s = Math.min(room.w / (view.x1 - view.x0), room.h / (view.y1 - view.y0));
+    const x = room.x + room.w / 2 - (view.x0 + view.x1) / 2 * s, y = room.low ? room.y + room.h - view.y1 * s : room.y + room.h / 2 - (view.y0 + view.y1) / 2 * s;
+    cam = { s, x, y }; one('world').setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${s.toFixed(4)})`);
+    const fs = .34 * Math.pow(s, .45) * Math.pow(Math.max(W, 700) / 1000, .4) * 1.35, mid = (view.x0 + view.x1) / 2;
+    one('far').setAttribute('transform', `translate(${(W / 2 - (mid - 1200) * s * .22).toFixed(2)} ${(y - 26 * s).toFixed(2)}) scale(${fs.toFixed(4)})`);
+  }
+  function resize(w, h) { W = w; H = h; svg.setAttribute('viewBox', `0 0 ${w} ${h}`); }
+  update({});
+  return { update, camera, resize, toScreen: (x, y) => [cam.x + x * cam.s, cam.y + y * cam.s], get scale() { return cam.s; } };
+}
+
+/* ------------------------------------------------------------------
+   The driver's seat: a simple road in perspective
+------------------------------------------------------------------- */
+function createCab(svg) {
+  const CX = 600, HY = 292, F = 640, EYE = 2.5, NEAR = 1;
+  svg.setAttribute('viewBox', '0 0 1200 640');
+  svg.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+  const flowers = (() => {
+    let o = ''; const arc = (x0, x1, dip) => { for (let i = 0; i <= 17; i++) { const t = i / 17, x = mix(x0, x1, t), y = 34 + dip * 4 * t * (1 - t) + Math.abs(x - 600) * .02; o += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${i % 2 ? 11 : 13}" fill="${i % 3 ? '#f08a24' : '#f6c443'}"/>`; } };
+    arc(150, 600, 34); arc(600, 1050, 34); return o;
+  })();
+  const mirror = (x, flip) => `<g transform="translate(${x} 156) scale(${flip ? -1 : 1} 1)"><rect x="-6" y="-8" width="104" height="196" rx="18" fill="#101a20"/><rect x="4" y="2" width="84" height="176" rx="10" fill="#dfe5e4"/><path d="M4 112H88V168Q88 178 78 178H14Q4 178 4 168Z" fill="#4a5860"/><path d="M4 2H40Q52 60 52 118L46 178H14Q4 178 4 168Z" fill="#f3f5f2"/><path d="M30 2H40Q52 60 52 118L46 178H36Q42 60 30 2Z" fill="#c3cbc8"/><path d="M4 40H42" stroke="#c3cbc8" stroke-width="3"/></g>`;
+  svg.innerHTML = `
+    <rect width="1200" height="640" fill="#e3e8e7"/>
+    <g fill="#c3cbc9"><path d="M150 292V196H214V292ZM236 292V214H290V292ZM300 292V214H354V292ZM420 292V130H470V108H448V130H470V292Z"/><path d="M470 250L640 268V280L470 264ZM760 292V170H812V292ZM842 292L846 110H858L862 292ZM900 292V240Q930 200 970 240V292Z"/></g>
+    <g fill="#a9b8ad"><circle cx="386" cy="286" r="20"/><circle cx="700" cy="284" r="24"/><circle cx="730" cy="288" r="18"/><circle cx="1010" cy="286" r="22"/></g>
+    <path data-n="ground" fill="#b9c1be" d="M0 292H1200V640H0Z"/>
+    <path data-n="road" fill="#3c4a52"/><path data-n="deck" fill="#6f828b"/><path data-n="seams" stroke="#5a6d76" stroke-width="3" fill="none"/><path data-n="edge" fill="#ffb21a"/>
+    <g data-n="sign"><path data-n="post" fill="#5f737d"/><g data-n="face"><rect x="-1.500" y="-1.500" width="51" height="35" rx="1.200" fill="#18252d"/>${ledMarkup(48, 32, 'cabBoard')}</g></g>
+    <path data-n="chuteFar" fill="#33434c"/><path data-n="coneFar" fill="#9aa9af"/>
+    <path data-n="colDark" fill="#74858d"/><path data-n="colLight" fill="#8b9aa1"/><path data-n="beamF" fill="#5f737d"/>
+    <path data-n="bollA" fill="#ffb21a"/><path data-n="bollB" fill="#18252d"/>
+    <path d="M0 0H1200V640H0ZM128 40Q600 8 1072 40L1128 452Q600 484 72 452Z" fill="#1b272e" fill-rule="evenodd"/>
+    <path d="M128 40Q600 8 1072 40L1128 452Q600 484 72 452Z" fill="none" stroke="#33434c" stroke-width="7"/>
+    <path d="M250 462L520 300M700 466L930 306" stroke="#101a20" stroke-width="6" opacity=".55"/>
+    ${flowers}${mirror(30)}${mirror(1170, true)}
+    <path d="M0 470Q600 520 1200 470V640H0Z" fill="#24323a"/><path d="M0 470Q600 520 1200 470V486Q600 536 0 486Z" fill="#33434c"/>
+    <g><circle cx="560" cy="574" r="42" fill="#101a20"/><circle cx="560" cy="574" r="34" fill="none" stroke="#6b7f89" stroke-width="3" stroke-dasharray="3 9"/><path data-n="needle" d="M560 574L536 592" stroke="#ff4a36" stroke-width="5" stroke-linecap="round"/><circle cx="560" cy="574" r="6" fill="#6b7f89"/><rect x="236" y="556" width="180" height="40" rx="6" fill="#18252d"/></g>
+    <g fill="none"><ellipse cx="850" cy="660" rx="196" ry="150" stroke="#0d1519" stroke-width="28"/><ellipse cx="850" cy="656" rx="196" ry="150" stroke="#2f3f48" stroke-width="6"/><path d="M660 640H1040" stroke="#0d1519" stroke-width="30"/></g>
+    <g><path d="M610 640L668 566" stroke="#e8e4d6" stroke-width="46" stroke-linecap="round"/><path d="M1094 640L1034 566" stroke="#e8e4d6" stroke-width="46" stroke-linecap="round"/><ellipse cx="682" cy="556" rx="27" ry="24" fill="#8a5a3c" transform="rotate(-38 682 556)"/><ellipse cx="1019" cy="556" rx="27" ry="24" fill="#8a5a3c" transform="rotate(38 1019 556)"/></g>`;
+  const el = {}; svg.querySelectorAll('[data-n]').forEach(n => el[n.dataset.n] = n);
+  const pt = (X, Y, z) => `${(CX + F * X / z).toFixed(1)} ${(HY + F * (EYE - Y) / z).toFixed(1)}`;
+  function draw(eye, board, speed = 0) {
+    const d = Z => Z - eye;
+    const flat = (X0, X1, Z0, Z1) => { const a = Math.max(d(Z0), NEAR), b = d(Z1); return b <= NEAR ? '' : `M${pt(X0, 0, a)}L${pt(X1, 0, a)}L${pt(X1, 0, b)}L${pt(X0, 0, b)}Z`; };
+    const wall = (X0, X1, Y0, Y1, Z) => d(Z) <= NEAR ? '' : `M${pt(X0, Y0, d(Z))}L${pt(X1, Y0, d(Z))}L${pt(X1, Y1, d(Z))}L${pt(X0, Y1, d(Z))}Z`;
+    const side = (X, Y0, Y1, Z0, Z1) => { const a = Math.max(d(Z0), NEAR), b = d(Z1); return b <= NEAR ? '' : `M${pt(X, Y0, a)}L${pt(X, Y1, a)}L${pt(X, Y1, b)}L${pt(X, Y0, b)}Z`; };
+    el.road.setAttribute('d', flat(-2.7, 2.7, eye, eye + 160));
+    el.deck.setAttribute('d', flat(-2.3, 2.3, -6.2, 9.4));
+    let seams = ''; for (let z = -4.2; z < 9; z += 2.2) if (d(z) > NEAR) seams += `M${pt(-2.3, 0, d(z))}L${pt(2.3, 0, d(z))}`; el.seams.setAttribute('d', seams);
+    el.edge.setAttribute('d', flat(-2.72, -2.58, eye, eye + 160) + flat(2.58, 2.72, eye, eye + 160) + flat(-2.3, 2.3, -6.5, -6.2) + flat(-2.3, 2.3, 9.4, 9.7));
+    let cl = '', cd = '';
+    for (const Z of [4.25, -4.25]) for (const s of [-1, 1]) { cd += side(s * 3.09, 0, 9.4, Z - .31, Z + .31); cl += wall(s * 3.4 - .31, s * 3.4 + .31, 0, 9.4, Z - .31); }
+    el.colLight.setAttribute('d', cl); el.colDark.setAttribute('d', cd);
+    el.beamF.setAttribute('d', wall(-4.2, 4.2, 9.3, 10.1, 4.3) + wall(-4.2, 4.2, 9.3, 10.1, -4.3));
+    const c = d(0);
+    el.coneFar.setAttribute('d', c > NEAR + 2 ? `M${pt(-3.6, 9.6, c)}L${pt(3.6, 9.6, c)}L${pt(.6, 7.9, c)}L${pt(-.6, 7.9, c)}Z` : '');
+    el.chuteFar.setAttribute('d', c > NEAR + 2 ? wall(-.42, .42, 6.9, 7.9, 0) + `M${pt(-.4, 7, c)}L${pt(.4, 7, c)}L${pt(.75, 6.5, c)}L${pt(-.75, 6.5, c)}Z` : '');
+    let ya = '', bl = '';
+    for (let Z = -20; Z < 40; Z += 2.6) { if (d(Z) < NEAR + .4) continue; for (const X of [-3.05, 3.05]) { if (Math.abs(Math.abs(Z) - 4.25) < .7) continue; ya += wall(X - .1, X + .1, 0, .95, Z); bl += wall(X - .1, X + .1, .22, .42, Z) + wall(X - .1, X + .1, .62, .8, Z); } }
+    el.bollA.setAttribute('d', ya); el.bollB.setAttribute('d', bl);
+    const b = d(17.5); el.sign.style.display = board === undefined || b < NEAR ? 'none' : '';
+    if (board !== undefined && b > NEAR) {
+      el.post.setAttribute('d', wall(2.95, 3.15, 0, 2.7, 17.5));
+      const k = F / b * 4.6 / 48; el.face.setAttribute('transform', `translate(${pt(.75, 5.7, b).replace(' ', ',')}) scale(${k.toFixed(3)})`);
+      el.cabBoard.setAttribute('d', board ? boardDots(board[0], board[1]) : ''); if (board) el.cabBoard.style.stroke = LED[board[2]];
+    }
+    el.needle.setAttribute('transform', `rotate(${(clamp(Math.abs(speed) / 3) * 130).toFixed(0)} 560 574)`);
+  }
+  return { draw };
+}
+
+/* What the operator and the plant head see */
+const OPERATOR_VIEW = `
+  <rect width="1200" height="640" fill="#dfe4e2"/>
+  <rect x="96" y="0" width="70" height="430" fill="#8b9aa1"/><rect x="140" y="0" width="26" height="430" fill="#74858d"/>
+  <rect y="424" width="1200" height="216" fill="#4a5860"/>
+  <path d="M330 640Q220 640 220 430T330 226H1260V640Z" fill="#f3f5f2"/><path d="M226 470Q600 420 1260 470V640H330Q240 620 226 470Z" fill="#d3dad7"/><path d="M640 228V640M980 228V640" stroke="#c3cbc8" stroke-width="7"/>
+  <rect x="640" y="0" width="116" height="60" fill="#33434c"/><path d="M660 60H736L750 76L736 92L750 108L736 124L750 140L736 156H660L646 140L660 124L646 108L660 92L646 76Z" fill="#4b5e68" stroke="#7d8e96" stroke-width="5"/><path d="M652 156H744L780 206H616Z" fill="#26343c"/>
+  <path d="M668 206L662 240Q560 236 520 262H860Q830 238 738 240L728 206Z" fill="#a3aca9"/>
+  <rect x="884" y="204" width="118" height="26" fill="#ffb21a"/><rect x="872" y="194" width="142" height="14" rx="5" fill="#ffc64f"/>
+  <g fill="#c6cdca" opacity=".88"><circle cx="560" cy="220" r="74"/><circle cx="470" cy="262" r="62"/><circle cx="636" cy="268" r="58"/><circle cx="392" cy="306" r="46"/><circle cx="800" cy="268" r="44"/></g>
+  <g fill="#dbe0dd" opacity=".75"><circle cx="500" cy="196" r="46"/><circle cx="420" cy="236" r="38"/><circle cx="700" cy="230" r="38"/><circle cx="320" cy="300" r="34"/></g>
+  <rect x="306" y="342" width="440" height="298" rx="14" fill="#26343c"/><rect x="306" y="342" width="440" height="16" rx="8" fill="#4b5e68"/>
+  <rect x="340" y="384" width="372" height="112" rx="8" fill="#0f181d"/><g transform="translate(352 396) scale(8.800)"><path data-n="digits" class="bk-led-on" style="stroke:#ff4a36" d=""/></g>
+  <circle cx="392" cy="566" r="34" fill="#17342a"/><circle cx="392" cy="566" r="24" fill="#1e9e62"/><circle cx="660" cy="566" r="40" fill="#4c1812"/><circle cx="660" cy="566" r="30" fill="#d3301f"/>
+  <rect x="488" y="540" width="76" height="64" rx="8" fill="#0f181d"/><path d="M526 572L558 520" stroke="#a9b5b9" stroke-width="14" stroke-linecap="round"/><circle cx="560" cy="514" r="18" fill="#101a20"/>
+  <g><path d="M900 660L790 600" stroke="#3f5a69" stroke-width="92" stroke-linecap="round"/><path d="M812 640Q760 634 724 600Q694 580 700 564Q712 552 742 566L768 574Q756 548 776 546Q800 552 826 580Q846 604 838 630Z" fill="#f0b429"/><path d="M700 564Q712 552 742 566M724 600Q738 598 746 588" stroke="#c98d13" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+
+const PLANT_HEAD_VIEW = `
+  <rect width="1200" height="640" fill="#d9dedb"/><rect y="404" width="1200" height="236" fill="#8b6f57"/><rect y="404" width="1200" height="14" fill="#a28467"/>
+  <rect x="96" y="40" width="470" height="300" fill="#f3f5f2"/><rect x="114" y="58" width="434" height="264" fill="#e3e8e7"/>
+  <g fill="#b9c3c1"><path d="M150 322V210Q150 200 160 200H200Q210 200 210 210V322ZM222 322V210Q222 200 232 200H272Q282 200 282 210V322ZM330 322V128H384V322ZM420 322L425 110H437L442 322Z"/><path d="M442 260L548 276V292L442 278Z"/></g><rect x="114" y="306" width="434" height="16" fill="#9fb0a4"/>
+  <path d="M331 58V322M114 190H548" stroke="#f3f5f2" stroke-width="12"/><rect x="84" y="338" width="494" height="18" rx="4" fill="#c3cbc8"/>
+  <g transform="translate(704 60)"><circle cx="76" cy="76" r="70" fill="#f3f5f2" stroke="#33434c" stroke-width="10"/><path d="M76 76V34M76 76L104 94" stroke="#18252d" stroke-width="8" stroke-linecap="round"/><circle cx="76" cy="76" r="7" fill="#d3301f"/></g>
+  <g transform="translate(166 452) rotate(-5)"><path d="M0 0H360V148L345 160L330 148L315 160L300 148L285 160L270 148L255 160L240 148L225 160L210 148L195 160L180 148L165 160L150 148L135 160L120 148L105 160L90 148L75 160L60 148L45 160L30 148L15 160L0 148Z" fill="#fbfbf7"/><text x="24" y="44" class="bk-paint" font-size="36" fill="#18252d">Weight slip</text><path d="M24 58H336" stroke="#c3cbc8" stroke-width="4"/><text x="24" y="96" class="bk-hand" font-size="30" fill="#1f5e8c">Bulker 07</text><text x="190" y="96" class="bk-hand" font-size="30" fill="#1f5e8c">45.5 t ?</text><path d="M24 122Q60 104 84 124T150 116" stroke="#1f5e8c" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+  <g transform="translate(676 392) rotate(9)"><rect x="0" y="0" width="150" height="250" rx="22" fill="#101a20"/><rect x="10" y="12" width="130" height="226" rx="13" fill="#24323a"/><circle cx="75" cy="78" r="30" fill="#6b7f89"/><path d="M75 62a12 12 0 1 1-.1 0ZM52 100Q75 82 98 100V108H52Z" fill="#d9dedb"/><text x="75" y="136" text-anchor="middle" class="bk-paint" font-size="21" fill="#f3f5f2">Loading point</text><circle cx="42" cy="196" r="20" fill="#d3301f"/><circle cx="108" cy="196" r="20" fill="#1e9e62"/></g>
+  <g fill="none" stroke="#18252d" stroke-width="8" stroke-linecap="round" class="bk-ring"><path d="M640 420Q622 470 636 520"/><path d="M612 408Q588 470 606 532"/><path d="M856 430Q880 478 868 528"/><path d="M886 420Q914 480 900 542"/></g>
+  <g transform="translate(962 456)"><ellipse cx="54" cy="128" rx="74" ry="16" fill="#6f5745"/><path d="M8 0H100L90 122H18Z" fill="#f3f5f2" opacity=".55"/><path d="M12 26H96L88 118H20Z" fill="#b5703a"/><path d="M12 26H96L95 38H13Z" fill="#d79a5b"/></g>`;
+
+/* The truck from above, for step 3 */
+const ABOVE_VIEW = `
+  <rect width="220" height="290" fill="#6f828b"/><path d="M0 72H220M0 145H220M0 218H220" stroke="#5a6d76" stroke-width="2"/><path d="M12 0V290M208 0V290" stroke="#ffb21a" stroke-width="5"/>
+  <g data-n="topTruck"><rect x="-29" y="-126" width="58" height="46" rx="8" fill="#1f5e8c"/><rect x="-24" y="-122" width="48" height="11" rx="4" fill="#16323f"/><path d="M-10-82h20v14h-20Z" fill="#26343c"/><rect x="-32" y="-72" width="64" height="176" rx="22" fill="#f3f5f2"/><path d="M10-72Q32-72 32-50V82Q32 104 10 104Z" fill="#d3dad7"/><path d="M-32-30H32M-32 62H32" stroke="#c3cbc8" stroke-width="2"/><circle r="12" fill="#ffb21a"/><circle r="6" fill="#c9860a"/></g>
+  <g fill="none" stroke="#18252d"><circle cx="110" cy="150" r="20" stroke-width="3.500" stroke-dasharray="6 4"/><path d="M110 118V138M110 162V182M78 150H98M122 150H142" stroke-width="2.500"/></g>
+  <g data-n="topArrow" fill="#ffb21a" stroke="#18252d" stroke-width="2.500" stroke-linejoin="round"><path d="M0-22L18 0H8V20H-8V0H-18Z"/></g>`;
+
+/* A small bulker, used in the queue and outside the meeting room window */
+const MINI = `<path d="M6 8H76Q86 8 86 20T76 33L54 39H34L8 33Q2 31 2 20T6 8Z" fill="#f3f5f2" stroke="#7d8e96" stroke-width="1.500"/><rect x="34" y="4" width="16" height="5" rx="1.500" fill="#ffb21a"/><path d="M92 39V13Q92 9 96 9H111L120 24V39Z" fill="#1f5e8c"/><path d="M99 13h11l6 10H99Z" fill="#bcd3dc"/><path d="M84 36H94" stroke="#26343c" stroke-width="4"/><g fill="#1b272e"><circle cx="17" cy="40" r="6.500"/><circle cx="33" cy="40" r="6.500"/><circle cx="110" cy="40" r="6.500"/></g>`;
+
+/* The client meeting */
+const MEETING_PIC = (() => {
+  const sitter = (x, o) => `<g transform="translate(${x} 470)${o.flip ? ' scale(-1 1)' : ''}">
+    <path d="M-104 20Q-112-96-52-122Q-26-132 0-132T52-122Q112-96 104 20Z" fill="${o.shirt}"/>${o.tie ? '<path d="M-20-131L0-104L20-131L0-122Z" fill="#fff"/><path d="M0-116L-10-104L-5-60L0-48L5-60L10-104Z" fill="#18252d"/>' : '<path d="M-22-131Q0-108 22-131" fill="none" stroke="rgb(24 37 45 / .25)" stroke-width="6"/>'}
+    <rect x="-17" y="-166" width="34" height="42" rx="12" fill="${o.neck}"/><ellipse cx="0" cy="-196" rx="38" ry="44" fill="${o.skin}"/><path d="${o.hair}" fill="${o.hairCol}"/>${o.extra || ''}
+    <path d="${o.arm}" fill="none" stroke="${o.shirt}" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><path d="${o.arm}" fill="none" stroke="rgb(24 37 45 / .12)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="${o.hand[0]}" cy="${o.hand[1]}" r="17" fill="${o.skin}"/>${o.hold || ''}</g>`;
+  return `<rect width="1200" height="620" fill="#d9e0de"/>
+    <rect x="352" y="62" width="496" height="262" fill="#f3f5f2"/><rect x="370" y="80" width="460" height="226" fill="#e6ebea"/>
+    <g fill="#c3cbc9"><path d="M392 270V178Q392 168 402 168H436Q446 168 446 178V270ZM456 270V178Q456 168 466 168H500Q510 168 510 178V270ZM742 270L746 100H758L762 270ZM782 270V160H820V270Z"/></g>
+    <g><path d="M566 80H664V150H566Z" fill="#f3f5f2"/><path d="M632 80H664V150H632Z" fill="#d2d8d5"/><path d="M558 150H672V160H558Z" fill="#5f737d"/><path d="M572 160H658L624 184H606Z" fill="#a9b5b9"/><path d="M562 160h9V270h-9ZM659 160h9V270h-9Z" fill="#8b9aa1"/><rect x="606" y="184" width="18" height="20" fill="#33434c"/></g>
+    <rect x="370" y="268" width="460" height="38" fill="#4a5860"/>
+    <g transform="translate(560 232) scale(.92)">${MINI}</g><g transform="translate(424 238) scale(.86)">${MINI}</g><g transform="translate(296 240) scale(.84)" clip-path="url(#bk-window)">${MINI}</g>
+    <clipPath id="bk-window"><path d="M88-60H700V100H88Z"/></clipPath>
+    <path d="M600 80V306M370 196H830" stroke="#f3f5f2" stroke-width="10"/><rect x="340" y="322" width="520" height="16" rx="3" fill="#c3cbc8"/>
+    ${sitter(262, { shirt: '#e8e4d6', skin: '#8a5a3c', neck: '#7a4e33', hairCol: '#1f1a18', hair: 'M-40-196Q-44-246 0-246T40-196Q34-222 8-222Q-26-222-40-196Z', arm: 'M66-70Q104-22 128 14', hand: [138, 26], hold: '<path d="M146 18L164-14" stroke="#1f5e8c" stroke-width="7" stroke-linecap="round"/>' })}
+    ${sitter(912, { flip: true, tie: true, shirt: '#5f8aa6', skin: '#a06a48', neck: '#8d5c3e', hairCol: '#4a4a4a', hair: 'M-39-200Q-40-244 0-244T39-200Q36-226 0-226T-39-200Z', extra: '<path d="M-30-206h22v14h-22ZM6-206h22v14H6ZM-8-200H6" fill="none" stroke="#18252d" stroke-width="4"/>', arm: 'M66-70Q120-60 132-112', hand: [134, -128] })}
+    <path d="M60 470H1140L1192 594H8Z" fill="#8b6f57"/><path d="M60 470H1140L1145 482H55Z" fill="#a28467"/><path d="M8 594H1192V614H8Z" fill="#6f5745"/>
+    <g transform="translate(330 500) skewX(-14)"><rect width="170" height="66" fill="#fbfbf7"/><path d="M85 0V66" stroke="#c3cbc8" stroke-width="4"/><path d="M12 16H72M12 30H64M12 44H70M98 16H156M98 30H142" stroke="#8d9a9d" stroke-width="4"/></g>
+    <g transform="translate(770 486)"><path d="M0 52Q2 6 48 4T96 52Z" fill="#f4f5f2"/><path d="M40 6h16v46H40Z" fill="#dde2df"/><path d="M-10 50H106Q108 60 98 60H-2Q-12 60-10 50Z" fill="#f4f5f2"/><path d="M-10 54H106" stroke="#c3cbc8" stroke-width="3"/></g>
+    ${[620, 690].map(x => `<g transform="translate(${x} 506)"><path d="M0 0H40L35 50H5Z" fill="#f3f5f2" opacity=".6"/><path d="M2 12H38L34 48H7Z" fill="#b5703a"/><path d="M2 12H38L37 18H3Z" fill="#d79a5b"/></g>`).join('')}
+    <g transform="translate(970 520) rotate(6)"><rect width="120" height="66" fill="#fbfbf7"/><path d="M10 14H70M10 28H104M10 42H92" stroke="#8d9a9d" stroke-width="4"/></g>`;
+})();
+
+/* Three example weight slips */
+const SLIPS_PIC = (() => {
+  const slip = (x, y, r, real, good) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(.78)"><path d="M0 0H220V246L208 256L196 246L184 256L172 246L160 256L148 246L136 256L124 246L112 256L100 246L88 256L76 246L64 256L52 246L40 256L28 246L16 256L0 244Z" fill="#fbfbf7" stroke="#c3cbc8" stroke-width="2"/>
+    <text x="20" y="42" class="bk-paint" font-size="27" fill="#18252d">Example slip</text><path d="M20 58H200" stroke="#c3cbc8" stroke-width="3"/><text x="20" y="92" class="bk-note" fill="#42545e">Target</text><text x="200" y="92" text-anchor="end" class="bk-note" fill="#18252d">30.0 t</text><text x="20" y="126" class="bk-note" fill="#42545e">Final</text><text x="200" y="126" text-anchor="end" class="bk-note" fill="#18252d">${real} t</text>
+    <rect x="20" y="152" width="180" height="50" rx="4" fill="${good ? '#0b5a36' : '#c22a1a'}"/><text x="110" y="187" text-anchor="middle" class="bk-paint" font-size="27" fill="#fff">${good ? 'Matched' : real > 30 ? '0.4 t over' : '0.3 t under'}</text></g>`;
+  return `<rect width="560" height="330" fill="#cdd5d3"/>${slip(16, 72, -4, '30.4', false)}${slip(196, 56, 1, '29.7', false)}${slip(378, 58, 4, '30.0', true)}`;
+})();
+
+/* Signs for the seven stops of a bulker's trip */
+const STOP_ICONS = {
+  order: '<path d="M9 4H25L31 10V36H9Z" fill="none"/><path d="M14 17H26M14 23H26M14 29H21"/>',
+  yard: '<path d="M4 12H20V24H4ZM20 15H27L31 20V24H20ZM10 28H26V38H10ZM26 30H32L36 34V38H26Z" fill="none"/>',
+  gate: '<path d="M8 36V14M4 36H13M8 16L36 8" fill="none"/><path d="M18 13L20 19M27 10L29 16"/>',
+  loading: '<path d="M10 4H30L24 12H16ZM16 12H24V20H16ZM13 24H27L24 20H16Z" fill="none"/><path d="M4 30H36V37H4Z" fill="none"/>',
+  weight: '<path d="M6 34H34L30 14H10Z" fill="none"/><path d="M14 22A7 7 0 0 1 26 22M20 24L23 18"/><path d="M12 14V8H28V14" fill="none"/>',
+  bill: '<path d="M9 4H31V36L27 33L23.500 36L20 33L16.500 36L13 33L9 36Z" fill="none"/><path d="M14 13H26M14 19H26M14 25H21"/>',
+  customer: '<path d="M6 36V18L20 7L34 18V36Z" fill="none"/><path d="M16 36V25H24V36" fill="none"/>'
+};
+
+/* Four small drawings for the details */
+const MINI_TANK = 'M22-52H168Q184-52 184-32T168-10L116 6H74L22-10Q8-12 8-32T22-52Z';
+const DETAIL = {
+  d1: `<rect width="420" height="220" fill="#dfe4e2"/>${[[80, 60], [142, 104], [204, 142]].map(([y, h], i) => `<g transform="translate(${98 + i * 3} ${y}) scale(.88)"><path d="${MINI_TANK}" fill="#f3f5f2" stroke="#7d8e96" stroke-width="2.500"/><rect x="${h - 13}" y="-60" width="26" height="9" rx="2" fill="#ffb21a"/><rect x="192" y="-48" width="38" height="50" rx="6" fill="#1f5e8c"/><path d="M206-42h18l4 18h-22Z" fill="#bcd3dc"/></g>`).join('')}<path d="M192 10V210" stroke="#d3301f" stroke-width="4" stroke-dasharray="10 8"/>`,
+  d2: `<rect width="420" height="220" fill="#dfe4e2"/><rect y="186" width="420" height="34" fill="#6f828b"/>
+    <g><path d="M104 0h34v30h-34Z" fill="#33434c"/><path d="M108 30h26l6 9-6 9 6 9-6 9 6 9-6 9h-26l-6-9 6-9-6-9 6-9-6-9Z" fill="#4b5e68"/><path d="M104 84h34l12 16H92Z" fill="#26343c"/><path d="M121 103V122" stroke="#d3301f" stroke-width="6"/><path d="M109 116l12 14 12-14Z" fill="#d3301f"/><rect x="30" y="140" width="176" height="36" rx="17" fill="#f3f5f2" stroke="#7d8e96" stroke-width="2.500"/><rect x="104" y="133" width="34" height="9" rx="2" fill="#ffb21a"/><g fill="#1b272e"><circle cx="58" cy="178" r="10"/><circle cx="84" cy="178" r="10"/><circle cx="178" cy="178" r="10"/></g></g>
+    <g transform="translate(238 62)"><rect width="154" height="54" rx="6" fill="#18252d"/><g transform="translate(9 9) scale(3.700)"><path class="bk-led-on" style="stroke:#ff4a36" d="${lineDots('30.3 T', 37, 10)}"/></g></g>
+    <text x="238" y="142" class="bk-note" fill="#18252d">Real load: 30.0 t</text>`,
+  d3: `<rect width="420" height="220" fill="#dfe4e2"/><rect y="168" width="420" height="52" fill="#3c4a52"/>
+    <path d="M338 60L196 40A150 150 0 0 0 214 168H338Z" fill="#ffb21a" opacity=".28"/><path d="M196 40A150 150 0 0 0 214 168" stroke="#ffb21a" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+    <rect x="352" y="42" width="8" height="128" fill="#5f737d"/><rect x="334" y="38" width="16" height="44" rx="3" fill="#18252d"/>
+    ${[[214, 1], [8, .45]].map(([x, o]) => `<g transform="translate(${x} 170)" opacity="${o}"><path d="M4-66H60Q70-66 70-44T60-22H4Q-6-22-6-44T4-66Z" fill="#f3f5f2"/><path d="M78-20V-70H100L110-44V-20Z" fill="#1f5e8c"/><path d="M84-64h14l6 18H84Z" fill="#bcd3dc"/><circle cx="16" cy="-8" r="11" fill="#1b272e"/><circle cx="44" cy="-8" r="11" fill="#1b272e"/><circle cx="96" cy="-8" r="11" fill="#1b272e"/></g>`).join('')}`,
+  d4: `<rect width="420" height="220" fill="#dfe4e2"/>
+    <path d="M118 116H236" stroke="#d3301f" stroke-width="9"/><path d="M236 116V58H300M236 116V170H300M236 116H300" stroke="#d3301f" stroke-width="9" fill="none" stroke-linejoin="round"/>
+    <g><rect x="36" y="66" width="98" height="100" rx="12" fill="#ffc64f"/><circle cx="85" cy="116" r="35" fill="#8f2015"/><circle cx="85" cy="110" r="33" fill="#d3301f"/><path d="M66 104a22 22 0 0 1 24-14" stroke="#f08a7e" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+    <g class="bk-note" fill="#18252d"><rect x="300" y="36" width="96" height="42" rx="5" fill="#a9b5b9"/><rect x="300" y="95" width="96" height="42" rx="5" fill="#a9b5b9"/><rect x="300" y="150" width="96" height="42" rx="5" fill="#a9b5b9"/><text x="348" y="63" text-anchor="middle">Valve</text><text x="348" y="122" text-anchor="middle">Chute</text><text x="348" y="177" text-anchor="middle">Barrier</text></g>`
+};
+
+
+/* ------------------------------------------------------------------
+   One clock for everything that moves. Things off screen are paused.
+------------------------------------------------------------------- */
+const movers = new Set(); let ticking = false, before = 0;
+function loop(now) {
+  const dt = Math.min(.05, (now - before) / 1000 || .016); before = now;
+  movers.forEach(m => m.on && m.fn(dt, now / 1000));
+  if ([...movers].some(m => m.on)) requestAnimationFrame(loop); else ticking = false;
+}
+function mover(fn) {
+  const m = { fn, on: false, set(on) { m.on = on; if (on && !ticking) { ticking = true; before = performance.now(); requestAnimationFrame(loop); } } };
+  movers.add(m); return m;
+}
+const onSight = (node, fn, margin = '0px') => new IntersectionObserver(e => fn(e[e.length - 1].isIntersecting), { rootMargin: margin }).observe(node);
+const onSize = (node, fn) => new ResizeObserver(() => fn(node.clientWidth, node.clientHeight)).observe(node);
+
+/* words that sit on top of a drawing and follow it */
+function placeTags(box, scene, s, W) {
+  if (!box) return;
+  for (const t of box.children) {
+    if (t.seen !== t.textContent + W) { t.seen = t.textContent + W; t.half = t.offsetWidth / 2 + 8; }
+    const [ax, ay, dx = 0] = t.dataset.at.split(','), hx = s.hatchX ?? CHUTE_X, x = (ax === 'hatch' ? hx : ax === 'driver' ? hx - HATCH + 636 : +ax) + +dx;
+    const [sx, py] = scene.toScreen(x, +ay), px = clamp(sx, t.half, Math.max(t.half, W - t.half)); t.style.transform = `translate(${px.toFixed(1)}px, ${py.toFixed(1)}px) translate(-50%, -50%)`;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Start: scrolling drives the truck until it is under the chute
+------------------------------------------------------------------- */
+(() => {
+  const sec = root.querySelector('.bk-hero'), pin = sec.firstElementChild, svg = $('hero'), scene = createScene(svg), copy = root.querySelector('.bk-hero-copy'), tags = $('heroTags');
+  let arrive = calm ? 1 : 0, visible = true;
+  function draw() {
+    const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+    const p = clamp((pin.getBoundingClientRect().top - sec.getBoundingClientRect().top) / Math.max(1, sec.offsetHeight - H)), done = p > .9;
+    const s = { hatchX: CHUTE_X - 176 * (1 - ease(clamp(p * 1.12))) - 1150 * Math.pow(1 - ease(arrive), 1), board: done ? ['stop', 'STOP', 'red'] : ['down', 'SCROLL', 'amber'], sensor: arrive > .98 ? 1 : 0, weight: arrive > .7 ? '15.2' : '0.0' };
+    scene.update(s);
+    const floor = copy.offsetTop - 2;                    /* the headline sits on the concrete, just below the road */
+    scene.camera(W >= 900 ? { x0: 1000, x1: 2300, y0: -640, y1: 88 } : { x0: 1100, x1: 2190, y0: -520, y1: 88 }, { x: W >= 900 ? 0 : 6, y: 20, w: W >= 900 ? W : W - 12, h: floor - 20, low: 1 });
+    placeTags(tags, scene, s, W); tags.style.opacity = arrive > .98 ? 1 : 0;
+  }
+  const m = mover(dt => { arrive = Math.min(1, arrive + dt / 2.6); draw(); if (arrive >= 1) m.set(false); });
+  onSize(svg, (w, h) => { scene.resize(w, h); draw(); });
+  onSight(sec, v => { visible = v; m.set(v && arrive < 1); });
+  addEventListener('scroll', () => { if (visible) draw(); }, { passive: true });
+  document.fonts?.ready.then(draw);
+})();
+
+/* ------------------------------------------------------------------
+   Loading by hand: a short loop of shouting, guessing and spilling
+------------------------------------------------------------------- */
+(() => {
+  const svg = $('byhand'), scene = createScene(svg, { before: true }), tags = $('byhandTags'), shout = $('shout');
+  let t = calm ? 9.6 : 0;
+  const says = [[0, 'Back! Back!'], [2.5, 'Left!'], [4.3, 'Little forward!'], [6.1, 'Okay, stop!'], [7.5, ''], [9.2, 'Close it! Close it!'], [11.6, '']];
+  function draw() {
+    const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+    const off = track(t, [[0, 165], [.6, 165], [2, 70], [2.9, 70], [4, -44], [4.7, -44], [5.9, 74], [12.6, 74], [14, 165]]);
+    const ch = track(t, [[7.1, 0], [8.4, .62], [11.3, .62], [12.3, 0]]), pour = t > 8.7 && t < 11;
+    const s = { hatchX: CHUTE_X + off, chute: ch, valve: pour, miss: pour ? 1 : 0, cloud: track(t, [[8.7, 0], [9.6, 1], [11, 1], [12.4, 0]]) };
+    scene.update(s);
+    const say = says.filter(x => t >= x[0]).pop()[1]; if (shout.textContent !== say) { shout.textContent = say; shout.style.visibility = say ? 'visible' : 'hidden'; }
+    if (W >= 900) scene.camera({ x0: 960, x1: 2300, y0: -520, y1: 88 }, { x: 20, y: 24, w: W - 40, h: H - 44, low: 1 });
+    else scene.camera({ x0: 990, x1: 2262, y0: -500, y1: 88 }, { x: 4, y: 12, w: W - 8, h: H - 24, low: 1 });
+    placeTags(tags, scene, s, W);
+  }
+  const m = mover(dt => { t = (t + dt) % 14; draw(); });
+  onSize(svg, (w, h) => { scene.resize(w, h); draw(); });
+  if (!calm) onSight(svg, v => m.set(v), '60px');
+})();
+
+/* ------------------------------------------------------------------
+   The three views
+------------------------------------------------------------------- */
+createCab($('viewDriver')).draw(5.2, undefined);
+for (const [name, art] of [['viewOperator', OPERATOR_VIEW], ['viewSupervisor', PLANT_HEAD_VIEW], ['meetingPic', MEETING_PIC]]) {
+  const v = $(name); v.setAttribute('viewBox', name === 'meetingPic' ? '0 0 1200 620' : '0 0 1200 640'); v.setAttribute('preserveAspectRatio', 'xMidYMid slice'); v.innerHTML = art;
+}
+$('viewOperator').querySelector('[data-n="digits"]').setAttribute('d', lineDots('30.3 T', 40, 10));
+for (const k in DETAIL) $(k).innerHTML = DETAIL[k];
+$('slips').innerHTML = SLIPS_PIC;
+
+/* ------------------------------------------------------------------
+   Try parking it yourself
+------------------------------------------------------------------- */
+(() => {
+  const box = $('game'), cab = createCab($('cab')), side = createScene($('revealScene')), PER_M = 54, HATCHES = [205, 300, 240, 325, 270, 215];
+  let mode = 'blind', eye = -12, v = 0, hold = 0, done = false, turn = 0, hx = HATCHES[0], shown = null, lower = 0, best = {};
+  const gap = () => eye - (636 - hx) / PER_M;                       /* metres past the right place */
+  const board = () => { const g = gap(); return g < -.1 ? ['up', 'FORWARD', 'amber'] : g > .1 ? ['down', 'BACKWARD', 'amber'] : ['stop', 'STOP', 'red']; };
+  const words = m => Math.abs(m) >= 1 ? Math.abs(m).toFixed(1) + ' m' : Math.max(1, Math.round(Math.abs(m) * 100)) + ' cm';
+  let said = '';
+  function say(t) { if (t !== said) { said = t; $('live').textContent = t; } }
+  function drawCab() { const b = mode === 'guided' ? board() : undefined; cab.draw(eye, b, v); if (b && !done) say('Display: ' + b[1].toLowerCase()); }
+  function drawSide() {
+    const svg = $('revealScene'), W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+    const g = gap(), ok = Math.abs(g) <= .12, x = CHUTE_X + g * PER_M, near = Math.abs(x - CHUTE_X) < 165;
+    const s = { hatchX: x, hx, board: mode === 'guided' ? (ok ? ['lock', 'HOLD', 'amber'] : board()) : null, weight: '15.2', chute: ok ? lower : near ? lower * .62 : 0, capOk: ok && lower > .95 ? 1 : 0, miss: !ok && near && lower > .95 ? 1 : 0, sensor: mode === 'guided' && lower < .2 ? 1 : 0, engine: 0, plain: 1 };
+    side.update(s);
+    const a = Math.min(CHUTE_X, x), b = Math.max(CHUTE_X, x), pad = W < 600 ? 230 : 420;
+    side.camera({ x0: a - pad, x1: b + pad, y0: -500, y1: 60 }, { x: 0, y: 6, w: W, h: H - 12 });
+    const tag = $('gap'), [x0] = side.toScreen(a, 0), [x1, y] = side.toScreen(b, -236);
+    tag.style.left = x0 + 'px'; tag.style.width = Math.max(2, x1 - x0) + 'px'; tag.style.top = y + 'px'; tag.dataset.gap = words(g); tag.classList.toggle('is-ok', ok);
+  }
+  const m = mover(dt => {
+    if (done) { lower = Math.min(1, lower + dt / 1.1); drawSide(); if (lower >= 1) m.set(false); return; }
+    if (hold) v += hold * dt * (Math.sign(v) === -hold ? 9 : 1.7), v = clamp(v, -2.2, 3.2);
+    else v = Math.abs(v) < dt * 7 ? 0 : v - Math.sign(v) * dt * 7;
+    if (hold && Math.abs(v) < .45) v = .45 * hold;
+    eye = clamp(eye + v * dt, -13, 12.5); if (eye <= -13 || eye >= 12.5) v = 0;
+    drawCab(); if (!hold && !v) m.set(false);
+  });
+  const push = d => { if (done) return; hold = d; m.set(true); };
+  function start(next) {
+    mode = next; done = false; v = 0; hold = 0; lower = 0; eye = -12; hx = HATCHES[turn++ % HATCHES.length];
+    box.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
+    $('reveal').hidden = true; $('result').hidden = true; $('pedals').hidden = false; $('hint').hidden = false; said = ''; drawCab();
+    $('tryText').innerHTML = mode === 'blind' ? "The driver's problem is easier to feel than to explain. You are in the seat now. Hold <b>Drive</b> to move, and stop when you think the hatch is under the chute." : 'Now the sensors do the looking. Hold <b>Drive</b>, follow the arrow on the sign, and let go when it says STOP.';
+  }
+  function check() {
+    if (done) return; done = true; hold = 0; v = 0; const g = gap(), ok = Math.abs(g) <= .12, w = words(g), way = g > 0 ? 'too far' : 'short';
+    best[mode] = Math.min(best[mode] ?? 99, Math.abs(g));
+    let t = ok ? (mode === 'guided' ? `Only ${w} off. The chute can come down.` : `Only ${w} off. That was lucky, and the next bulker has its hatch in a different place.`)
+               : `You stopped ${w} ${way}. The chute would miss the hatch${Math.abs(g) < 3 ? ' and cement would spill' : ''}.`;
+    if (best.blind !== undefined && best.guided !== undefined) t += ` Your best so far: ${words(best.blind)} without the display, ${words(best.guided)} with it.`;
+    $('resultText').textContent = t; $('again').textContent = mode === 'blind' ? 'Now try with the display' : 'Try again';
+    $('pedals').hidden = true; $('hint').hidden = true; $('result').hidden = false; $('reveal').hidden = false; say(t);
+    const svg = $('revealScene'); side.resize(svg.clientWidth, svg.clientHeight); if (calm) lower = 1; drawSide(); m.set(true); $('again').focus({ preventScroll: true });
+  }
+  box.querySelectorAll('[data-drive]').forEach(b => {
+    const d = +b.dataset.drive;
+    b.addEventListener('pointerdown', e => { b.setPointerCapture(e.pointerId); push(d); });
+    ['pointerup', 'pointercancel', 'lostpointercapture', 'blur'].forEach(n => b.addEventListener(n, () => push(0)));
+    b.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); push(d); } });
+    b.addEventListener('keyup', () => push(0)); b.addEventListener('contextmenu', e => e.preventDefault());
+  });
+  box.addEventListener('keydown', e => { const d = { ArrowUp: 1, ArrowDown: -1 }[e.key]; if (d && !done) { e.preventDefault(); push(d); } });
+  box.addEventListener('keyup', e => { if (e.key === 'ArrowUp' || e.key === 'ArrowDown') push(0); });
+  box.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => start(b.dataset.mode)));
+  $('check').addEventListener('click', check);
+  $('again').addEventListener('click', () => { start('guided'); box.querySelector('[data-drive="1"]').focus({ preventScroll: true }); });
+  onSize($('revealScene'), (w, h) => { side.resize(w, h); if (done) drawSide(); });
+  start('blind');
+})();
+
+/* ------------------------------------------------------------------
+   One problem, followed through the regular workflow
+------------------------------------------------------------------- */
+(() => {
+  const RIPPLE = [
+    { loading: 'The truck moves, stops and tries again before any cement goes in.', gate: "The next bulker can't come in.", yard: 'The queue grows, and every driver wants to go first.', customer: 'Cement reaches the customer later than planned.' },
+    { loading: 'The valve is closed by eye while cement is still falling.', weight: 'The truck comes out over or under the order.', bill: 'Somebody has to correct it before the truck can leave.', customer: 'If it was short, the customer calls.' },
+    { loading: "The chute isn't on the hatch, so cement lands on the truck and the ground.", gate: 'The next bulker waits while the place is cleaned.', bill: 'Spilled cement is lost. Nobody can bill it.' },
+    { loading: 'Only the people standing there know how far it has gone.', yard: 'Nobody can tell the next driver how long it will take.', bill: 'The paper slip is the only record.', customer: 'If there is a question later, there is little to show.' }
+  ];
+  const stops = [...$('trip').children], picks = [...$('ripple').querySelectorAll('.bk-ripple-pick button')];
+  stops.forEach(li => { li.firstElementChild.innerHTML = `<svg viewBox="0 0 40 42" aria-hidden="true">${STOP_ICONS[li.dataset.stop]}</svg>`; });
+  function pick(n) {
+    picks.forEach((b, i) => b.setAttribute('aria-pressed', i === n));
+    stops.forEach(li => { const text = RIPPLE[n][li.dataset.stop]; li.classList.toggle('is-hit', !!text); li.classList.toggle('is-start', li.dataset.stop === 'loading'); li.lastElementChild.textContent = text || ''; });
+  }
+  picks.forEach((b, i) => b.addEventListener('click', () => pick(i))); pick(0);
+})();
+
+/* How a few minutes turn into hours */
+(() => {
+  const SHIFT = 600, arrive = $('qArrive'), load = $('qLoad'), one = `<svg viewBox="0 0 124 48">${MINI}</svg>`;
+  const hours = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}`;
+  function draw() {
+    const a = +arrive.value, l = +load.value, came = Math.ceil(SHIFT / a); let free = 0, done = 0, lastWait = 0;
+    for (let i = 0; i < came; i++) { const at = i * a, start = Math.max(at, free); free = start + l; if (free <= SHIFT) done++; lastWait = start - at; }
+    const queue = l > a, wait = queue ? came - done : 0; if (!queue) done = came;
+    $('qArriveOut').textContent = a + ' min'; $('qLoadOut').textContent = l + ' min'; $('qDone').textContent = done; $('qWait').textContent = wait;
+    $('qDoneRow').innerHTML = one.repeat(done); $('qWaitRow').innerHTML = one.repeat(wait);
+    $('qSay').textContent = queue ? `The last bulker has to wait ${hours(lastWait)} before its turn. Nothing broke down. Each loading just took ${l - a} minutes longer than the gap between two trucks.` : 'No queue. Each bulker is loaded before the next one needs the place.';
+  }
+  arrive.addEventListener('input', draw); load.addEventListener('input', draw); draw();
+})();
+
+/* ------------------------------------------------------------------
+   The eight steps. T goes from 0 to 8 as you scroll.
+------------------------------------------------------------------- */
+const PASS = [.64, 1.84, 2.68, 3.66, 4.8, 5.34, 6.58, 7.44];
+const CAM_WIDE = [[0, 250, 1090, -440, 70], [.28, 470, 1090, -420, 70], [1, 470, 1090, -420, 70], [1.34, 820, 2200, -520, 80], [1.62, 1040, 1960, -480, 80], [2, 1040, 1960, -480, 80], [2.2, 1190, 2210, -500, 60], [2.96, 1190, 2210, -500, 60], [3.2, 1070, 2220, -490, 80], [3.92, 1070, 2220, -490, 80], [4.2, 1240, 1600, -470, -206], [4.94, 1240, 1600, -470, -206], [5.2, 1100, 1900, -480, 60], [5.94, 1100, 1900, -480, 60], [6.2, 1190, 1890, -480, 10], [6.94, 1190, 1890, -480, 10], [7.16, 1130, 2310, -500, 70], [7.56, 1130, 2310, -500, 70], [8, 1500, 2700, -500, 70]];
+const CAM_TALL = [[0, 420, 1060, -390, 60], [.28, 540, 1060, -380, 50], [1, 540, 1060, -380, 50], [1.34, 780, 1700, -430, 70], [1.62, 1060, 1900, -470, 70], [2, 1060, 1900, -470, 70], [2.2, 1200, 1650, -480, -150], [2.96, 1200, 1650, -480, -150], [3.2, 1080, 1960, -430, 70], [3.92, 1080, 1960, -430, 70], [4.2, 1255, 1585, -470, -210], [4.94, 1255, 1585, -470, -210], [5.2, 1150, 1892, -470, 60], [5.94, 1150, 1892, -470, 60], [6.2, 1180, 1892, -470, 30], [6.94, 1180, 1892, -470, 30], [7.16, 1130, 1960, -480, 60], [7.56, 1130, 1960, -480, 60], [8, 1700, 2500, -480, 60]];
+const camAt = (T, list) => { const f = i => track(T, list.map(k => [k[0], k[i]])); return { x0: f(1), x1: f(2), y0: f(3), y1: f(4) }; };
+const AXLES = [[74, .24], [154, .24], [478, .3], [634, .22]];
+const EMPTY = 15.2, TARGET = 30;
+const onScale = hatchX => AXLES.reduce((sum, [a, part]) => { const x = hatchX - HATCH + a; return sum + (x > 1087 && x < 1932 ? part : 0); }, 0);
+
+function storyAt(T) {
+  const hatchX = track(T, [[0, -260], [.34, 370], [1.05, 370], [1.5, 1365], [2.1, 1365], [2.27, 1412], [2.31, 1412], [2.44, 1346], [2.57, 1404], [2.64, 1420], [7.56, 1420], [8, 2760]]);
+  const net = track(T, [[5.1, 0], [5.98, 25.4], [6.36, 29.65], [6.47, 30]]);
+  const slide = track(T, [[2.31, 1], [2.57, 0]]);
+  const shake = T > 1.42 && T < 1.8 ? (1 - seg(T, 1.5, 1.8)) * .5 * Math.sin(T * 130) : 0;
+  const on = onScale(hatchX), weight = Math.max(0, on * (EMPTY + net) + (on ? shake : 0));
+  const flow = track(T, [[5.08, 0], [5.16, 1], [6.02, 1], [6.14, .3], [6.37, .3], [6.39, 0]]);
+  let board = ['bars', 'WAIT', 'red'];
+  if (T > 1.02 && T < 1.5) board = ['up', 'FORWARD', 'amber'];
+  else if (T >= 2.06 && T < 2.3) board = ['up', 'FORWARD', 'amber'];
+  else if (T >= 2.3 && T < 2.57) board = ['left', 'LEFT', 'amber'];
+  else if (T >= 2.57 && T < 2.63) board = ['up', 'FORWARD', 'amber'];
+  else if (T >= 2.63 && T < 3.14) board = ['stop', 'STOP', 'red'];
+  else if (T >= 3.14 && T < 7.46) board = ['lock', 'HOLD', 'amber'];
+  else if (T >= 7.46) board = ['up', 'GO', 'green'];
+  return {
+    net, slide, board, hatchX, weight: weight.toFixed(1), gross: weight,
+    rfid: T < .36 ? 'idle' : T < .62 ? 'scan' : T < 1.4 ? 'ok' : 'idle',
+    barrier: track(T, [[.76, 0], [.94, 1], [1.46, 1], [1.6, 0]]),
+    chute: track(T, [[4.14, 0], [4.56, 1], [7.08, 1], [7.4, 0]]), capOk: T > 4.6 && T < 7.08 ? 1 : 0, dust: T > 4.68 && T < 7.2 ? 1 : 0,
+    valve: T > 5.06 && T < 6.38 ? 1 : 0, flow, flowTop: seg(T, 6.38, 6.47), level: net / TARGET * .84, cut: track(T, [[4.94, 0], [5.06, 1], [6.9, 1], [7.04, 0]]),
+    sensor: T > 2.02 && T < 3.12 ? 1 : 0, lock: track(T, [[3.3, 0], [3.58, 1], [4, 1], [4.08, 0]]), signal: T < 7.46 ? 'red' : 'green', engine: T < 3.3 || T > 7.46 ? 1 : 0
+  };
+}
+
+(() => {
+  const story = $('story'), stage = story.querySelector('.bk-stage'), svg = $('storyScene'), scene = createScene(svg), steps = [...story.querySelectorAll('.bk-step')], cards = steps.map(s => s.firstElementChild);
+  const above = $('above'), aSvg = above.querySelector('svg'), mini = $('miniBoard');
+  aSvg.innerHTML = ABOVE_VIEW; mini.innerHTML = `<rect x="-1.500" y="-1.500" width="51" height="35" rx="1.400" fill="#18252d"/>` + ledMarkup(48, 32, 'mini');
+  const topTruck = aSvg.querySelector('[data-n="topTruck"]'), topArrow = aSvg.querySelector('[data-n="topArrow"]'), miniOn = mini.querySelector('[data-n="mini"]');
+  let T = 0, goal = 0, W = 0, H = 0, miniKey = '';
+  const read = () => {
+    const box = steps[0].getBoundingClientRect(), h = box.height, line = innerHeight * (isWide() ? .62 : .74);
+    goal = clamp((line - box.top) / h, 0, 8); if (calm) goal = Math.min(8, Math.floor(goal) + .97);
+  };
+  function draw() {
+    if (!W) return;
+    const s = storyAt(T), wide = isWide(); scene.update(s);
+    if (wide) { const r = cards[0].getBoundingClientRect().right + 18; scene.camera(camAt(T, CAM_WIDE), { x: r, y: 24, w: W - r - 18, h: H * .87 - 24, low: 1 }); }
+    else scene.camera(camAt(T, CAM_TALL), { x: 4, y: 8, w: W - 8, h: H - 12, low: 1 });
+    const park = T > 2.04 && T < (wide ? 2.8 : 3); above.classList.toggle('is-on', park);
+    if (T > 1.9 && T < 3.3) {
+      const fwd = (s.hatchX - CHUTE_X) * .46, side = s.slide * 34, turn = T > 2.31 && T < 2.57 ? -Math.sin(seg(T, 2.31, 2.57) * Math.PI) * 9 : 0;
+      topTruck.setAttribute('transform', `translate(${(110 + side).toFixed(1)} ${(150 - fwd).toFixed(1)}) rotate(${turn.toFixed(1)})`);
+      const dir = { FORWARD: 0, LEFT: -90 }[s.board[1]]; topArrow.style.display = dir === undefined ? 'none' : '';
+      if (dir !== undefined) topArrow.setAttribute('transform', `translate(${dir ? 40 : 38} ${dir ? 232 : 214}) rotate(${dir})`);
+    }
+    mini.classList.toggle('is-on', !wide && (T > 1.02 && T < 1.5 || T > 2.04 && T < 4 || T > 7.46 && T < 7.64));
+    const key = s.board.join(); if (key !== miniKey) { miniKey = key; miniOn.setAttribute('d', boardDots(s.board[0], s.board[1])); miniOn.style.stroke = LED[s.board[2]]; }
+    cards.forEach((c, n) => { c.classList.toggle('is-checking', T >= n + .2 && T < PASS[n]); c.classList.toggle('is-passed', T >= PASS[n]); });
+  }
+  const m = mover(dt => {
+    read(); const diff = goal - T;
+    if (Math.abs(diff) > 1.6) T = goal - Math.sign(diff) * .9;
+    T = Math.abs(goal - T) < .0006 || calm ? goal : T + (goal - T) * (1 - Math.exp(-dt * 9)); draw();
+  });
+  onSize(stage, (w, h) => { W = w; H = h; scene.resize(w, h); read(); draw(); });
+  onSight(story, v => { if (!v) { read(); T = goal; draw(); } m.set(v); }, '80px');
+})();
+
+/* ------------------------------------------------------------------
+   If something goes wrong
+------------------------------------------------------------------- */
+(() => {
+  const GATE = [410, 1030, -400, 70], BAY = [1150, 2210, -490, 70], TOP = [1230, 1620, -470, -190], TANKV = [1110, 1900, -480, 50];
+  const loading = (net, extra) => ({ hatchX: CHUTE_X, chute: 1, capOk: 1, dust: 1, valve: 1, flow: 1, level: net / TARGET * .84, cut: 1, lock: 1, engine: 0, weight: (EMPTY + net).toFixed(1), board: ['lock', 'HOLD', 'amber'], signal: 'red', ...extra });
+  const FAULTS = [
+    { pick: 'The wrong truck comes in', step: 1, title: 'The barrier stays closed', text: "The tag doesn't match any order, so the truck can't enter. The operator gets a message.", cam: GATE, end: 3,
+      at: t => ({ hatchX: track(t, [[0, 160], [1, 370]]), rfid: t < 1 ? 'idle' : t < 2.2 ? 'scan' : 'bad', board: ['bars', 'WAIT', 'red'], signal: 'red' }) },
+    { pick: "The driver can't get it centred", step: 3, title: 'The operator is called to help', text: 'The display keeps guiding the driver. If it takes too long, the system calls the operator instead of leaving the driver to struggle.', cam: BAY, end: 6.4,
+      at: t => { const x = track(t, [[0, 1350], [1.3, 1462], [2.6, 1372], [3.9, 1456], [5.2, 1384]]), call = t > 5.4; return { hatchX: x, sensor: 1, weight: '15.2', board: call ? ['call', 'WAIT', 'red'] : t < 1.3 || t > 2.6 && t < 3.9 ? ['up', 'FORWARD', 'amber'] : ['down', 'BACKWARD', 'amber'], signal: 'red' }; } },
+    { pick: "The chute isn't sitting properly", step: 5, title: 'The valve stays shut', text: "The sensor on the chute has to confirm that the hatch is covered. Until it does, no cement can flow.", cam: TOP, end: 3,
+      at: t => ({ hatchX: CHUTE_X, chute: track(t, [[.3, 0], [1.7, .8]]), capOk: t > 1.8 ? 'bad' : 0, valve: 0, engine: 0, weight: '15.2', board: ['lock', 'HOLD', 'amber'] }) },
+    { pick: 'The truck moves while loading', step: 6, title: 'The cement stops and the chute goes up', text: 'The system keeps checking the locked position until the loading is over. If the truck moves, the valve closes first and then the chute lifts.', cam: BAY, end: 4.6,
+      at: t => { const net = 12 + Math.min(t, 1.5) * 1.6, stop = t > 1.5; return loading(net, { hatchX: CHUTE_X + track(t, [[1.3, 0], [2.3, 40]]), flow: stop ? 0 : 1, flowTop: seg(t, 1.5, 1.7), valve: stop ? 0 : 1, capOk: stop ? 0 : 1, chute: track(t, [[1.7, 1], [2.9, 0]]), lockTone: stop ? 'red' : 'amber', board: stop ? ['stop', 'STOP', 'red'] : ['lock', 'HOLD', 'amber'], dust: 1 }); } },
+    { pick: 'The cement stops coming', step: 6, title: 'The valve closes and an alarm goes up', text: "If the valve is open but the weight isn't going up, the cement is stuck somewhere or the silo is empty. The alarm also shows on the dashboard.", cam: TANKV, end: 5,
+      at: t => { const net = 15 + Math.min(t, 1.6) * 1.6; return loading(net, { flow: track(t, [[1.3, 1], [1.6, 0]]), flowTop: seg(t, 1.5, 1.75), valve: t < 3.6 ? 1 : 0, lockTone: t < 3.6 ? 'amber' : 'red', board: t < 3.6 ? ['lock', 'HOLD', 'amber'] : ['call', 'WAIT', 'red'] }); } },
+    { pick: 'Someone presses emergency stop', step: 6, title: 'Everything stops at once', text: 'The button is wired straight to the machines, so it works even if the software is stuck.', cam: BAY, end: 3.4,
+      at: t => { const net = 20 + Math.min(t, 1.4) * 1.6, stop = t > 1.4; return loading(net, { flow: stop ? 0 : 1, flowTop: seg(t, 1.4, 1.6), valve: stop ? 0 : 1, dust: stop ? 0 : 1, lockTone: stop ? 'red' : 'amber', board: stop ? ['stop', 'STOP', 'red'] : ['lock', 'HOLD', 'amber'] }); } }
+  ];
+  const host = $('faults'), list = host.querySelector('.bk-fault-list'), svg = $('faultScene'), scene = createScene(svg);
+  let now = 0, t = 0, seen = false;
+  FAULTS.forEach((f, i) => { const b = make('button', '', safe(f.pick)); b.type = 'button'; b.addEventListener('click', () => pick(i)); list.append(b); });
+  function draw() {
+    const W = svg.clientWidth, H = svg.clientHeight; if (!W) return; const f = FAULTS[now], [x0, x1, y0, y1] = f.cam; scene.update(f.at(t));
+    const c = W < 620 && f.cam === BAY ? [1130, 1930, -480, 60] : [x0, x1, y0, y1]; scene.camera({ x0: c[0], x1: c[1], y0: c[2], y1: c[3] }, { x: 8, y: 10, w: W - 16, h: H - 22, low: 1 });
+  }
+  const m = mover(dt => { t = Math.min(FAULTS[now].end, t + dt); draw(); if (t >= FAULTS[now].end) m.set(false); });
+  function pick(i) {
+    now = i; t = calm ? FAULTS[i].end : 0; [...list.children].forEach((b, n) => b.setAttribute('aria-pressed', n === i));
+    $('faultStep').textContent = i === 5 ? 'At any step' : `Stops at step ${FAULTS[i].step}`; $('faultTitle').textContent = FAULTS[i].title; $('faultText').textContent = FAULTS[i].text; draw(); m.set(true);
+  }
+  onSize(svg, (w, h) => { scene.resize(w, h); draw(); });
+  pick(0); m.set(false);
+  onSight(svg, v => { if (v && !seen) { seen = true; pick(0); } else m.set(v && t < FAULTS[now].end); }, '-120px');
+})();
+
+/* ------------------------------------------------------------------
+   Pull the network cable. The loading keeps going.
+------------------------------------------------------------------- */
+(() => {
+  const host = $('net'), svg = $('netScene'), scene = createScene(svg), pull = $('pull'), line = $('netLine');
+  let t = 0, off = false, last = 0, waiting = 0, counted = false; const LEN = 19;
+  function draw() {
+    const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+    const net = track(t, [[1.2, 0], [9.6, 25.5], [11.4, 29.65], [11.8, 30]]), flow = track(t, [[1.1, 0], [1.4, 1], [9.6, 1], [10, .3], [11.4, .3], [11.5, 0]]);
+    const x = track(t, [[0, CHUTE_X], [14.2, CHUTE_X], [16, 2900], [16.01, 200], [18.2, CHUTE_X], [19, CHUTE_X]]), full = t > 1.2 && t < 16.005;
+    const s = { hatchX: x, chute: track(t, [[0, 0], [1, 1], [12.6, 1], [13.6, 0]]), capOk: t > 1 && t < 12.6 ? 1 : 0, valve: t > 1.1 && t < 11.4 ? 1 : 0, flow, flowTop: seg(t, 11.4, 11.8), level: full ? net / TARGET * .84 : 0, cut: track(t, [[.8, 0], [1.2, 1], [12.4, 1], [12.9, 0]]), dust: t > 1 && t < 13 ? 1 : 0, weight: (onScale(x) * (EMPTY + (full ? net : 0))).toFixed(1), engine: t > 13.8 ? 1 : 0, lock: 0, board: t > 13.8 && t < 16 ? ['up', 'GO', 'green'] : ['lock', 'HOLD', 'amber'], signal: t > 13.8 && t < 16 ? 'green' : 'red' };
+    scene.update(s); scene.camera(W < 520 ? { x0: 1120, x1: 1900, y0: -470, y1: 74 } : { x0: 1060, x1: 2200, y0: -470, y1: 74 }, { x: 4, y: 8, w: W - 8, h: H - 20, low: 1 });
+    if (t > 11.8 && !counted) { counted = true; if (off) { waiting++; tell(); } } if (t < 1) counted = false;
+    const shown = full ? net : 0; if (!off) last = shown;
+    $('tvState').textContent = off ? 'No connection' : t < 1.1 || t > 16 ? 'Next bulker' : t < 11.4 ? 'Loading' : t < 13.8 ? 'Target reached' : 'Leaving';
+    $('tvNet').textContent = last.toFixed(1) + ' t'; $('tvNote').textContent = off ? 'last update' : 'of 30.0 t';
+  }
+  const tell = () => { line.textContent = waiting ? `The dashboard is blank, but the loading finished. The PLC is keeping ${waiting} record${waiting > 1 ? 's' : ''} to send later.` : 'The dashboard is blank, but the cement keeps loading. The PLC saves the record and sends it when the network is back.'; };
+  pull.addEventListener('click', () => {
+    off = !off; host.classList.toggle('is-off', off); pull.setAttribute('aria-pressed', off); pull.textContent = off ? 'Plug it back in' : 'Pull the cable';
+    if (off) tell(); else { line.textContent = waiting ? `Back online. The dashboard received ${waiting} saved record${waiting > 1 ? 's' : ''} and shows the live weight again.` : 'Back online. The dashboard shows the live weight again.'; waiting = 0; } draw();
+  });
+  const m = mover(dt => { t = (t + dt) % LEN; draw(); }); if (calm) t = 6;
+  onSize(svg, (w, h) => { scene.resize(w, h); draw(); }); if (!calm) onSight(host, v => m.set(v), '60px');
+})();
+
+/* ------------------------------------------------------------------
+   Your own content: dashboard and video
+------------------------------------------------------------------- */
+const forced = window.CASE_STUDY_OWNER === true || /[?&]owner\b/.test(location.search);
+const canOwn = forced || location.protocol === 'file:' || /^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(location.hostname);
+let owner = canOwn;
+const probeImage = src => new Promise(r => { if (!src) return r(false); const i = new Image(); i.onload = () => r(true); i.onerror = () => r(false); i.src = src; });
+const probeVideo = src => new Promise(r => { if (!src) return r(false); const v = document.createElement('video'); v.preload = 'metadata'; v.onloadedmetadata = () => r(true); v.onerror = () => r(false); v.src = src; });
+const embedOf = link => { let m = link.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/); if (m) return `https://www.youtube-nocookie.com/embed/${m[1]}`; m = link.match(/vimeo\.com\/(?:video\/)?(\d+)/); return m ? `https://player.vimeo.com/video/${m[1]}` : ''; };
+const show = (id, on) => { document.getElementById(id).hidden = !on; };
+
+/* an empty spot: says what goes here, and lets you try a file */
+function slot(title, file, accept, onPick) {
+  const l = make('label', 'bk-slot', `<input type="file" accept="${accept}"><strong>${title}</strong><span>Save it as <code>${safe(file)}</code>, or choose a file now to see how it looks here.</span>`);
+  l.querySelector('input').addEventListener('change', e => { const f = e.target.files[0]; if (f) onPick(URL.createObjectURL(f)); });
+  return l;
+}
+const previewNote = file => make('p', 'bk-preview-note', `This is only a preview on your screen. Save the file as <code>${safe(file)}</code> to keep it.`);
+
+const picked = {};
+async function buildGallery(host, items) {
+  const list = (await Promise.all(items.map(async d => ({ ...d, ok: await probeImage(d.image) })))).filter(d => d.ok || owner);
+  host.replaceChildren(); show('dashboard', true); if (!list.length) return;
+  const screen = make('div', 'bk-screen'), face = make('div', 'bk-screen-face'), tabs = make('div', 'bk-tabs'), cap = make('p', 'bk-caption');
+  screen.append(face); tabs.setAttribute('role', 'group'); tabs.setAttribute('aria-label', 'Dashboard screens'); let at = Math.max(0, list.findIndex(d => d.ok));
+  const full = make('dialog', 'bk-full', '<button type="button" class="bk-btn" data-x>Close</button><button type="button" class="bk-btn is-quiet" data-p>Previous</button><button type="button" class="bk-btn is-quiet" data-q>Next</button><div class="bk-full-pic"><img alt=""></div>');
+  const src = d => picked[d.image] || (d.ok ? d.image : '');
+  function go(i) {
+    at = (i + list.length) % list.length; const d = list[at], s = src(d); face.replaceChildren(); cap.textContent = d.text || ''; cap.hidden = !d.text;
+    host.querySelector('.bk-preview-note')?.remove();
+    if (s) {
+      const b = make('button', 'bk-shot'); b.type = 'button'; b.setAttribute('aria-label', `${d.title}. Open full size`); const img = new Image(); img.src = s; img.alt = d.title + ' screen of the bulker dashboard'; b.append(img);
+      b.addEventListener('click', () => { big(); full.showModal(); }); face.append(b); if (picked[d.image]) screen.after(previewNote(d.image));
+    } else face.append(slot('Your dashboard screenshot goes here', d.image, 'image/*', u => { picked[d.image] = u; go(at); }));
+    [...tabs.children].forEach((b, n) => b.setAttribute('aria-pressed', n === at));
+  }
+  const big = () => { const d = list[at], i = full.querySelector('img'); i.src = src(d); i.alt = d.title; };
+  const turn = n => { for (let k = 0; k < list.length; k++) { go(at + n); if (src(list[at])) break; } big(); };
+  full.querySelector('[data-x]').onclick = () => full.close(); full.querySelector('[data-p]').onclick = () => turn(-1); full.querySelector('[data-q]').onclick = () => turn(1);
+  full.addEventListener('keydown', e => { if (e.key === 'ArrowRight') turn(1); if (e.key === 'ArrowLeft') turn(-1); }); full.addEventListener('click', e => { if (e.target === full) full.close(); });
+  list.forEach((d, i) => { const b = make('button', '', safe(d.title)); b.type = 'button'; b.onclick = () => go(i); tabs.append(b); });
+  full.classList.toggle('is-single', list.filter(src).length < 2); host.append(screen, cap, ...(list.length > 1 ? [tabs] : []), full); go(at);
+}
+
+async function buildVideo(host, v) {
+  const frame = v.link ? embedOf(v.link) : '', file = !frame && await probeVideo(v.file); host.replaceChildren();
+  const box = make('div', 'bk-screen'), face = make('div', 'bk-screen-face'); box.append(face);
+  const play = (src, cover) => { const e = document.createElement('video'); e.controls = true; e.playsInline = true; e.preload = 'metadata'; e.src = src; if (cover) e.poster = cover; face.replaceChildren(e); };
+  if (frame) { const f = document.createElement('iframe'); f.src = frame; f.title = 'Video of one bulker being loaded'; f.loading = 'lazy'; f.allow = 'fullscreen; picture-in-picture; encrypted-media'; f.allowFullscreen = true; face.append(f); }
+  else if (file) play(v.file, await probeImage(v.cover) ? v.cover : '');
+  else if (owner) { const s = slot('Your video goes here', v.file, 'video/*', u => { play(u); box.after(previewNote(v.file)); }); s.append(make('span', '', 'For YouTube or Vimeo, paste the link in <code>script.js</code> under <code>video</code>.')); face.append(s); }
+  const on = !!(frame || file || owner); if (on) { host.append(box); if (v.text) host.append(make('p', 'bk-caption', safe(v.text))); } show('video', on);
+}
+
+async function buildAll() {
+  await Promise.all([buildGallery($('gallery'), CASE_STUDY.dashboard), buildVideo($('video'), CASE_STUDY.video)]);
+}
+if (canOwn) {
+  const bar = make('div', 'bk-owner', '<p>Only you can see this note and the dashed boxes. They show where your dashboard screens and video go. Visitors never see them.</p><button type="button">See it as a visitor</button>');
+  const b = bar.querySelector('button'); b.onclick = () => { owner = !owner; bar.classList.toggle('is-visitor', !owner); b.textContent = owner ? 'See it as a visitor' : 'Show the dashed boxes'; buildAll(); }; root.querySelector('.bk-hero').after(bar);
+}
+
+/* links inside the page */
+root.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'), to = a && document.getElementById(a.getAttribute('href').slice(1)); if (!to) return;
+  e.preventDefault(); to.scrollIntoView(); to.tabIndex = -1; to.focus({ preventScroll: true });
+  try { history.replaceState(null, '', '#' + to.id); } catch {}
+});
+/* the sign that names the cause */
+{ const box = $('root'), [wide, tall] = box.querySelectorAll('svg');
+  for (const [svg, lines] of [[wide, ['EVERYTHING WAS JUDGED BY EYE']], [tall, ['EVERYTHING', 'WAS JUDGED', 'BY EYE']]]) {
+    const rows = lines.length * 10 + 3, cols = Math.max(...lines.map(t => textDots(t).width)) + 4; svg.setAttribute('viewBox', `0 0 ${cols} ${rows}`); svg.innerHTML = ledMarkup(cols, rows, 'root');
+    svg.querySelector('[data-n="root"]').setAttribute('d', lines.map((t, i) => { return dotPath(textDots(t).dots.map(([x, y]) => [x + 2, y + 3 + i * 10])); }).join(''));
+  } box.classList.add('is-lit'); }
+
+buildAll();
+})();
+
+</script>
