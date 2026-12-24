@@ -44,14 +44,22 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Self Kiosk Sytem",
-    "summary": "Short notes",
+    "title": "SmartServe: Cutting Restaurant Order Failures with Real-Time Inventory",
+    "summary": "A product proposal that links kitchen ingredient stock to what customers can order on a self-service kiosk, so nobody pays for food the kitchen can't make. Includes KPIs, a pilot plan, pricing and a working prototype.",
     "tags": [
-      "Kiosk Operations"
+      "Product Management",
+      "Food & Beverage",
+      "Inventory",
+      "Self-Service Kiosk",
+      "UX Research",
+      "Prototype",
+      "KPIs",
+      "Pricing"
     ],
     "id": "self-kiosk-sytem",
     "hf": "data/case/p-self-kiosk-sytem.html",
-    "cf": "css/case_study/self-kiosk-sytem.css"
+    "cf": "css/case_study/self-kiosk-sytem.css",
+    "image": "uploads/images/my1d328e-smartserve-thumbnail.png"
   },
   {
     "category": "branding-creativity",
