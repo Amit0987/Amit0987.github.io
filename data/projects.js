@@ -96,24 +96,6 @@ window.SITE_DATA.projects=[
     "stat": "From Brand Identity to Creative Expression."
   },
   {
-    "category": "branding-creativity",
-    "title": "Brand Identity & Logo Design",
-    "id": "graphic-design",
-    "hf": "data/case/p-graphic-design.html",
-    "cf": "css/case_study/graphic-design.css",
-    "summary": "Creating distinctive brand identities that communicate a business's vision, personality, and values. This collection showcases logo concepts, visual identity systems, typography, color palettes, and complete branding solutions developed for different industries.",
-    "tags": [
-      "Logo Design",
-      "Brand Identity",
-      "Visual Identity",
-      "Brand Strategy",
-      "Typography Color System",
-      "Logo Concepts",
-      "Brand Guidelines"
-    ],
-    "stat": "Every Brand Begins With an Identity."
-  },
-  {
     "category": "pcs",
     "title": "Whose turn is it? Truck sequencing for a cement plant",
     "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
@@ -130,6 +112,24 @@ window.SITE_DATA.projects=[
     "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
     "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
     "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Brand Identity & Logo Design",
+    "id": "graphic-design",
+    "hf": "data/case/p-graphic-design.html",
+    "cf": "css/case_study/graphic-design.css",
+    "summary": "Creating distinctive brand identities that communicate a business's vision, personality, and values. This collection showcases logo concepts, visual identity systems, typography, color palettes, and complete branding solutions developed for different industries.",
+    "tags": [
+      "Logo Design",
+      "Brand Identity",
+      "Visual Identity",
+      "Brand Strategy",
+      "Typography Color System",
+      "Logo Concepts",
+      "Brand Guidelines"
+    ],
+    "stat": "Every Brand Begins With an Identity."
   },
   {
     "category": "branding-creativity",
