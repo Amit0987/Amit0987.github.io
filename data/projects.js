@@ -19,19 +19,6 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
-    "title": "Voice Input. From “I’ll just type” to a prompt you trust.",
-    "summary": "How I framed, researched, decided, designed and planned to measure voice adoption on the ChatGPT mobile app in India.",
-    "tags": [
-      "Mobile",
-      "mobile+web"
-    ],
-    "id": "chat-input",
-    "hf": "data/case/p-chat-input.html",
-    "cf": "css/case_study/chat-input.css",
-    "image": "uploads/images/mxmy15a4-Chatgpt_thumbnail.jpg"
-  },
-  {
-    "category": "pcs",
     "title": "SmartServe: Cutting Restaurant Order Failures with Real-Time Inventory",
     "summary": "A product proposal that links kitchen ingredient stock to what customers can order on a self-service kiosk, so nobody pays for food the kitchen can't make. Includes KPIs, a pilot plan, pricing and a working prototype.",
     "tags": [
@@ -49,6 +36,19 @@ window.SITE_DATA.projects=[
     "cf": "css/case_study/self-kiosk-sytem.css",
     "image": "uploads/images/my1eod5h-SmartServe_Thumbnail.png",
     "video": ""
+  },
+  {
+    "category": "pcs",
+    "title": "Voice Input. From “I’ll just type” to a prompt you trust.",
+    "summary": "How I framed, researched, decided, designed and planned to measure voice adoption on the ChatGPT mobile app in India.",
+    "tags": [
+      "Mobile",
+      "mobile+web"
+    ],
+    "id": "chat-input",
+    "hf": "data/case/p-chat-input.html",
+    "cf": "css/case_study/chat-input.css",
+    "image": "uploads/images/mxmy15a4-Chatgpt_thumbnail.jpg"
   },
   {
     "category": "pcs",
