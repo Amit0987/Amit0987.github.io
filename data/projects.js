@@ -213,7 +213,7 @@ window.SITE_DATA.projects=[
       "Yard Management",
       "Logistics"
     ],
-    "stat": "150+ trucks on one screen",
+    "stat": "",
     "image": "uploads/images/my08rpfs-thumbnail-3-screen-200px-space.jpg",
     "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
     "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
