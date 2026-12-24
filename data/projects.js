@@ -212,6 +212,22 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
+    "title": "How I fixed bulker loading at a cement plant",
+    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
+    "tags": [
+      "Product Management",
+      "User Research",
+      "RFID",
+      "Dashboard Design",
+      "Cement Industry Automation"
+    ],
+    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
+    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
+    "category": "pcs",
     "title": "Whose turn is it? Truck sequencing for a cement plant",
     "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
     "tags": [
@@ -227,21 +243,5 @@ window.SITE_DATA.projects=[
     "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
     "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
     "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
-  },
-  {
-    "category": "pcs",
-    "title": "How I fixed bulker loading at a cement plant",
-    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
-    "tags": [
-      "Product Management",
-      "User Research",
-      "RFID",
-      "Dashboard Design",
-      "Cement Industry Automation"
-    ],
-    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
-    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
-    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   }
 ];
