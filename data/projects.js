@@ -173,6 +173,22 @@ window.SITE_DATA.projects=[
     "cf": "css/case_study/social-media-digital-creatives.css"
   },
   {
+    "category": "pcs",
+    "title": "How I fixed bulker loading at a cement plant",
+    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
+    "tags": [
+      "Product Management",
+      "User Research",
+      "RFID",
+      "Dashboard Design",
+      "Cement Industry Automation"
+    ],
+    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
+    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
     "category": "branding-creativity",
     "title": "Packaging & Product Branding",
     "summary": "Creating attractive and functional packaging experiences that bring product identities to life. Explore packaging concepts, product labels, stickers, bottle designs, box layouts, and branded product presentation.",
@@ -190,22 +206,6 @@ window.SITE_DATA.projects=[
     "id": "packaging-product-branding",
     "hf": "data/case/p-packaging-product-branding.html",
     "cf": "css/case_study/packaging-product-branding.css"
-  },
-  {
-    "category": "pcs",
-    "title": "How I fixed bulker loading at a cement plant",
-    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
-    "tags": [
-      "Product Management",
-      "User Research",
-      "RFID",
-      "Dashboard Design",
-      "Cement Industry Automation"
-    ],
-    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
-    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
-    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   },
   {
     "category": "branding-creativity",
