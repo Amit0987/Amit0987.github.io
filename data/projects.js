@@ -152,24 +152,6 @@ window.SITE_DATA.projects=[
     "stat": "Making Brands Visible at Every Scale."
   },
   {
-    "category": "branding-creativity",
-    "title": "Brand Applications & Assets",
-    "id": "creative-experiments",
-    "hf": "data/case/p-creative-experiments.html",
-    "cf": "css/case_study/creative-experiments.css",
-    "summary": "Extending brand identities across different physical and digital touchpoints to create a consistent brand experience. Explore business stationery, corporate documents, packaging, merchandise, promotional materials, and other branded applications.",
-    "tags": [
-      "Brand Applications",
-      "Corporate Stationery",
-      "Business Cards",
-      "Letterhead Design",
-      "Packaging Merchandise",
-      "Brand Collateral",
-      "Visual Consistency"
-    ],
-    "stat": "Bringing Brand Identity Into the Real World."
-  },
-  {
     "category": "pcs",
     "title": "Whose turn is it? Truck sequencing for a cement plant",
     "summary": "In a cement plant, every truck driver wants to load first, and the yard loses its order. I explored 8 screen ideas and designed a loader-wise plan that shows each ready truck its loader, its turn and its loading time.",
@@ -186,6 +168,24 @@ window.SITE_DATA.projects=[
     "id": "whose-turn-is-it-truck-sequencing-for-a-cement-pla",
     "hf": "data/case/p-whose-turn-is-it-truck-sequencing-for-a-cement-pla.html",
     "cf": "css/case_study/whose-turn-is-it-truck-sequencing-for-a-cement-pla.css"
+  },
+  {
+    "category": "branding-creativity",
+    "title": "Brand Applications & Assets",
+    "id": "creative-experiments",
+    "hf": "data/case/p-creative-experiments.html",
+    "cf": "css/case_study/creative-experiments.css",
+    "summary": "Extending brand identities across different physical and digital touchpoints to create a consistent brand experience. Explore business stationery, corporate documents, packaging, merchandise, promotional materials, and other branded applications.",
+    "tags": [
+      "Brand Applications",
+      "Corporate Stationery",
+      "Business Cards",
+      "Letterhead Design",
+      "Packaging Merchandise",
+      "Brand Collateral",
+      "Visual Consistency"
+    ],
+    "stat": "Bringing Brand Identity Into the Real World."
   },
   {
     "category": "branding-creativity",
