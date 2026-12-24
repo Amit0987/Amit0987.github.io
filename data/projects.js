@@ -136,6 +136,22 @@ window.SITE_DATA.projects=[
     "stat": "Making Brands Visible at Every Scale."
   },
   {
+    "category": "pcs",
+    "title": "How I fixed bulker loading at a cement plant",
+    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
+    "tags": [
+      "Product Management",
+      "User Research",
+      "RFID",
+      "Dashboard Design",
+      "Cement Industry Automation"
+    ],
+    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
+    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
     "category": "branding-creativity",
     "title": "Brand Applications & Assets",
     "id": "creative-experiments",
@@ -152,22 +168,6 @@ window.SITE_DATA.projects=[
       "Visual Consistency"
     ],
     "stat": "Bringing Brand Identity Into the Real World."
-  },
-  {
-    "category": "pcs",
-    "title": "How I fixed bulker loading at a cement plant",
-    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
-    "tags": [
-      "Product Management",
-      "User Research",
-      "RFID",
-      "Dashboard Design",
-      "Cement Industry Automation"
-    ],
-    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
-    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
-    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   },
   {
     "category": "branding-creativity",
