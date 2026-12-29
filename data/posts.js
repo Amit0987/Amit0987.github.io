@@ -5,7 +5,7 @@ window.SITE_DATA.posts=[
     "category": "product",
     "label": "Product Strategy",
     "title": "Product Roadmap vs Product Strategy: Understanding the Difference",
-    "date": "sep 29",
+    "date": "sep 2026",
     "read": "4 min read",
     "summary": "Product strategy decides where to win, while the roadmap shows how to get there. Learn the difference with a simple example, a strategy template and practical tips for setting priorities.",
     "id": "product-roadmap-vs-product-strategy-understanding-",
