@@ -37,6 +37,22 @@ window.SITE_DATA.projects=[
   },
   {
     "category": "pcs",
+    "title": "How I fixed bulker loading at a cement plant",
+    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
+    "tags": [
+      "Product Management",
+      "User Research",
+      "RFID",
+      "Dashboard Design",
+      "Cement Industry Automation"
+    ],
+    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
+    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
+    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
+    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
+  },
+  {
+    "category": "pcs",
     "title": "SmartServe: Cutting Restaurant Order Failures with Real-Time Inventory",
     "summary": "A product proposal that links kitchen ingredient stock to what customers can order on a self-service kiosk, so nobody pays for food the kitchen can't make. Includes KPIs, a pilot plan, pricing and a working prototype.",
     "tags": [
@@ -54,22 +70,6 @@ window.SITE_DATA.projects=[
     "cf": "css/case_study/self-kiosk-sytem.css",
     "image": "uploads/images/my1eod5h-SmartServe_Thumbnail.png",
     "video": ""
-  },
-  {
-    "category": "pcs",
-    "title": "How I fixed bulker loading at a cement plant",
-    "summary": "Trucks waited, weights were off and cement spilled. I found the one cause behind it and designed an automatic loading system that runs at the plant today.",
-    "tags": [
-      "Product Management",
-      "User Research",
-      "RFID",
-      "Dashboard Design",
-      "Cement Industry Automation"
-    ],
-    "id": "how-i-fixed-bulker-loading-at-a-cement-plant",
-    "hf": "data/case/p-how-i-fixed-bulker-loading-at-a-cement-plant.html",
-    "cf": "css/case_study/how-i-fixed-bulker-loading-at-a-cement-plant.css",
-    "image": "uploads/images/my1azg4k-bulker-loading-thumbnail.png"
   },
   {
     "category": "pcs",
