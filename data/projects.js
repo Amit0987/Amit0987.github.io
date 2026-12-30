@@ -226,6 +226,22 @@ window.SITE_DATA.projects=[
     "cf": "css/case_study/packaging-product-branding.css"
   },
   {
+    "category": "pcs",
+    "title": "Smart Fleet - Only a safe truck and an eligible driver enter the plant.",
+    "summary": "Smart Fleet is a gate safety system for cement plants. It checks vehicle condition and driver eligibility using a digital checklist, AI verification, face recognition and an alcohol test, so that only a safe truck and an eligible driver can enter.",
+    "tags": [
+      "B2B SaaS",
+      "Web + Mobile",
+      "AI Verification",
+      "Logistics"
+    ],
+    "stat": "",
+    "id": "smaerfleet",
+    "hf": "data/case/p-smaerfleet.html",
+    "cf": "css/case_study/smaerfleet.css",
+    "image": "uploads/images/my9zhfkn-smartfleet-thumbnail.jpg"
+  },
+  {
     "category": "branding-creativity",
     "title": "Creative Experiments & Visual Art",
     "summary": "A space for exploring creative ideas, experimenting with visual styles, and pushing the boundaries of graphic design. This collection includes typography experiments, digital illustrations, photo manipulation, abstract compositions, and unconventional visual concepts.",
@@ -243,21 +259,5 @@ window.SITE_DATA.projects=[
     "id": "creative-experiments-visual-art",
     "hf": "data/case/p-creative-experiments-visual-art.html",
     "cf": "css/case_study/creative-experiments-visual-art.css"
-  },
-  {
-    "category": "pcs",
-    "title": "Smart Fleet - Only a safe truck and an eligible driver enter the plant.",
-    "summary": "Smart Fleet is a gate safety system for cement plants. It checks vehicle condition and driver eligibility using a digital checklist, AI verification, face recognition and an alcohol test, so that only a safe truck and an eligible driver can enter.",
-    "tags": [
-      "B2B SaaS",
-      "Web + Mobile",
-      "AI Verification",
-      "Logistics"
-    ],
-    "stat": "",
-    "id": "smaerfleet",
-    "hf": "data/case/p-smaerfleet.html",
-    "cf": "css/case_study/smaerfleet.css",
-    "image": "uploads/images/my9zhfkn-smartfleet-thumbnail.jpg"
   }
 ];
