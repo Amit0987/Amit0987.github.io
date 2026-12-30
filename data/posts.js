@@ -4,7 +4,7 @@ window.SITE_DATA.posts=[
   {
     "category": "design",
     "label": "UX Psychology",
-    "title": "The User Didn't Fail. The Design Did.",
+    "title": "UX Psychology: 12 Principles for Better Product Design",
     "date": "Oct 2026",
     "read": "10 min read",
     "summary": "Why do people get stuck, hesitate or give up? Explore 12 UX psychology principles with simple examples, design trade-offs and practical ways to check whether your changes actually work.",
