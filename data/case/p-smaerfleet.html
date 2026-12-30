@@ -160,7 +160,6 @@ v.play();</pre></div>
   <dialog id="lightbox"><button id="close" aria-label="Close">✕</button><img id="big" alt=""><p id="cap"></p></dialog>
 
 <script>
-
 /* All website code. Screenshot and video paths are listed at the very bottom. */
 document.addEventListener("DOMContentLoaded", () => {
 const demo = document.querySelector("#demo");
@@ -925,7 +924,7 @@ window.SF_DETAILS = {
       ["1. Decide the questions", "Product", ul(["How many trucks arrived, passed and were held today?", "Why were they held?", "Where do AI and guard disagree?", "How long does a check take?"])],
       ["2. Shape the data", "Developer", "<p>One record per truck visit (a proposed format):</p>" + code(`{ "vehicle": "XX00AA0000", "transporter": "Sample Carriers",\n  "status": "held", "reason": "Head lights",\n  "checkSeconds": 140, "mismatch": true }`)],
       ["3. Load and show it", "Developer", code(`const trips = await (await fetch("/api/trips?date=today")).json();\nconst held = trips.filter(t => t.status === "held").length;\ndocument.querySelector("#held").textContent = held;`) + "<p>The address <code>/api/trips</code> is an example; your server must provide it.</p>"],
-      ["4. Add the product tour video", "Developer", code(`<button id="tour">Product tour</button>\n<dialog id="box">\n  <video controls preload="none" src="media/demo.mp4"></video>\n</dialog>\n<script>\n  tour.onclick = () => box.showModal();\n  box.onclose = () => box.querySelector("video").pause();\n</script>`)],
+      ["4. Add the product tour video", "Developer", code(`<button id="tour">Product tour</button>\n<dialog id="box">\n  <video controls preload="none" src="media/demo.mp4"></video>\n</dialog>\n<\x73cript>\n  tour.onclick = () => box.showModal();\n  box.onclose = () => box.querySelector("video").pause();\n<\/script>`)],
       ["5. Protect and release", "PM", ul(["Show data only to signed-in roles.", "Mask ID numbers and faces.", "Test with no data, slow network and small screens.", "Release to the plant head first, then others."], "ol")]
     ]);
   const section = document.getElementById("dashboard");
@@ -985,5 +984,4 @@ const ASSETS = {
   "poster": "uploads/images/my9wwl4c-poster.webp",
   "video": "uploads/videos/my9ww1b9-demo.mp4"
 };
-
 </script>
