@@ -247,7 +247,7 @@ window.SITE_DATA.projects=[
   {
     "category": "pcs",
     "title": "Smart Fleet - Only a safe truck and an eligible driver enter the plant.",
-    "summary": "As Project Manager, I collected requirements, carried out research with 11 people and planned the screens for a gate safety system at a cement plant. It verifies vehicles and drivers, has been live since August 2026, and completes a gate check within 4 minutes.",
+    "summary": "Smart Fleet is a gate safety system for cement plants. It checks vehicle condition and driver eligibility using a digital checklist, AI verification, face recognition and an alcohol test, so that only a safe truck and an eligible driver can enter.",
     "tags": [
       "B2B SaaS",
       "Web + Mobile",
