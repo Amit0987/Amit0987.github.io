@@ -1,0 +1,988 @@
+<main id="top">
+    <section class="hero">
+      <p class="kicker">Product case study · Cement plant gate safety</p>
+      <h1>Only a safe truck and an eligible driver <em>enter the plant.</em></h1>
+      <p class="lead">From gate problem to research, personas, build, civil works, tracking and launch.</p>
+      <ul class="stats">
+        <li><b>4 min</b>or less per gate check</li>
+        <li><b>11</b>people interviewed</li>
+        <li><b>6</b>research steps</li>
+        <li><b>Aug 2026</b>live in the plant</li>
+      </ul>
+      <p class="note"><b>My role: Project Manager.</b> I collected the requirements, carried out research and development work and planned the screens. Started January 2026, live at one plant since August 2026. Problem, research steps, timeline and results are from the project; detailed methods, personas, plans and templates are a proposed write-up. Persona names are fictional.</p>
+    </section>
+
+    <section id="problem">
+      <p class="eyebrow">01 · Problem statement</p>
+      <h2>The gate is the weakest link</h2>
+      <blockquote id="statement"></blockquote>
+      <div class="grid four" id="pains"></div>
+      <p class="hmw"><b>How might we</b> <span id="hmw"></span></p>
+    </section>
+
+    <section id="research">
+      <p class="eyebrow">02 · Research <span class="tag">January 2026</span></p>
+      <h2>Every step, and what it should produce</h2>
+      <ol class="timeline" id="researchList"></ol>
+      <h3>How to reach the solution</h3>
+      <div class="scroll"><table id="options"><thead><tr><th>Option</th><th>For</th><th>Against</th><th>Decision</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="personas">
+      <p class="eyebrow">03 · Personas <span class="tag">draft, validate by interviews</span></p>
+      <h2>Who we are building for</h2>
+    </section>
+
+    <section id="journey">
+      <p class="eyebrow">04 · User journey map <span class="tag">draft</span></p>
+      <h2>How each person moves through the gate</h2>
+      <p class="muted">All five journeys. The line shows how each person feels: higher is better.</p>
+    </section>
+
+    <section id="solution">
+      <p class="eyebrow">05 · Solution</p>
+      <h2>One record, three checks: transporter, AI, guard</h2>
+      <ol class="flow" id="flow"></ol>
+    </section>
+
+    <section id="roadmap">
+      <p class="eyebrow">06 · Planning to development <span class="tag">January to August 2026</span></p>
+      <h2>Software and civil works run side by side</h2>
+      <div class="scroll"><table><thead><tr><th>Task</th><th>Workstream</th><th>When (2026)</th></tr></thead><tbody id="gantt"></tbody></table></div>
+      <div class="grid two">
+        <div><h3>💻 Development side</h3><ol class="steps" id="devSteps"></ol></div>
+        <div><h3>🏗️ Plant civil works side</h3><ul class="civil" id="civil"></ul></div>
+      </div>
+      <p class="hmw"><b>Key handshake:</b> freeze device specs (camera height, power, network points) before any concrete or trenching. Test camera angles with real trucks before final fixing.</p>
+    </section>
+
+    <section id="tracking">
+      <p class="eyebrow">07 · Execution and tracking</p>
+      <h2>How progress is tracked</h2>
+      <div class="grid four" id="cadence"></div>
+      <h3>Results after go-live</h3>
+      <div class="grid three">
+        <div class="card"><b class="big">Within 4 min</b>Gate check is completed.</div>
+        <div class="card"><b class="big">Stopped</b>Drunk and unverified drivers, using the alcobooth and face recognition.</div>
+        <div class="card"><b class="big">Reduced</b>Accidents and security issues in the plant.</div>
+      </div>
+      <h3>Success metrics <span class="tag">gate time is actual; other values are proposed targets</span></h3>
+      <div class="grid three" id="metrics"></div>
+    </section>
+
+    <section id="launch">
+      <p class="eyebrow">08 · Feature launch</p>
+      <h2>Launch in stages, never all at once</h2>
+      <p class="hmw"><b>What we did:</b> tested at one gate in July 2026, then went live in August 2026. The stages and steps below are the recommended method.</p>
+      <div class="phases" id="phases"></div>
+      <div class="grid two">
+        <div class="card"><h3>Go / No-go checklist</h3><div id="gonogo"></div><p id="verdict" class="verdict"></p></div>
+        <div class="card"><h3>Release kit</h3>
+          <ul class="bul">
+            <li><b>Feature flags:</b> turn on per plant and per feature.</li>
+            <li><b>Rollback:</b> guard switches to the paper register; data is entered later.</li>
+            <li><b>Training:</b> 30-minute shift sessions, picture guide at booth, Hindi and Punjabi.</li>
+            <li><b>Communication:</b> notice to transporters 2 weeks ahead, gate signboards.</li>
+            <li><b>Hypercare:</b> 3 weeks on site, daily issue review, named on-call.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="actions">
+      <p class="eyebrow">09 · Action plan</p>
+      <h2>Who does what, by when</h2>
+      <div class="toolbar">
+        
+        <select id="stream" aria-label="Filter by workstream"></select>
+        <button class="btn small" id="csv">Export CSV</button>
+      </div>
+      <p class="muted">Change a status and it is saved in this browser.</p>
+      <div class="scroll"><table id="actionTable"><thead><tr><th>Action</th><th>Owner</th><th>Month</th><th>Workstream</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="toolkit">
+      <p class="eyebrow">10 · Product manager toolkit <span class="tag">draft</span></p>
+      <h2>Everything the PM keeps in one place</h2>
+
+      <details open><summary>One-page PRD</summary>
+        <div class="grid two">
+          <div><h4>Goal</h4><p>Verified, recorded entry for every truck and driver, without longer queues.</p>
+            <h4>Users</h4><p>Plant head, transporter, guard, driver, civil and IT teams.</p>
+            <h4>In scope</h4><p>Checklist master, driver master, pre-dispatch check, number plate detection, AI and guard verification, gate-in eligibility, reports.</p></div>
+          <div><h4>Out of scope (phase 1)</h4><p>Barrier auto-open without a guard, loading bay scheduling, weighbridge changes.</p>
+            <h4>Non-functional</h4><p>Works offline at gate, result in seconds, role-based access, audit log, ID numbers masked.</p>
+            <h4>Open questions</h4><p>Who can override a failed driver? How long are face images kept? What happens when AI and guard disagree?</p></div>
+        </div>
+      </details>
+      <details><summary>User stories and acceptance criteria</summary>
+        <div class="scroll"><table id="stories"><thead><tr><th>As a</th><th>I want to</th><th>So that</th><th>Accepted when</th><th>Priority</th></tr></thead><tbody></tbody></table></div></details>
+      <details><summary>RACI (R does it, A owns it, C consulted, I informed)</summary><div class="scroll"><table id="raci"></table></div></details>
+      <details><summary>Risk register</summary>
+        <div class="scroll"><table id="risks"><thead><tr><th>Risk</th><th>Chance</th><th>Impact</th><th>Plan</th></tr></thead><tbody></tbody></table></div></details>
+    </section>
+
+    <section id="dashboard">
+      <p class="eyebrow">11 · Dashboard</p>
+      <h2>Screenshots and demo video</h2>
+
+      <div class="video card">
+        <video id="demo" controls preload="metadata"></video>
+        <label class="btn ghost small">Try another video<input type="file" id="videoInput" accept="video/*" hidden></label>
+      </div>
+
+      <h3>Screenshots</h3>
+      <label class="drop" id="drop">
+        <input type="file" id="shotInput" accept="image/*" multiple hidden>
+        <b>➕ Add dashboard screenshots</b><span>Drag images here or click. They stay in this browser until you reload.</span>
+      </label>
+      <div class="gallery" id="gallery"></div>
+
+      <h3>How to implement it permanently</h3>
+      <div class="grid two">
+        <div class="card"><h4>Add a screenshot</h4>
+          <p>1. Copy the image into <code>media/</code>.</p><p>2. Add one line to <code>screens</code> in <code>script.js</code>, using its <code>media/</code> path as the address:</p>
+<pre>["media/yard.jpg", "Live yard view"]</pre></div>
+        <div class="card"><h4>Put a video on a dashboard</h4>
+          <p>Save an MP4 (H.264) in <code>media/</code> and use:</p>
+<pre>&lt;video controls preload="metadata"
+       poster="media/poster.webp"
+       src="media/demo.mp4"&gt;&lt;/video&gt;</pre>
+          <p>Jump to a chapter:</p>
+<pre>const v = document.querySelector("video");
+v.currentTime = 96.9;  // gate dashboard
+v.play();</pre></div>
+      </div>
+      <p class="muted">Inside the real FiRLO dashboard: host the MP4 on your server or CDN, show it in a "Help / Product tour" card, do not autoplay with sound, and limit access to signed-in users if the screens are internal.</p>
+    </section>
+  </main>
+
+  <dialog id="lightbox"><button id="close" aria-label="Close">✕</button><img id="big" alt=""><p id="cap"></p></dialog>
+
+<script>
+/* All website code. Screenshot and video paths are listed at the very bottom. */
+document.addEventListener("DOMContentLoaded", () => {
+const demo = document.querySelector("#demo");
+demo.poster = ASSETS.poster;
+demo.src = ASSETS.video;
+
+/* ===== data.js ===== */
+/*
+  All page content lives here. Edit this file to make the case study yours.
+  draft: true  = proposed by the assistant, NOT something seen in the demo video. Confirm, edit or delete it.
+*/
+window.SF = {
+  problem: {
+    statement: "Before this project, any vehicle could enter the plant without a health check, such as whether the headlights worked. Drivers could enter after drinking alcohol, which caused accidents, and unverified drivers could get in, which affected plant security.",
+    hmw: "How might we make sure only a safe vehicle and an eligible driver enter the plant, with proof of every check, without slowing the gate?",
+    pains: [
+      ["Unchecked vehicles", "Vehicles entered without anyone confirming their health, such as headlights."],
+      ["Drunk driving", "Drivers could enter after drinking alcohol, which caused accidents."],
+      ["Unverified drivers", "Other people could drive in because drivers were not verified."],
+      ["Plant issues", "These gaps created repeated safety and security problems in the plant."]
+    ]
+  },
+
+  research: [
+    { step: "Observe the gate", method: "Shadow 2 shifts (day and night). Time each truck from arrival to entry.", ask: "What is checked? What is skipped at peak?", out: "As-is flow, baseline entry time" },
+    { step: "Interview users", method: "30-minute talks with plant head, transporters, guards, drivers, safety officer.", ask: "Where does it go wrong? What do you do when it does?", out: "Pain points, personas" },
+    { step: "Audit records", method: "Collect registers, incident reports, licence and fitness files.", ask: "How often are documents expired or missing?", out: "Compliance gap list" },
+    { step: "Walk the site", method: "With the civil and electrical engineers, mark lane, booth, power, network and camera positions.", ask: "Where can a truck stop safely? Dust, night light, rain?", out: "Gate layout sketch, civil scope" },
+    { step: "Study options", method: "Compare paper checklist, app-only, app + camera AI, full automation with barrier.", ask: "Cost, speed, reliability, effort to adopt?", out: "Chosen solution and why" },
+    { step: "Prototype and test", method: "Clickable screens, then a one-lane trial with real guards.", ask: "Can a guard finish a check in gloves, in sunlight, in under 2 minutes?", out: "Fix list before build" }
+  ],
+
+  options: [
+    ["Manual guard check", "Simple, no new equipment", "Did not reliably stop unfit vehicles, drunk or unverified drivers", "Rejected"],
+    ["App with AI verification", "Checks vehicle and driver with a record", "Needs app, cameras and gate equipment", "Chosen"]
+  ],
+
+  personas: [
+    { id: "plant", name: "Arvind", role: "Plant Head (Admin)", icon: "🏭", color: "#f2b90f",
+      about: "Owns plant safety and dispatch targets.", goals: ["No unsafe entry", "Audit-ready records", "No gate queue"],
+      pains: ["Learns of problems after the incident", "Reports are stitched by hand"], needs: ["One checklist standard", "Live status and reports"],
+      quote: "Show me proof, not promises.", tech: "Laptop, medium-high",
+      journey: [
+        ["Define", "Creates checklist items in Admin Portal", "Are we covering the real risks?", 3, "Start from a template of critical items"],
+        ["Publish", "Marks items mandatory or optional", "Will transporters follow this?", 3, "Preview what transporters and guards see"],
+        ["Monitor", "Watches gate dashboard", "Who is blocked and why?", 4, "Show block reason in one line"],
+        ["Review", "Opens reports, compares transporter vs AI", "Is the AI wrong or the truck?", 2, "Image evidence and mismatch reasons"],
+        ["Improve", "Changes checklist, talks to transporters", "Is it getting better?", 4, "Monthly compliance trend"] ] },
+    { id: "trans", name: "Meena", role: "Transporter (Fleet Manager)", icon: "🚚", color: "#38bdf8",
+      about: "Runs a fleet and must get trucks loaded on time.", goals: ["No rejection at gate", "Documents always valid"],
+      pains: ["Truck turned back costs a day", "Expiry dates tracked in Excel"], needs: ["Fast checklist", "Expiry reminders"],
+      quote: "Tell me before the truck leaves, not at the gate.", tech: "Desktop and phone, medium",
+      journey: [
+        ["Onboard", "Registers drivers and uploads documents", "So many fields.", 2, "Scan documents to auto-fill; bulk upload"],
+        ["Pre-dispatch", "Fills vehicle checklist", "I will just tick OK.", 3, "Require photos for critical items"],
+        ["Dispatch", "Sends truck to plant", "Did I miss anything?", 3, "Readiness badge before departure"],
+        ["Gate result", "Gets pass or fail", "Why was it held?", 2, "Instant alert with the failed item"],
+        ["Fix", "Repairs or renews and resubmits", "Now it is clear.", 4, "Expiry reminders at 30, 15 and 7 days"] ] },
+    { id: "guard", name: "Ramesh", role: "Security Guard", icon: "🛡️", color: "#34d399",
+      about: "Works the gate in shifts, in dust, heat and night.", goals: ["Clear yes or no", "No arguments with drivers"],
+      pains: ["Pressure to let trucks through", "Small screens, poor light"], needs: ["Big buttons", "Photo evidence", "Offline mode"],
+      quote: "If the system says why, the driver stops arguing with me.", tech: "Android phone, basic-medium",
+      journey: [
+        ["Arrival", "Truck detected, trip opens in app", "Is this the right truck?", 3, "Show plate photo beside number"],
+        ["Verify", "Checks items marked by transporter and AI", "Too many taps in a queue.", 2, "Show only mismatches first"],
+        ["Exception", "Overrides, adds photo and remark", "Will I be blamed?", 2, "Reason codes and supervisor approval"],
+        ["Decide", "Allows or holds the truck", "I am confident.", 4, "Green or red full-screen result"],
+        ["Handover", "Ends shift", "What is still pending?", 3, "Shift summary"] ] },
+    { id: "driver", name: "Gurdeep", role: "Truck Driver", icon: "🧑‍✈️", color: "#fb7185",
+      about: "Long hours on the road, prefers Hindi or Punjabi.", goals: ["Enter fast", "Fair treatment"],
+      pains: ["Long waits", "Does not know why stopped"], needs: ["Voice and screen guidance", "Privacy of ID and face data"],
+      quote: "Just tell me what to do next.", tech: "Basic smartphone, low",
+      journey: [
+        ["Register", "Gives licence, ID, medical, training", "Why do they need all this?", 2, "Explain use and take consent"],
+        ["Arrive", "Stops at the marked point", "Where do I stand?", 2, "Painted stop line, signboard, voice"],
+        ["Identify", "Face check and alcohol test", "Is the machine correct?", 2, "Retry and manual fallback"],
+        ["Result", "Sees eligible or not", "Good, or what now?", 4, "Local-language reason and next step"],
+        ["Exit queue", "Proceeds to loading", "Faster than before.", 5, "Show bay number"] ] },
+    { id: "civil", name: "Sanjay", role: "Plant Civil Engineer", icon: "🏗️", color: "#a78bfa",
+      about: "Turns the gate into a place where the system can work.", goals: ["Safe lane", "No rework", "Minimal gate shutdown"],
+      pains: ["Software team asks for changes after concrete is poured"], needs: ["Frozen drawings", "Device specs early"],
+      quote: "Give me camera height and cable points before I dig.", tech: "Drawings and site tablet",
+      journey: [
+        ["Survey", "Measures lane, turning radius, drainage", "Can a loaded truck stop here?", 3, "Joint site walk with software team"],
+        ["Design", "Prepares layout and foundations", "Specs still changing.", 2, "Device spec sheet with sign-off date"],
+        ["Build", "Ducts, poles, booth, markings", "Monsoon and traffic delays.", 2, "Work in phases, keep one lane open"],
+        ["Install", "Mounts devices with vendor", "Alignment issues.", 3, "Camera angle test before final fix"],
+        ["Handover", "As-built drawings and AMC", "Who maintains this?", 4, "Cleaning and maintenance schedule"] ] }
+  ],
+
+  flow: [
+    ["Plant head", "Defines checklist", "Admin Portal"],
+    ["Transporter", "Registers driver, verifies vehicle", "Transporter Portal"],
+    ["Gate camera", "Reads number plate, opens trip", "ANPR"],
+    ["AI", "Checks the checklist items", "Vision"],
+    ["Guard", "Confirms or overrides", "Guard App"],
+    ["Dashboard", "Documents, medical, face, alcohol", "Gate-In"],
+    ["Management", "Reports and mismatches", "Admin Reports"]
+  ],
+
+  /* Gantt: [track, task, startMonth (1 = Jan 2026), durationMonths, dependsOn] */
+  gantt: [
+    ["Product", "Research", 1, 1, ""],
+    ["Product", "Requirements, design and screens", 2, 1, "Research"],
+    ["Software", "Software development", 3, 4, "Design"],
+    ["Civil", "Civil works (parallel)", 3, 4, "Design"],
+    ["Joint", "Testing at one gate", 7, 1, "Development and civil"],
+    ["Joint", "Go-live (August 2026)", 8, 1, "Testing"]
+  ],
+
+  civil: [
+    ["Gate lane", "Level stop bay, wheel stoppers, painted stop line, drainage"],
+    ["Camera poles", "Front and side poles, height and angle fixed by trial shots, anti-vibration base"],
+    ["Lighting", "Even night lighting, no glare on number plates"],
+    ["Guard booth", "Shade, charging, screen, emergency stop"],
+    ["Alcobooth and face recognition", "Alcohol test booth and face camera, weather cover, safe walking path"],
+    ["Boom barrier", "Loop detector or sensor, manual release for emergencies"],
+    ["Power", "Separate circuit, UPS backup, earthing, surge protection"],
+    ["Network", "Fibre or LAN to server, Wi-Fi/4G backup, IP65 cabinets"],
+    ["Safety", "Signboards, speed breakers, pedestrian barrier, PPE during works"],
+    ["Upkeep", "Weekly lens cleaning (cement dust), AMC, spare device"]
+  ],
+
+  devSteps: [
+    ["Plan", "Freeze scope with MoSCoW, write user stories and acceptance criteria."],
+    ["Design", "Wireframes for 3 surfaces: Admin web, Transporter web, Guard app."],
+    ["Build", "2-week sprints. APIs first, then screens, then camera and AI."],
+    ["Test", "Unit, API, device and night-time gate tests. Security and privacy review."],
+    ["Release", "Feature flags per plant, staged rollout, rollback plan."],
+    ["Learn", "Read KPIs weekly, log AI mistakes, retrain and reprioritise."]
+  ],
+
+  stories: [
+    ["Plant head", "create a checklist item with type and mandatory flag", "every vehicle is checked the same way", "Item appears in transporter and guard views; a mandatory item cannot be skipped", "Must"],
+    ["Transporter", "submit a vehicle checklist before dispatch", "I avoid rejection at the gate", "All mandatory items need a mark; time and user are stored", "Must"],
+    ["Transporter", "get expiry reminders", "drivers never arrive with old documents", "Alerts at 30, 15 and 7 days", "Should"],
+    ["Guard", "see mismatches first", "I clear trucks quickly", "Mismatched items are on top; override needs a remark", "Must"],
+    ["Guard", "work when the network drops", "the gate never stops", "Actions queue and sync without duplicates", "Must"],
+    ["Driver", "see the reason in my language", "I know what to do", "Reason shown in Hindi, Punjabi or English", "Should"],
+    ["Plant head", "compare transporter and AI marks with photos", "I can trust or correct the result", "Each mismatch shows image and final decision", "Must"],
+    ["Admin", "open the barrier automatically", "entry is faster", "Only after AI accuracy target is met for 4 weeks", "Won't (yet)"]
+  ],
+
+  raci: {
+    cols: ["PM", "Dev lead", "Civil", "Plant head", "Security", "Transporter"],
+    rows: [
+      ["Scope and priority", "A", "C", "C", "C", "I", "I"],
+      ["Software build", "C", "A/R", "I", "I", "I", "I"],
+      ["Gate civil works", "C", "C", "A/R", "C", "C", "I"],
+      ["Device installation", "A", "R", "R", "I", "C", "I"],
+      ["UAT", "A", "R", "C", "C", "R", "R"],
+      ["Training", "A", "C", "I", "C", "R", "R"],
+      ["Go / No-go", "R", "C", "C", "A", "C", "I"]
+    ]
+  },
+
+  risks: [
+    ["AI disagrees with transporter often (the demo report shows 5 of 7 items)", "High", "High", "Collect labelled gate photos, set an accuracy bar per item, guard decides until it is met"],
+    ["Cement dust and night light blur cameras", "High", "Medium", "Enclosures, lighting, cleaning schedule"],
+    ["Civil work late, devices wait", "Medium", "High", "Freeze specs early, order long-lead items, bench-test software in office"],
+    ["Network outage at gate", "Medium", "High", "Offline mode, UPS, 4G backup"],
+    ["Face, ID and health data misuse", "Medium", "High", "Consent, masking of Aadhaar, access roles, retention limit, DPDP Act review"],
+    ["Guards and drivers resist", "Medium", "Medium", "Local-language training, show time saved, champions per shift"]
+  ],
+
+  metrics: [
+    ["North star", "Vehicles entering with a complete, verified check", "Target 98%"],
+    ["Speed", "Gate check completion time", "Achieved: within 4 min"],
+    ["Readiness", "Trucks submitted before arrival", "Target 90%"],
+    ["AI quality", "AI result matches guard decision, per item", "Target 95%"],
+    ["Compliance", "Entries with expired documents", "Target 0"],
+    ["Adoption", "Guard checks done in app, not paper", "Target 100%"],
+    ["Reliability", "Gate system uptime", "Target 99.5%"]
+  ],
+
+  cadence: [
+    ["Daily", "15-min stand-up: blockers from dev and civil together"],
+    ["Weekly", "Site and sprint review, RAID log, KPI check"],
+    ["Fortnightly", "Demo to plant head, reprioritise backlog"],
+    ["Monthly", "Steering review: budget, timeline, risks, rollout decision"]
+  ],
+
+  phases: [
+    ["0. Lab", "Test with recorded gate footage", "All must-have stories pass"],
+    ["1. Shadow", "Run beside the manual process on one lane; system does not block trucks", "2 weeks stable, mismatch reasons logged"],
+    ["2. Pilot", "One gate, selected transporters; system is the record", "Check time and AI targets met"],
+    ["3. Plant", "All transporters and shifts", "Adoption 100%, support tickets falling"],
+    ["4. Scale", "Next plants using the same kit", "Steering approval"]
+  ],
+
+  goNoGo: ["All must-have stories signed off", "Gate devices tested day and night", "Offline mode tested", "Privacy consent and access roles live", "Guards and transporters trained", "Rollback to manual register ready", "Support owner and on-call named"],
+
+  /* Action plan: [action, owner, month 2026, workstream] */
+  actions: [
+    ["Shadow gate shifts and time entries", "PM", "Jan", "Research"],
+    ["Interview the five user groups", "PM", "Jan", "Research"],
+    ["Audit registers and documents", "Safety officer", "Jan", "Research"],
+    ["Write PRD and get sign-off", "PM", "Feb", "Product"],
+    ["Wireframe and test with guards", "Designer", "Feb", "Product"],
+    ["Survey gate and draft layout", "Civil", "Jan", "Civil"],
+    ["Share device spec sheet", "Dev lead", "Feb", "Software"],
+    ["Approve drawings and vendor", "Plant head", "Mar", "Civil"],
+    ["Build checklist and driver master", "Dev team", "Mar-Jun", "Software"],
+    ["Collect labelled gate images", "Dev team", "Mar-Jun", "Software"],
+    ["Finish lane, ducts, booth", "Civil", "Mar-Jun", "Civil"],
+    ["Release guard app to test", "Dev team", "Mar-Jun", "Software"],
+    ["Install cameras, kiosk, barrier", "Vendor", "Mar-Jun", "Civil"],
+    ["End-to-end gate testing", "QA", "Jul", "Joint"],
+    ["Train guards and transporters", "PM", "Jul", "Launch"],
+    ["Shadow run and go/no-go", "Plant head", "Jul", "Launch"],
+    ["Go live with hypercare", "All", "Aug", "Launch"]
+  ],
+
+  /* Screenshots already extracted (private fields blurred). Replace the files to update. */
+  screens: [
+    [ASSETS["screens/admin"], "Admin Portal: checklist master"],
+    [ASSETS["screens/transporter"], "Transporter Portal: vehicle checklist"],
+    [ASSETS["screens/driver"], "Transporter Portal: driver registration"],
+    [ASSETS["screens/guard"], "Guard app: gate check"],
+    [ASSETS["screens/gate"], "Gate-In dashboard: driver eligibility"],
+    [ASSETS["screens/report"], "Admin reports: transporter vs AI"]
+  ],
+
+  chapters: [["Intro", 0], ["Problem", 7.2], ["Admin", 21.8], ["Transporter", 37.6], ["Driver", 51.9], ["Arrival", 67.8], ["Guard app", 81.7], ["Gate dashboard", 96.9], ["Reports", 113.9], ["Contact", 128.9]]
+};
+
+;
+/* ===== details.js ===== */
+/* Detailed explanation for each section: [heading, text]. Edit freely. These are drafts to confirm. */
+window.SF_DETAILS = {
+  problem: [
+    ["Situation today", "A truck arrives at the gate, the guard looks at the vehicle and driver and lets it in or stops it. There is no fixed list, and nothing is written in a way that can be searched later."],
+    ["Who is affected", "Plant management carries the safety risk. Guards carry the blame. Transporters lose time when a truck is turned back. Drivers wait without knowing why."],
+    ["Root causes", "No agreed checklist, documents kept in separate files, checks done only at the gate, and no single record joining vehicle, driver and result."],
+    ["What success looks like", "Every entry has a checklist, a driver status, the name of who decided and the time. Problems are found before dispatch where possible."],
+    ["Not the problem we solve first", "Loading bay scheduling, weighbridge and billing stay outside phase 1, to keep the first release small."]
+  ],
+  research: [
+    ["Order of work", "Observe first, then interview, then audit records. Watching before asking shows what people really do, not what the rule says they do."],
+    ["What to capture", "Time per truck, trucks per shift, reasons for rejection, missing documents, network and light at the gate."],
+    ["Turning notes into decisions", "Write each finding as: who, what happened, how often, what it costs. Group findings, then rank by safety risk first and frequency second."],
+    ["How the solution is chosen", "Each option is judged on safety, speed, cost, effort and whether guards will use it. Checklist plus AI plus guard override wins because a person still decides while AI accuracy is unproven."],
+    ["Exit criteria", "Research is done when the top five problems are agreed with the plant head and each has a number to improve."]
+  ],
+  personas: [
+    ["Why personas", "Each feature must answer to a real person. If no persona needs it, it waits."],
+    ["How to validate", "Interview at least a few people per role across shifts, then correct goals, frustrations and tools used."],
+    ["Design consequences", "Guard: large buttons and offline use. Driver: local language and voice. Transporter: fast entry and reminders. Plant head: reports with proof. Civil engineer: frozen device specs."]
+  ],
+  journey: [
+    ["How to read it", "Columns are stages in time. Rows show actions, thoughts, feeling and the improvement opportunity."],
+    ["Where to focus", "The lowest points of the line are the biggest risks to adoption. Turn each into a backlog item with an owner."],
+    ["Joined-up view", "Plant head defines the list, transporter fills it, truck arrives, camera and AI check, guard decides, driver is cleared, reports return to the plant head."]
+  ],
+  solution: [
+    ["1. Define", "The plant head creates checklist items with a name, type, mandatory or optional flag and an optional reference image."],
+    ["2. Prepare", "The transporter registers drivers with licence, ID, training and medical documents, then marks the vehicle checklist before dispatch."],
+    ["3. Detect", "At the gate a number plate camera identifies the truck and opens its verified checklist."],
+    ["4. Verify", "AI marks what it can see. The guard reviews, overrides where needed, and adds a photo and remark."],
+    ["5. Clear the driver", "Documents, medical fitness, face identification and alcohol test must all pass before the driver is eligible."],
+    ["6. Report", "Transporter and AI marks sit side by side, so mismatches are followed up and the checklist improves."],
+    ["When something fails", "Camera misses the plate: guard types it. Network drops: app queues data. AI is unsure: guard decides. A device breaks: use the paper register and enter it later."]
+  ],
+  roadmap: [
+    ["Planning", "Start from the outcome, split it into features, size them with developers, and place dependencies before dates."],
+    ["Development", "Run 2-week sprints: plan, build, test, demo. Data model and APIs come first: checklist, driver, vehicle, trip, check result, user."],
+    ["Civil works", "Site survey, layout drawing, quantity estimate (BOQ), approval, vendor, excavation and ducts, foundations, booth, cabling, mounting, testing, as-built drawings."],
+    ["Keeping both in step", "One shared plan and one weekly meeting. Software tells civil the camera height, distance, power and network needs; civil tells software when the site is ready to test."],
+    ["Critical path", "Device specs, drawing approval, lane and ducts, camera installation, integration test. A delay in any of these moves go-live."]
+  ],
+  tracking: [
+    ["Board", "Each item moves Backlog, Ready, In progress, Review, Test, Done. Done means tested and accepted, not only coded."],
+    ["Civil progress", "Track by milestone with a dated site photo: ducts, foundations, booth, cables, devices."],
+    ["RAID log", "Risks, assumptions, issues and dependencies, each with an owner and next action."],
+    ["Weekly status", "Report green, amber or red with reason: done this week, next week, blockers, decision needed."],
+    ["Change control", "A new request is written down, sized, and either swapped for another item or moved to a later phase."]
+  ],
+  launch: [
+    ["Before launch", "Test plan passed, data loaded (vehicles, drivers, users), devices tested day and night, training done, support contacts shared."],
+    ["Launch day", "PM, developer and civil/device engineer on site. Manual register ready. Check each failed entry and record why."],
+    ["After launch", "Daily review for 3 weeks, fix the top issues, compare KPIs with the baseline, then decide on the next phase."],
+    ["Releasing later features", "Put behind a feature flag, try with one gate or one transporter, watch the numbers, then widen."]
+  ],
+  actions: [
+    ["How to use", "Change a status as work moves; the bar updates. Filter by workstream and export CSV for a steering meeting."],
+    ["Rules", "One owner per action, a month due, and a visible blocked state. Replace role names with real people."]
+  ],
+  toolkit: [
+    ["PRD", "States the problem, users, scope, what is excluded and open questions. It changes only by agreement."],
+    ["User stories", "Each has a role, a need, a reason and a test that shows it works."],
+    ["RACI", "One person is accountable for each activity, which stops decisions getting stuck."],
+    ["Privacy", "Face images, ID numbers, medical and alcohol results are sensitive: take consent, mask IDs, limit access, set a delete date and get legal review."]
+  ],
+  dashboard: [
+    ["Screenshots", "Six screens from the demo with private fields blurred. Click one to enlarge."],
+    ["Video", "The 2:17 demo."],
+    ["Putting it in a live product", "Host the video on your server, add a Product tour card, load it only when opened, add captions, and restrict it to signed-in users."]
+  ]
+};
+
+;
+/* ===== app.js ===== */
+(() => {
+  const D = window.SF;
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, html, cls) => { const e = document.createElement(tag); if (html !== undefined) e.innerHTML = html; if (cls) e.className = cls; return e; };
+  const fill = (sel, items, make) => { const box = $(sel); box.replaceChildren(...items.map(make)); };
+  const rows = (sel, data) => fill(sel, data, (r) => el("tr", r.map((c) => `<td>${c}</td>`).join("")));
+  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+  // Problem, research, options
+  $("#statement").textContent = D.problem.statement;
+  $("#hmw").textContent = D.problem.hmw.replace(/^How might we /, "");
+  fill("#pains", D.problem.pains, ([t, d]) => el("div", `<b class="big">${t}</b>${d}`, "card"));
+  fill("#researchList", D.research, (r) => el("li", `<b>${r.step}</b><br>${r.method}<small>Ask: ${r.ask}</small><small>Output: <b>${r.out}</b></small>`));
+  rows("#options tbody", D.options);
+  [...$("#options tbody").rows].forEach((tr, i) => D.options[i][3] === "Chosen" && tr.classList.add("chosen"));
+
+  // Detailed explanation at the end of each section
+  Object.entries(window.SF_DETAILS).forEach(([id, items]) => {
+    const box = el("details", `<summary>In detail</summary><dl>${items.map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join("")}</dl>`, "more");
+    box.open = true;
+    document.getElementById(id).append(box);
+  });
+
+  // Process flow, every step visible
+  fill("#flow", D.flow, ([who, what, where], i) => el("li", `<b>${i + 1}</b><strong>${who}</strong><p>${what}</p><small>${where}</small>`));
+
+  // Timeline as a plain table
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"];
+  rows("#gantt", D.gantt.map(([track, name, s, d]) => [name, track, d > 1 ? `${MONTHS[s - 1]} to ${MONTHS[s + d - 2]}` : MONTHS[s - 1]]));
+
+  fill("#devSteps", D.devSteps, ([a, b]) => el("li", `<b>${a}:</b> ${b}`));
+  fill("#civil", D.civil, ([a, b]) => el("li", `<b>${a}:</b> ${b}`));
+  fill("#cadence", D.cadence, ([a, b]) => el("div", `<b class="big">${a}</b>${b}`, "card"));
+  fill("#metrics", D.metrics, ([a, b, c]) => el("div", `<h4>${a}</h4><p>${b}</p><b class="big">${c}</b>`, "card"));
+  fill("#phases", D.phases, ([a, b, c]) => el("div", `<b>${a}</b><p>${b}</p><small>Exit: ${c}</small>`, "card"));
+
+  // Go / No-go
+  const checked = load("sf-gonogo", {});
+  function verdict() {
+    const left = D.goNoGo.filter((g) => !checked[g]).length;
+    $("#verdict").textContent = left ? `NO-GO: ${left} item(s) open` : "GO ✅";
+    $("#verdict").classList.toggle("go", !left);
+  }
+  fill("#gonogo", D.goNoGo, (g) => {
+    const l = el("label", `<input type="checkbox" ${checked[g] ? "checked" : ""}> ${g}`);
+    l.firstChild.onchange = (e) => { checked[g] = e.target.checked; save("sf-gonogo", checked); verdict(); };
+    return l;
+  });
+  verdict();
+
+  // Action plan
+  const STATUS = ["To confirm", "Not started", "In progress", "Blocked", "Done"];
+  const DONE = [0, 1, 2, 4, 5, 8, 10, 12, 13, 16]; // confirmed by the project manager
+  const status = { ...Object.fromEntries(DONE.map((i) => [D.actions[i][0], "Done"])), ...load("sf-status", {}) };
+  const streams = ["All workstreams", ...new Set(D.actions.map((a) => a[3]))];
+  $("#stream").append(...streams.map((s) => new Option(s)));
+  function actions() {
+    const f = $("#stream").value;
+    fill("#actionTable tbody", D.actions.filter((a) => f === streams[0] || a[3] === f), (a) => {
+      const tr = el("tr", a.map((c) => `<td>${c}</td>`).join("") + "<td></td>");
+      const sel = el("select");
+      sel.setAttribute("aria-label", "Status of " + a[0]);
+      sel.append(...STATUS.map((s) => new Option(s)));
+      sel.value = status[a[0]] || STATUS[0];
+      sel.onchange = () => { status[a[0]] = sel.value; save("sf-status", status); };
+      tr.lastChild.append(sel);
+      return tr;
+    });
+  }
+  $("#stream").onchange = actions;
+  actions();
+  $("#csv").onclick = () => {
+    const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
+    const csv = [["Action", "Owner", "Month", "Workstream", "Status"], ...D.actions.map((a) => [...a, status[a[0]] || STATUS[0]])].map((r) => r.map(q).join(",")).join("\r\n");
+    const link = el("a");
+    link.href = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv" }));
+    link.download = "smartfleet-action-plan.csv";
+    link.click();
+    URL.revokeObjectURL(link.href);
+  };
+
+  // PM toolkit
+  rows("#stories tbody", D.stories);
+  rows("#risks tbody", D.risks);
+  $("#raci").innerHTML = `<thead><tr><th>Activity</th>${D.raci.cols.map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${D.raci.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+
+  // Dashboard: gallery, uploads, video
+  function addShot(src, caption) {
+    const f = el("figure");
+    const img = el("img"); img.src = src; img.alt = caption;
+    const cap = el("figcaption"); cap.textContent = caption;
+    f.append(img, cap);
+    f.tabIndex = 0;
+    const open = () => { $("#big").src = src; $("#big").alt = caption; $("#cap").textContent = caption; $("#lightbox").showModal(); };
+    f.onclick = open;
+    f.onkeydown = (e) => e.key === "Enter" && open();
+    $("#gallery").append(f);
+  }
+  D.screens.forEach(([s, c]) => addShot(s, c));
+  const addFiles = (files) => [...files].filter((f) => f.type.startsWith("image/")).forEach((f) => addShot(URL.createObjectURL(f), f.name));
+  $("#shotInput").onchange = (e) => addFiles(e.target.files);
+  const drop = $("#drop");
+  ["dragover", "dragenter"].forEach((n) => drop.addEventListener(n, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+  drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); addFiles(e.dataTransfer.files); });
+  $("#close").onclick = () => $("#lightbox").close();
+
+  const video = $("#demo");
+  $("#videoInput").onchange = (e) => { const f = e.target.files[0]; if (f) { video.src = URL.createObjectURL(f); video.removeAttribute("poster"); } };
+
+})();
+
+;
+/* ===== research.js ===== */
+/* Detailed research walkthrough. Written as a proposed process: change it to match what you really did,
+   and type your real results into "My findings" on the page. */
+(() => {
+  const STEPS = [
+    { title: "1. Observe the gate", when: "January 2026", with: "",
+      why: "I watch first, so I learn what really happens before anyone tells me what should happen.",
+      how: [
+        "I get permission from the plant head and safety officer, and wear PPE.",
+        "I stand where I can see the gate without blocking trucks, and tell the guard I am studying the process, not judging them.",
+        "For each truck I note arrival time, start of check, end of check and entry time.",
+        "I note what the guard looks at, in which order, and what gets skipped when the queue grows.",
+        "I note every stop, argument, phone call and register entry.",
+        "I repeat on a night shift to see lighting, dust and tiredness.",
+        "At the end of each shift I read my notes back to the guard to correct mistakes."],
+      table: [["Record", "Why it matters"], ["Waiting and checking time per truck", "Baseline for the speed target"], ["Items checked and skipped", "Shows the real checklist"], ["Rejections and reasons", "Shows the common failures"], ["Night light and dust", "Decides camera and lighting needs"]],
+      out: "As-is process map, baseline gate time, list of skipped checks" },
+    { title: "2. Interview the users", when: "January 2026", with: "11 people at one plant: 1 plant head, 3 guards, 2 transporters, 5 drivers",
+      why: "Observation shows what happens. Interviews explain why.",
+      how: [
+        "I list the roles and plan several people per role across shifts.",
+        "I write an open question guide, with no question that suggests my solution.",
+        "I invite each person, say why, how long, and that they may stop at any time.",
+        "I warm up: tell me about your day.",
+        "I ask for a story: tell me about the last time a truck was stopped.",
+        "I dig with why, what happened next, and what did you do.",
+        "I ask what they would change, then listen without pitching.",
+        "Within a day I write notes: quote, problem, frequency, impact.",
+        "I group similar notes (affinity mapping) and turn the groups into personas and pain points."],
+      table: [["Role", "Sample questions"], ["Plant head", "What risk worries you most? What proof do you need after an incident?"], ["Transporter", "When was a truck last rejected? What did it cost?"], ["Guard", "What do you check first? When is it hard to say no?"], ["Driver", "What happens from arrival to entry? What confuses you?"]],
+      out: "Interview notes, personas, ranked pain points" },
+    { title: "3. Audit the records", when: "January 2026", with: "",
+      why: "Records show how often a problem happens, not only how it feels.",
+      how: [
+        "I list the sources: gate register, incident reports, driver licences, medical and training certificates, vehicle RC, fitness, insurance and pollution papers.",
+        "I ask for access and agree how private data is protected. I copy counts, not ID numbers.",
+        "I pick a fair sample, for example the last 3 months.",
+        "For each record I mark: present, missing, expired or unreadable.",
+        "I compare gate entries with document validity to find entries that should have been stopped.",
+        "I total the gaps by type and by transporter."],
+      table: [["Check", "Question"], ["Completeness", "Is every entry filled?"], ["Validity", "Was the document valid on the entry date?"], ["Traceability", "Can I tell who approved it?"], ["Retrieval", "How long does it take to find one record?"]],
+      out: "Compliance gap report with counts" },
+    { title: "4. Walk the site", when: "January 2026", with: "",
+      why: "Software fails if the gate cannot hold the devices or the trucks.",
+      how: [
+        "I walk the route of a truck from the public road to the loading area.",
+        "I mark where a truck can stop safely and where a queue can form.",
+        "I measure lane width, turning space and slope with the civil engineer.",
+        "I mark camera, kiosk, booth and barrier positions.",
+        "I check power source, earthing, UPS space, network route and mobile signal.",
+        "I look for drainage, dust, sun glare, night light and vehicle impact risk.",
+        "I photograph each point, draw a sketch and list the civil work needed."],
+      table: [["Point", "Decision needed"], ["Stop line", "Plate and vehicle visible to cameras"], ["Camera pole", "Height, angle, foundation"], ["Booth and kiosk", "Shade, power, safe driver path"], ["Cable route", "Trench or overhead, protection"]],
+      out: "Gate layout sketch, device list, civil scope and rough cost" },
+    { title: "5. Study the options", when: "January 2026", with: "",
+      why: "I compare choices openly, so the decision can be defended.",
+      how: [
+        "I write the problem and the must-haves first.",
+        "I list options from the simplest to the most automated.",
+        "I agree criteria and weights with the plant head before scoring.",
+        "Each option is scored 1 to 5 with developers and civil.",
+        "I check the biggest unknown with a small test, such as plate reading on real gate footage.",
+        "I recommend one option, say what is left for later, and get sign-off."],
+      out: "Decision note with scores, risks and sign-off" },
+    { title: "6. Prototype and test", when: "2026", with: "",
+      why: "Finding a problem on a sketch is far cheaper than finding it after build.",
+      how: [
+        "I draw the screens for guard, transporter and admin.",
+        "I make a clickable prototype.",
+        "I give users a task, for example: clear this truck, and stay silent while they try.",
+        "I test in sunlight and with gloves.",
+        "I note time taken, wrong taps and questions asked.",
+        "I fix the top issues and test again before the build starts."],
+      out: "Tested screens and a fix list feeding the backlog" }
+  ];
+  const make = (tag, html, cls) => { const e = document.createElement(tag); e.innerHTML = html || ""; if (cls) e.className = cls; return e; };
+  const table = (r) => `<div class="scroll"><table><thead><tr>${r[0].map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${r.slice(1).map((x) => `<tr>${x.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const box = make("div", "", "research");
+  box.append(make("p", "My process: observe → interview → audit → walk the site → compare options → test.. I completed all six steps. <b>The detailed actions inside each step are a typical method</b>, not a diary of the visits.", "muted"));
+  STEPS.forEach((s, i) => {
+    const d = make("details", `<summary>${s.title} <span class="tag">${s.when}</span></summary>
+      <p><b>Why:</b> ${s.why}</p>${s.with ? `<p><b>Who:</b> ${s.with}</p>` : ""}
+      <h4>Method, step by step</h4><ol class="bul">${s.how.map((h) => `<li>${h}</li>`).join("")}</ol>
+      ${s.table ? table(s.table) : ""}${i === 4 ? "<p><b>What we decided:</b> we compared a manual guard check with an app with AI verification, and chose the app.</p>" : ""}
+      <p><b>What I get out:</b> ${s.out}</p>
+`);
+    d.open = i === 0;
+    box.append(d);
+  });
+  document.getElementById("researchList").replaceWith(box);
+})();
+
+;
+/* ===== people.js ===== */
+/* Detailed personas and journeys. Proposed drafts: validate with real users.
+   stage extras: [touchpoint, pain point, what the system does, how we measure] in the same order as data.js journeys */
+(() => {
+  const MORE = {
+    plant: { day: "Starts with the morning safety review, checks dispatch targets, handles gate complaints and prepares for audits.",
+      scene: "An auditor asks whether last Tuesday's truck was checked. Arvind opens the report and shows items, photos, decision maker and time.",
+      features: ["Checklist master", "Live gate status", "Mismatch report with photos", "Export for audits"],
+      stages: [
+        ["Admin Portal, checklist form", "Unsure which items are critical", "Offers type, mandatory flag and reference image", "Critical items covered"],
+        ["Admin Portal", "Changes can confuse gate staff", "Shows the same list to transporter, AI and guard", "Items skipped"],
+        ["Gate-In dashboard", "Hears about blocks by phone", "Shows eligibility and the failed check", "Time to resolve a block"],
+        ["CSR reports", "A mismatch has no explanation", "Places transporter and AI marks side by side", "AI and guard agreement"],
+        ["Reports and review meeting", "No trend to act on", "Keeps history of every entry", "Monthly compliance rate"]] },
+    trans: { day: "Plans loads, assigns drivers, watches papers and answers calls from drivers waiting at plants.",
+      scene: "A truck's fitness paper is about to expire. Meena gets a reminder, renews it and avoids a rejection.",
+      features: ["Driver master with documents", "Pre-dispatch checklist", "Expiry reminders", "Instant rejection reason"],
+      stages: [
+        ["Transporter Portal, Add Driver", "Long forms and uploads", "Saves basic, additional and document tabs with validity dates", "Time to register a driver"],
+        ["Vehicle checklist", "Ticking without looking", "Needs a mark on mandatory items, records user and time", "Trucks submitted before arrival"],
+        ["Portal status", "No view of readiness", "Flags missing items before departure", "Trucks dispatched not ready"],
+        ["Alert or phone", "Learns late, without a reason", "Sends the failed item at once", "Rejection rate"],
+        ["Portal resubmission", "Unclear what to fix", "Lets her correct and resubmit", "Time to fix and return"]] },
+    guard: { day: "Stands at the gate for a long shift, checks trucks in heat, dust or darkness and records entries.",
+      scene: "AI marks the headlights as failed. Ramesh looks, takes a photo, adds a remark and decides.",
+      features: ["Guard app", "Mismatch-first list", "Photo and remark", "Offline mode"],
+      stages: [
+        ["Number plate camera, Open Trips", "Wrong truck opened", "Opens the trip from the detected plate", "Plate read accuracy"],
+        ["Check List screen", "Many taps while trucks queue", "Shows transporter, AI and security marks", "Check time per truck"],
+        ["Item popup", "Fear of blame", "Stores photo, remark and name with each override", "Override rate"],
+        ["Gate screen", "Pressure from drivers", "Shows a clear eligible or not eligible result", "Disputed decisions"],
+        ["Shift summary", "Pending trucks forgotten", "Lists open trips for the next guard", "Trips left open"]] },
+    driver: { day: "Drives long distances, waits in plant queues and follows instructions from guards.",
+      scene: "Gurdeep stops at the line, completes face and alcohol checks and sees eligibility in his language.",
+      features: ["Voice and screen guidance", "Local language", "Retry and manual fallback", "Consent and privacy notice"],
+      stages: [
+        ["Transporter office", "Does not know how data is used", "Stores licence, ID, training and medical records", "Consents recorded"],
+        ["Stop line and signboard", "No instruction where to stop", "Camera identifies the truck", "Wrong stops per shift"],
+        ["Face camera and breathalyser", "Machine fails or feels unfair", "Checks identity and alcohol test", "Retries per driver"],
+        ["Display screen", "Result without reason", "Shows status of each check", "Time from arrival to result"],
+        ["Road to loading", "Queue after entry", "Releases an eligible driver", "Total gate time"]] },
+    civil: { day: "Supervises plant works, vendors, safety permits and shutdown windows.",
+      scene: "Sanjay gets camera height and cable points before excavation, so no concrete is broken later.",
+      features: ["Device specification sheet", "Approved gate layout", "Milestone photos", "As-built drawings"],
+      stages: [
+        ["Site walk", "Unknown device positions", "Team marks cameras, booth, kiosk and stop line", "Open layout questions"],
+        ["Drawings and BOQ", "Changing specifications", "Freezes specs with a sign-off date", "Changes after sign-off"],
+        ["Gate lane works", "Traffic and weather delays", "Shares one plan with software", "Milestones on time"],
+        ["Device mounting", "Camera angle wrong", "Tests real truck shots before final fixing", "Rework count"],
+        ["Handover file", "No owner for upkeep", "Records maintenance and cleaning plan", "Device uptime"]] }
+  };
+  const LABEL = ["", "Very unhappy", "Worried", "Neutral", "Satisfied", "Delighted"];
+  const ul = (a) => `<ul class="bul">${a.map((x) => `<li>${x}</li>`).join("")}</ul>`;
+  const NOTE = "Proposed, to validate with real users. Some features and system responses (reminders, alerts, offline mode, local language, shift summary) are suggestions and are not shown in the demo.";
+  const add = (sectionId, cards) => {
+    const box = document.createElement("div");
+    box.innerHTML = `<p class="muted">${NOTE}</p>${cards}`;
+    const section = document.getElementById(sectionId);
+    section.insertBefore(box, section.querySelector(":scope > .more"));
+  };
+
+  add("personas", `<div class="people">` + window.SF.personas.map((p) => {
+    const m = MORE[p.id];
+    return `<article class="person" style="--c:${p.color}">
+      <header><span class="avatar">${p.icon}</span><div><h3>${p.name}</h3><p>${p.role} · ${p.tech}</p></div></header>
+      <q>${p.quote}</q><p>${p.about}</p><p><b>A normal day:</b> ${m.day}</p>
+      <div class="trio"><div><h4>Goals</h4>${ul(p.goals)}</div><div><h4>Frustrations</h4>${ul(p.pains)}</div><div><h4>Needs</h4>${ul(p.needs)}</div></div>
+      <p><b>Scenario:</b> ${m.scene}</p><h4>Features for this person</h4><p class="pills">${m.features.map((f) => `<span>${f}</span>`).join("")}</p></article>`;
+  }).join("") + `</div>`);
+
+  add("journey", window.SF.personas.map((p) => {
+    const st = MORE[p.id].stages;
+    const row = (label, values, cls = "") => `<div class="jrow ${cls}"><div>${label}</div>${values.map((v, i) => `<div data-label="${label}" style="order:${i + 1}">${v}</div>`).join("")}</div>`;
+    const pts = p.journey.map((s, i) => `${100 + i * 200},${115 - (s[3] - 1) * 25}`).join(" ");
+    return `<article class="journey" style="--c:${p.color}"><h3>${p.icon} ${p.name} · ${p.role}</h3><div class="scroll"><div class="jmap">` +
+      row("Stage", p.journey.map((s) => s[0]), "head") + row("Does", p.journey.map((s) => s[1])) + row("Uses", st.map((x) => x[0])) +
+      row("Thinks", p.journey.map((s) => s[2])) +
+      `<svg class="curve" viewBox="0 0 1000 130" preserveAspectRatio="none" role="img" aria-label="Feeling over the journey"><polyline points="${pts}" fill="none" stroke="${p.color}" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>` +
+      row("Feels", p.journey.map((s) => `${["", "😠", "😟", "😐", "🙂", "😄"][s[3]]} ${LABEL[s[3]]}`)) + row("Pain point", st.map((x) => x[1])) +
+      row("System response", st.map((x) => x[2])) + row("Improvement", p.journey.map((s) => s[4])) + row("Measure", st.map((x) => x[3])) + `</div></div></article>`;
+  }).join(""));
+})();
+
+;
+/* ===== plan.js ===== */
+/* Detailed solution and roadmap. Proposed design: confirm against the real system. */
+(() => {
+  const SOLUTION = [ // title, who, input, steps, output, rule, if it fails
+    ["1. Define the checklist", "Plant head", "Safety rules and past incidents", ["Open Checklist Master", "Add name, checklist type and cement type", "Set mandatory or optional", "Add description and reference image", "Save; it appears for transporter and gate"], "Active checklist for the plant", "A mandatory item cannot be skipped", "Wrong item: deactivate it and keep the history"],
+    ["2. Register driver and verify vehicle", "Transporter", "Driver papers and vehicle", ["Add driver basic and additional details", "Upload training and medical documents with validity dates", "Find the vehicle", "Mark each checklist item and add remarks", "Submit before dispatch"], "Verified checklist and driver record", "Expired documents should block submission", "Missing paper: save as draft and complete later"],
+    ["3. Detect the truck", "Gate camera", "Truck at the stop line", ["Truck stops at the line", "Camera reads the number plate", "System matches the vehicle", "A trip is opened with its checklist"], "Open trip on the guard app", "One open trip per vehicle", "Plate unreadable: guard types the number"],
+    ["4. AI check", "AI", "Camera images", ["Capture images", "Check the items that can be seen, such as headlights", "Mark each pass or fail", "Keep the image as evidence"], "AI marks per item", "AI advises; it does not decide alone", "Item cannot be seen: leave it for the guard"],
+    ["5. Guard verification", "Security guard", "Transporter and AI marks", ["Open the trip", "Review mismatches", "Choose OK or Not OK", "Add photo and remark", "Submit"], "Final vehicle result", "Every override has a name, time and reason", "Network down: queue and sync later"],
+    ["6. Driver eligibility", "Gate-In dashboard", "Driver record and gate tests", ["Check documents", "Check medical fitness", "Run face identification", "Run alcohol test", "Show eligible or not eligible"], "Driver cleared or held", "All checks must pass", "Device fault: supervisor follows the manual procedure"],
+    ["7. Report and improve", "Plant management", "All trip records", ["Open CSR report", "Compare transporter and AI marks", "Follow up mismatches", "Update checklist and train people"], "Audit trail and trends", "Records are not edited silently", "Disputed result: review image and remark"]
+  ];
+  const PARTS = [["Part", "What it does"], ["Admin web", "Checklists, users, reports"], ["Transporter web", "Drivers, vehicles, pre-dispatch checks"], ["Guard app", "Trips, verification, photos"], ["Gate-In screen", "Driver eligibility"], ["Server and APIs", "Rules, login, roles, history"], ["Database", "Vehicle, driver, checklist, trip, result, user"], ["Camera and AI service", "Plate reading and visual checks"], ["Gate devices", "Cameras, kiosk, breathalyser, barrier"]];
+
+  const PHASES = [ // weeks, title, software[], civil[], deliverable, gate to pass
+    ["January - February 2026", "Discover and plan", ["Research the gate and users", "Write the PRD and user stories", "Prioritise with MoSCoW", "Wireframe and test screens"], ["Walk the site", "Measure lane and turning space", "Draft gate layout", "Check power and network"], "Signed PRD and layout", "Plant head approves scope"],
+    ["February 2026", "Design", ["Architecture and data model", "API contracts", "Screen designs", "Test plan and privacy review"], ["Detailed drawings", "Quantity estimate (BOQ)", "Approvals and safety permit", "Select vendor and order devices"], "Frozen device specs and drawings", "No open question on camera, power or network"],
+    ["March - June 2026", "Build", ["Checklist and driver master", "Guard app with offline sync", "Plate reading and AI checks", "Dashboard and reports", "Demo every 2 weeks"], ["Excavation and ducts", "Foundations and lane works", "Guard booth and kiosk shelter", "Cabling, UPS, earthing", "Mount poles, cameras, barrier"], "Working software and ready gate", "Devices send data to the server"],
+    ["July 2026", "Test and pilot", ["Integration testing", "Fix defects by severity", "User acceptance testing", "Train users"], ["Camera angle and night light tuning", "Barrier safety test", "Signboards and markings", "Snag list closure"], "Signed UAT and trained staff", "Go / No-go passed"],
+    ["August 2026", "Go live", ["Release behind feature flags", "Watch logs and KPIs", "Daily issue review", "Plan the next release"], ["As-built drawings", "Cleaning and maintenance schedule", "AMC and spares", "Formal handover"], "Live gate with support owner", "Stable for the hypercare period"]
+  ];
+
+  const ul = (a, tag = "ul") => `<${tag} class="bul">${a.map((x) => `<li>${x}</li>`).join("")}</${tag}>`;
+  const table = (r) => `<div class="scroll"><table><thead><tr>${r[0].map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${r.slice(1).map((x) => `<tr>${x.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const add = (id, html) => {
+    const box = document.createElement("div");
+    box.className = "research";
+    box.innerHTML = html;
+    const section = document.getElementById(id);
+    section.insertBefore(box, section.querySelector(":scope > .more"));
+  };
+
+  add("solution", `<h3>The solution, step by step</h3><p class="muted">A proposed design. Rules and fallbacks are suggestions: confirm which ones the product really has.</p>` +
+    SOLUTION.map(([t, who, input, steps, output, rule, fail], i) => `<details${i ? "" : " open"}><summary>${t} <span class="tag">${who}</span></summary>
+      <p><b>Starts with:</b> ${input}</p><h4>Steps</h4>${ul(steps, "ol")}
+      <p><b>Result:</b> ${output}</p><p><b>Rule:</b> ${rule}</p><p><b>If something goes wrong:</b> ${fail}</p></details>`).join("") +
+    `<h3>What the system is made of</h3>${table(PARTS)}`);
+
+  add("roadmap", `<h3>Phase by phase</h3><p class="muted">Months follow the real schedule; the task lists are a typical breakdown.</p>` +
+    PHASES.map(([weeks, t, soft, civil, out, gate], i) => `<details${i ? "" : " open"}><summary>${t} <span class="tag">${weeks}</span></summary>
+      <div class="grid two"><div><h4>💻 Software</h4>${ul(soft, "ol")}</div><div><h4>🏗️ Civil works</h4>${ul(civil, "ol")}</div></div>
+      <p><b>Deliverable:</b> ${out}</p><p><b>Move on only when:</b> ${gate}</p></details>`).join(""));
+})();
+
+;
+/* ===== delivery.js ===== */
+/* Detailed tracking and launch process. Proposed: replace with your real routine and numbers. */
+(() => {
+  const ul = (a, tag = "ul") => `<${tag} class="bul">${a.map((x) => `<li>${x}</li>`).join("")}</${tag}>`;
+  const table = (r) => `<div class="scroll"><table><thead><tr>${r[0].map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${r.slice(1).map((x) => `<tr>${x.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const blocks = (list) => list.map(([title, tag, body], i) => `<details${i ? "" : " open"}><summary>${title} <span class="tag">${tag}</span></summary>${body}</details>`).join("");
+  const add = (id, html) => {
+    const box = document.createElement("div");
+    box.className = "research";
+    box.innerHTML = html;
+    const section = document.getElementById(id);
+    section.insertBefore(box, section.querySelector(":scope > .more"));
+  };
+  const steps = (a) => `<h4>How I do it, step by step</h4>${ul(a, "ol")}`;
+
+  add("tracking", `<h3>Tracking, step by step</h3>` + blocks([
+    ["1. Set up the backlog", "Before sprint 1", steps(["I break the PRD into epics: checklist, driver, gate, AI, reports, civil.", "I break each epic into user stories with acceptance criteria.", "I give each item an owner, priority, size and dependency.", "I mark the first release with MoSCoW."]) + table([["Status", "Meaning"], ["Backlog", "Written, not ready"], ["Ready", "Clear, sized, no blocker"], ["In progress", "Being built"], ["Review / Test", "Code review and QA"], ["Done", "Accepted by me against the criteria"]])],
+    ["2. Daily stand-up", "15 minutes", steps(["Each owner says what moved, what is next and what blocks them.", "Civil and software report together.", "I note blockers with an owner and a date.", "Long discussions happen after the meeting."])],
+    ["3. Sprint cycle", "Every 2 weeks", steps(["Planning: agree the sprint goal and stories.", "Build and test during the sprint.", "Demo to the plant head and users.", "Retrospective: keep, stop, try.", "Reorder the backlog from the feedback."])],
+    ["4. Civil site tracking", "Weekly", steps(["I walk the site with the civil engineer.", "Each milestone gets a percentage and a dated photo.", "I compare actual with planned dates.", "A slip is raised with the recovery plan."]) + table([["Milestone", "Proof"], ["Drawings approved", "Signed drawing"], ["Ducts and foundations", "Inspection photo"], ["Power and network", "Test report"], ["Devices mounted", "Sample camera images"]])],
+    ["5. RAID log and change control", "Weekly", steps(["I record risks, assumptions, issues and dependencies.", "Each has impact, owner, action and date.", "A new request is written down and sized.", "I decide with the plant head: swap, delay or reject."])],
+    ["6. Weekly status report", "Every week", table([["Area", "Colour rule"], ["Green", "On plan"], ["Amber", "At risk, recovery plan exists"], ["Red", "Off plan, decision needed"]]) + "<p>The report has: overall colour, done this week, plan for next week, blockers, decisions needed and KPI values.</p>"],
+    ["7. Measure the KPIs", "From pilot", table([["Measure", "How I calculate it"], ["Verified entries", "Entries with a complete check ÷ all entries"], ["Check time", "Average time from arrival to result"], ["Readiness", "Trucks submitted before arrival ÷ all trucks"], ["AI agreement", "AI results matching guard decisions ÷ results compared"], ["Uptime", "Working gate hours ÷ planned gate hours"]])]
+  ]));
+
+  add("launch", `<h3>Launch, step by step</h3>` + blocks([
+    ["1. Readiness check", "2 weeks before", steps(["Close critical and high defects.", "Load vehicles, drivers, users and checklists.", "Test devices by day and night.", "Test the manual fallback.", "Name support owners and on-call."])],
+    ["2. Communicate and train", "2 weeks before", table([["Audience", "Message", "Training"], ["Plant management", "Scope, dates, measures", "Reports walkthrough"], ["Transporters", "Submit before dispatch", "Portal demo and short guide"], ["Guards", "New gate steps", "Hands-on practice each shift"], ["Drivers", "Where to stop, what is checked", "Signboard and voice guidance"]])],
+    ["3. Shadow run", "2 weeks", steps(["The system runs beside the manual process.", "It blocks no truck.", "I compare system and guard results daily.", "Every mismatch gets a reason."])],
+    ["4. Go / No-go meeting", "Before pilot", steps(["I present the checklist, open defects and risks.", "Plant head, security, IT and civil give their view.", "The plant head decides.", "I record the decision and conditions."])],
+    ["5. Pilot go-live", "One gate", steps(["Turn on the feature flag for one gate and chosen transporters.", "PM, developer and device engineer stay on site.", "Check each failed entry.", "Hold a review at the end of each day."])],
+    ["6. Rollback plan", "Any time", table([["Trigger", "Action"], ["Gate system down", "Paper register, enter later"], ["Camera fails", "Guard types the plate number"], ["AI results unreliable", "Turn the AI flag off; guard decides"], ["Queue grows badly", "Supervisor switches to manual"]])],
+    ["7. Hypercare and scale", "3 weeks, then rollout", steps(["Triage issues daily by severity.", "Compare KPIs with the baseline.", "Collect feedback from guards and transporters.", "Write release notes.", "Get approval, then widen to all transporters and other plants."]) + table([["Severity", "Example", "Fix target (proposed)"], ["S1", "Gate cannot process trucks", "Same day"], ["S2", "A check fails, workaround exists", "3 days"], ["S3", "Small display issue", "Next sprint"]])]
+  ]));
+})();
+
+;
+/* ===== toolkit.js ===== */
+/* Detailed action plan and PM toolkit. Proposed drafts and example scores: replace with real ones. */
+(() => {
+  // [how to do it, deliverable, done when] in the same order as SF.actions
+  const HOW = [
+    ["Watch day and night shifts, time each truck, note skipped checks", "Gate observation sheet", "Baseline time is calculated"],
+    ["Use the question guide with all five user groups, write notes the same day", "Interview notes", "Each group is heard and pains are ranked"],
+    ["Sample recent registers and documents, mark missing or expired", "Gap report", "Counts shared with safety officer"],
+    ["Write goal, users, scope, rules and open questions; review with leads", "Signed PRD", "Plant head approves"],
+    ["Draw screens, give guards a task, note mistakes, fix", "Tested prototype", "Guard finishes without help"],
+    ["Measure lane, mark devices, check drainage and power", "Gate layout draft", "Civil and software agree positions"],
+    ["List model, height, distance, power, network and weather rating", "Device spec sheet", "Civil confirms it can build to it"],
+    ["Present drawings, cost and vendor comparison", "Approved drawings and order", "Signed approval"],
+    ["Build data model and APIs, then portal screens; test each story", "Checklist and driver master", "Acceptance criteria pass"],
+    ["Capture day, night, dust and rain images; label pass or fail", "Labelled image set", "Each AI item has examples of both results"],
+    ["Excavate, lay ducts, cast foundations, build booth", "Ready gate lane", "Inspection passed"],
+    ["Release to test devices with offline cases", "Test build", "No critical defect open"],
+    ["Mount, cable, align with real trucks, configure", "Working devices", "Images and data reach the server"],
+    ["Run full trip cases including failures", "Test report", "Critical and high defects closed"],
+    ["Hands-on sessions per shift, short picture guide", "Attendance and guide", "Users complete a practice trip"],
+    ["Compare with manual, log mismatches, hold meeting", "Decision record", "Plant head signs go or no-go"],
+    ["Enable flag, stay on site, review each day", "Live gate", "Stable through close support"]
+  ];
+  const ul = (a, tag = "ul") => `<${tag} class="bul">${a.map((x) => `<li>${x}</li>`).join("")}</${tag}>`;
+  const table = (r) => `<div class="scroll"><table><thead><tr>${r[0].map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${r.slice(1).map((x) => `<tr>${x.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const blocks = (list) => list.map(([title, tag, body], i) => `<details${i ? "" : " open"}><summary>${title} <span class="tag">${tag}</span></summary>${body}</details>`).join("");
+  const add = (id, html) => {
+    const box = document.createElement("div");
+    box.className = "research";
+    box.innerHTML = html;
+    const section = document.getElementById(id);
+    section.insertBefore(box, section.querySelector(":scope > .more"));
+  };
+
+  const acts = window.SF.actions.map((a, i) => [...a, ...HOW[i]]);
+  add("actions", `<h3>Every action explained</h3>` + blocks([...new Set(acts.map((a) => a[3]))].map((stream) => {
+    const list = acts.filter((a) => a[3] === stream);
+    return [stream, `${list.length} actions`, table([["Action", "Owner", "Month", "How", "Deliverable", "Done when"], ...list.map((a) => [a[0], a[1], a[2], a[4], a[5], a[6]])])];
+  })));
+
+  // RICE: reach (trips/week), impact 1-3, confidence %, effort person-weeks
+  const rice = [["Pre-dispatch checklist", 500, 3, 80, 6], ["Driver eligibility checks", 500, 3, 70, 8], ["Expiry reminders", 200, 2, 80, 2], ["AI visual checks", 500, 2, 50, 10], ["Auto barrier", 500, 1, 40, 8]]
+    .map((r) => [...r, Math.round(r[1] * r[2] * r[3] / 100 / r[4])]).sort((a, b) => b[5] - a[5]);
+
+  add("toolkit", `<h3>How the PM uses each tool</h3>` + blocks([
+    ["1. Writing the PRD", "Before build", ul(["State the problem with evidence.", "Name users and their jobs.", "Set goals and how they are measured.", "List what is in and out of scope.", "Describe flows, rules and failure cases.", "Add non-functional needs: offline, speed, security, audit.", "List open questions with owners.", "Review with development, civil, security and plant head, then sign off."], "ol")],
+    ["2. User stories", "Each sprint", "<p><b>Format:</b> As a [role], I want [action], so that [benefit].</p><p><b>Example:</b> As a guard, I want mismatches shown first, so that I can clear trucks quickly.</p>" + table([["Given", "When", "Then"], ["AI and transporter disagree", "the guard opens the trip", "that item is at the top"], ["A guard overrides an item", "they submit without a remark", "the app asks for one"], ["The network is down", "the guard submits", "the result is queued and synced once"]])],
+    ["3. Prioritising with RICE", "Example numbers", "<p>Score = reach × impact × confidence ÷ effort.</p>" + table([["Feature", "Reach / week", "Impact", "Confidence %", "Effort (person-weeks)", "Score"], ...rice])],
+    ["4. Stakeholder map", "Keep updated", table([["Group", "Interest / power", "How I engage"], ["Plant head", "High / high", "Weekly, decisions"], ["Security and safety", "High / medium", "Sprint demos, UAT"], ["Transporters", "High / medium", "Training, feedback calls"], ["Civil and IT", "Medium / high", "Joint weekly plan"], ["Drivers", "High / low", "Signs, voice guidance, listening at gate"]])],
+    ["5. RACI", "Ownership", ul(["List activities as rows and roles as columns.", "Give each row exactly one A, the person who answers for it.", "R does the work, C is asked before, I is told after.", "Review it when people or scope change."])],
+    ["6. Risk scoring", "Weekly", ul(["Score chance and impact from 1 to 5.", "Multiply: 15 or more needs a plan and an owner now.", "Set a trigger that shows the risk is happening.", "Close or rescore it each week."])],
+    ["7. Decision log", "Template", table([["Date", "Decision", "Why", "Decided by"], ["(date)", "Guard keeps the final say", "AI accuracy not yet proven", "(name)"]])],
+    ["8. Release notes", "Template", ul(["<b>What is new:</b> feature in plain words.", "<b>Who it affects:</b> role and gate.", "<b>What to do:</b> new steps.", "<b>Known issues:</b> and the workaround.", "<b>Help:</b> support contact."])],
+    ["9. Privacy and compliance", "Before launch", ul(["Collect only what the gate needs.", "Tell drivers what is collected and take consent.", "Mask ID numbers on screens and in exports.", "Limit access by role and keep an access log.", "Set how long face, medical and alcohol data are kept.", "Get legal review under India's DPDP Act."])]
+  ]));
+})();
+
+;
+/* ===== dash.js ===== */
+/* Detailed dashboard section: screen-by-screen notes, video guide, a sample dashboard and build steps. */
+(() => {
+  const ul = (a, tag = "ul") => `<${tag} class="bul">${a.map((x) => `<li>${x}</li>`).join("")}</${tag}>`;
+  const table = (r) => `<div class="scroll"><table><thead><tr>${r[0].map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${r.slice(1).map((x) => `<tr>${x.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const code = (s) => `<pre>${s.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</pre>`;
+  const blocks = (list) => list.map(([title, tag, body], i) => `<details${i ? "" : " open"}><summary>${title} <span class="tag">${tag}</span></summary>${body}</details>`).join("");
+
+  // title, user, image, what is on screen[], what the user does[], why it matters
+  const SCREENS = [
+    ["1. Checklist master", "Plant head", "admin", ["Add Checklist Master form", "Name (Mirrors), type (Vehicle), cement type (BAG)", "Checklist image, optional or mandatory, plant code, description"], ["Fill the fields", "Press Add Checklist Master"], "Sets one standard for every vehicle"],
+    ["2. Vehicle checklist", "Transporter", "transporter", ["Vehicle number in the title", "Items: mirrors, horn, head lights, brakes and more", "Remarks box and select tick per item"], ["Tick each item and add a remark", "Submit the checklist"], "Problems are seen before dispatch"],
+    ["3. Driver registration", "Transporter", "driver", ["Tabs: basic, additional, upload documents", "DDT training, driver image, medical fitness", "Document number, from date, to date, file"], ["Enter numbers and dates", "Upload files and press Add Driver"], "Driver proof and validity in one place"],
+    ["4. Guard app", "Security guard", "guard", ["Vehicle number in the header", "Three marks: transporter, AI, security", "Items outlined red or green"], ["Check each item", "Select OK or Not OK and submit"], "Second and third check at the gate"],
+    ["5. Gate-In dashboard", "Guard and driver", "gate", ["Eligible or not eligible badge", "Progress: documents, medical, face, alcohol, gate in", "Pass status for each check; driver details blurred"], ["Read the result", "Allow or hold the driver"], "Clear decision at a glance"],
+    ["6. Vehicle report", "Plant management", "report", ["Columns: marked by transporter, marked by AI, image, remarks", "Seven items with pass or fail", "In this sample AI fails five that the transporter passed"], ["Compare the two marks", "Follow up each mismatch"], "Audit trail and a way to improve the AI"]
+  ];
+  const TOUR = [["0:00", "Intro", "Product name and purpose"], ["0:07", "Problem", "Unrecorded gate checks"], ["0:22", "Admin", "Define the checklist"], ["0:38", "Transporter", "Verify the vehicle"], ["0:52", "Driver", "Register the driver"], ["1:08", "Arrival", "Truck reaches the plant"], ["1:22", "Guard app", "Verify at the gate"], ["1:37", "Gate dashboard", "Driver eligibility"], ["1:54", "Reports", "Compare results"], ["2:09", "Contact", "Company details"]];
+
+  const box = document.createElement("div");
+  box.className = "research";
+  box.innerHTML = `<h3>Screen by screen</h3>` +
+    blocks(SCREENS.map(([t, who, img, see, does, why]) => [t, who, `<img class="shot" loading="lazy" src="${ASSETS['screens/' + img]}" alt="${t}">
+      <div class="grid two"><div><h4>What is on screen</h4>${ul(see)}</div><div><h4>What the user does</h4>${ul(does, "ol")}</div></div><p><b>Why it matters:</b> ${why}</p>`])) +
+    `<h3>What the video shows</h3>${table([["Time", "Part", "Content"], ...TOUR])}
+    <h3>Sample management dashboard</h3><p class="muted">A proposed layout with invented sample data, not real plant numbers and not a screen from the product.</p>
+    <div class="chips" id="sampleFilter"></div><div class="grid four" id="kpis"></div><div class="scroll"><table id="trips"></table></div>
+    <h3>How to build it</h3>` + blocks([
+      ["1. Decide the questions", "Product", ul(["How many trucks arrived, passed and were held today?", "Why were they held?", "Where do AI and guard disagree?", "How long does a check take?"])],
+      ["2. Shape the data", "Developer", "<p>One record per truck visit (a proposed format):</p>" + code(`{ "vehicle": "XX00AA0000", "transporter": "Sample Carriers",\n  "status": "held", "reason": "Head lights",\n  "checkSeconds": 140, "mismatch": true }`)],
+      ["3. Load and show it", "Developer", code(`const trips = await (await fetch("/api/trips?date=today")).json();\nconst held = trips.filter(t => t.status === "held").length;\ndocument.querySelector("#held").textContent = held;`) + "<p>The address <code>/api/trips</code> is an example; your server must provide it.</p>"],
+      ["4. Add the product tour video", "Developer", code(`<button id="tour">Product tour</button>\n<dialog id="box">\n  <video controls preload="none" src="media/demo.mp4"></video>\n</dialog>\n<script>\n  tour.onclick = () => box.showModal();\n  box.onclose = () => box.querySelector("video").pause();\n</script>`)],
+      ["5. Protect and release", "PM", ul(["Show data only to signed-in roles.", "Mask ID numbers and faces.", "Test with no data, slow network and small screens.", "Release to the plant head first, then others."], "ol")]
+    ]);
+  const section = document.getElementById("dashboard");
+  section.insertBefore(box, section.querySelector(":scope > .more"));
+
+  // Sample dashboard: invented data
+  const TRIPS = [["TRUCK-01", "Carrier A", "Passed", "-", 95], ["TRUCK-02", "Carrier B", "Held", "Head lights", 210], ["TRUCK-03", "Carrier A", "Passed", "-", 110], ["TRUCK-04", "Carrier C", "Held", "Medical expired", 180], ["TRUCK-05", "Carrier B", "Passed", "-", 85]];
+  function draw(filter) {
+    const list = TRIPS.filter((t) => filter === "All" || t[2] === filter);
+    const held = TRIPS.filter((t) => t[2] === "Held").length;
+    const avg = Math.round(TRIPS.reduce((s, t) => s + t[4], 0) / TRIPS.length);
+    box.querySelector("#kpis").innerHTML = [["Arrived", TRIPS.length], ["Passed", TRIPS.length - held], ["Held", held], ["Avg check", avg + " s"]].map(([k, v]) => `<div class="card">${k}<b class="big">${v}</b></div>`).join("");
+    box.querySelector("#trips").innerHTML = `<thead><tr>${["Vehicle", "Transporter", "Result", "Reason", "Check (s)"].map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${list.map((t) => `<tr>${t.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+    box.querySelector("#sampleFilter").replaceChildren(...["All", "Passed", "Held"].map((n) => {
+      const b = document.createElement("button");
+      b.textContent = n; b.className = n === filter ? "on" : ""; b.onclick = () => draw(n);
+      return b;
+    }));
+  }
+  draw("All");
+})();
+
+;
+/* ===== open.js ===== */
+/* Shows every former accordion as an open block. Runs after all other scripts. */
+document.querySelectorAll("details").forEach((d) => {
+  const block = document.createElement("article");
+  block.className = d.classList.contains("more") ? "more" : "block";
+  const title = document.createElement("h3");
+  title.className = "block-title";
+  title.innerHTML = d.querySelector(":scope > summary").innerHTML;
+  d.querySelector(":scope > summary").remove();
+  block.append(title, ...d.childNodes);
+  d.replaceWith(block);
+});
+
+/* Give every table cell its column name, so tables can stack on phones. */
+function labelTables() {
+  document.querySelectorAll("table").forEach((table) => {
+    const names = [...table.querySelectorAll("thead th")].map((th) => th.textContent);
+    table.querySelectorAll("tbody tr").forEach((tr) => [...tr.cells].forEach((td, i) => td.dataset.label = names[i] || ""));
+  });
+}
+labelTables();
+new MutationObserver(labelTables).observe(document.querySelector("main"), { childList: true, subtree: true });
+
+});
+
+/* ===== Screenshots and video (files in the media folder) ===== */
+const ASSETS = {
+  "screens/admin": "media/admin.webp",
+  "screens/driver": "media/driver.webp",
+  "screens/gate": "media/gate.webp",
+  "screens/guard": "media/guard.webp",
+  "screens/report": "media/report.webp",
+  "screens/transporter": "media/transporter.webp",
+  "poster": "media/poster.webp",
+  "video": "media/demo.mp4"
+};
+
+</script>
