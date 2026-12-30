@@ -257,6 +257,7 @@ window.SITE_DATA.projects=[
     "stat": "",
     "id": "smaerfleet",
     "hf": "data/case/p-smaerfleet.html",
-    "cf": "css/case_study/smaerfleet.css"
+    "cf": "css/case_study/smaerfleet.css",
+    "image": "uploads/images/my9zhfkn-smartfleet-thumbnail.jpg"
   }
 ];
