@@ -243,5 +243,17 @@ window.SITE_DATA.projects=[
     "id": "creative-experiments-visual-art",
     "hf": "data/case/p-creative-experiments-visual-art.html",
     "cf": "css/case_study/creative-experiments-visual-art.css"
+  },
+  {
+    "category": "pcs",
+    "title": "Smaerfleet",
+    "summary": "Smaerfleet",
+    "tags": [
+      "Smaerfleet"
+    ],
+    "stat": "Smaerfleet",
+    "id": "smaerfleet",
+    "hf": "data/case/p-smaerfleet.html",
+    "cf": "css/case_study/smaerfleet.css"
   }
 ];
