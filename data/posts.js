@@ -2,7 +2,7 @@
 window.SITE_DATA=window.SITE_DATA||{};
 window.SITE_DATA.posts=[
   {
-    "category": "product",
+    "category": "design",
     "label": "UI Design",
     "title": "Shadows in UI design: every type, where to use it and how to build it in Figma",
     "date": "Oct 2026",
