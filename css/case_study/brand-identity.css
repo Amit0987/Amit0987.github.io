@@ -1,4 +1,4 @@
-.main { width: min(100%, 1200px); margin: auto; padding: clamp(48px, 8vw, 96px) clamp(16px, 4vw, 40px); }
+.main { width: min(100%, 1200px); margin: 0 auto; padding: clamp(48px, 8vw, 96px) clamp(16px, 4vw, 40px); }
     .intro { max-width: 680px; margin-bottom: 36px; }
     .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: #347452; font-size: .75rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
     .eyebrow::before { width: 8px; height: 8px; border-radius: 50%; background: #4aa777; content: ""; box-shadow: 0 0 0 4px #dceee2; }
